@@ -1,19 +1,24 @@
 {
  "age": "GU17",
  "age_slug": "u17",
- "fetched_at": "2026-11-24T18:59:52.152782+00:00",
+ "fetched_at": "2026-12-02T04:09:57.841578+00:00",
  "state": "NY",
  "state_slug": "new-york",
  "teams": [
+  {
+   "club": "VOB Soccer Club (LIJSL)",
+   "id": "40037510",
+   "name": "Wolfpack"
+  },
   {
    "club": "Levittown Soccer Club (LIJSL)",
    "id": "50043614",
    "name": "Thunder"
   },
   {
-   "club": "VOB Soccer Club (LIJSL)",
-   "id": "40037510",
-   "name": "Wolfpack"
+   "club": "Blau Weiss Gottschee",
+   "id": "50057622",
+   "name": "Blau Weiss Gottschee 2009/10 Girls"
   },
   {
    "club": "Terryville (LIJSL)",
@@ -21,14 +26,19 @@
    "name": "Sockers Red FC"
   },
   {
-   "club": "New Rochelle",
-   "id": "40038414",
-   "name": "New Rochelle Girls 2010/2011"
-  },
-  {
    "club": "Massapequa SC",
    "id": "40087615",
    "name": "Dash"
+  },
+  {
+   "club": "New Rochelle",
+   "id": "50057621",
+   "name": "New Rochelle Girls 2010/2011"
+  },
+  {
+   "club": "SUSA FC",
+   "id": "50014832",
+   "name": "ECNL RL G2009/10 Northeast"
   },
   {
    "club": "Glen Cove (LIJSL)",
@@ -41,9 +51,19 @@
    "name": "Thunder"
   },
   {
+   "club": "Southern Ulster FC",
+   "id": "40053530",
+   "name": "Leopards"
+  },
+  {
    "club": "Asphalt Green",
    "id": "50054611",
    "name": "Girls U17 NAL"
+  },
+  {
+   "club": "Empire State Youth Soccer Club",
+   "id": "50014828",
+   "name": "U17G DPL"
   },
   {
    "club": "New Hyde Park Wildcats Soccer Club",
@@ -51,19 +71,19 @@
    "name": "Lady Cougars"
   },
   {
-   "club": "Southern Ulster FC",
-   "id": "40053530",
-   "name": "Leopards"
-  },
-  {
-   "club": "EPC-BK (Elite Players Center Brooklyn)",
-   "id": "40038062",
-   "name": "G-2009/2010"
+   "club": "Bethpage PAL Soccer Club",
+   "id": "40087627",
+   "name": "Avengers"
   },
   {
    "club": "Hempstead EOC",
    "id": "40078808",
    "name": "EOC Blue Panthers"
+  },
+  {
+   "club": "EPC-BK (Elite Players Center Brooklyn)",
+   "id": "40038062",
+   "name": "G-2009/2010"
   },
   {
    "club": "Oceanside United Soccer (LIJSL)",
@@ -84,11 +104,6 @@
    "club": "NY Rush",
    "id": "50043627",
    "name": "NY Rush U17 DPL"
-  },
-  {
-   "club": "Empire State Youth Soccer Club",
-   "id": "50014828",
-   "name": "U17G DPL"
   },
   {
    "club": "Western New York Flash",
@@ -114,11 +129,6 @@
    "club": "LMFC",
    "id": "40038729",
    "name": "Premier 2009/10 Girls"
-  },
-  {
-   "club": "Blau Weiss Gottschee",
-   "id": "40038798",
-   "name": "Blau Weiss Gottschee 2009/10 Girls"
   },
   {
    "club": "Brooklyn United Academy",
@@ -176,9 +186,14 @@
    "name": "Huskies"
   },
   {
-   "club": "SUSA FC",
-   "id": "50014832",
-   "name": "ECNL RL G2009/10 Northeast"
+   "club": "New York SC",
+   "id": "50057777",
+   "name": "GA 09/10"
+  },
+  {
+   "club": "Syracuse Development Academy (SDA)",
+   "id": "50057778",
+   "name": "GA 09/10"
   },
   {
    "club": "SUSA FC",
@@ -191,14 +206,14 @@
    "name": "ECNL RL G2009/10"
   },
   {
+   "club": "BWP Albany",
+   "id": "40080445",
+   "name": "BWP Football Academy N1 G2009/2010 (NY)"
+  },
+  {
    "club": "Empire State Youth Soccer Club",
    "id": "50014834",
    "name": "Albany Alleycats ECNL RL G2009/10"
-  },
-  {
-   "club": "Bethpage PAL Soccer Club",
-   "id": "40087627",
-   "name": "Avengers"
   },
   {
    "club": "World Class FC",
@@ -354,6 +369,26 @@
    "club": "World Class FC",
    "id": "40211497",
    "name": "World Class FC Classic GU17 Contreras"
+  },
+  {
+   "club": "Commack Soccer",
+   "id": "40214868",
+   "name": "Commack Apex G2009/2010"
+  },
+  {
+   "club": "Long Island Slammers",
+   "id": "40214909",
+   "name": "EDP G10/11"
+  },
+  {
+   "club": "Downtown United Soccer Club",
+   "id": "40215652",
+   "name": "09/10"
+  },
+  {
+   "club": "RNY FC Youth",
+   "id": "40215730",
+   "name": "GA 09/10"
   }
  ]
 }

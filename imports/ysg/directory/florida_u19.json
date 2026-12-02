@@ -1,14 +1,24 @@
 {
  "age": "GU19",
  "age_slug": "u19",
- "fetched_at": "2026-11-24T18:19:38.829889+00:00",
+ "fetched_at": "2026-12-02T03:29:52.113110+00:00",
  "state": "FL",
  "state_slug": "florida",
  "teams": [
   {
+   "club": "IMG Academy",
+   "id": "50020975",
+   "name": "GA 08/09"
+  },
+  {
    "club": "Athletic Club Florida",
    "id": "40205895",
    "name": "ECNL G2008/09"
+  },
+  {
+   "club": "Benfica Residential Academy",
+   "id": "50007634",
+   "name": "BRA N1 G2009/2010 (FL)"
   },
   {
    "club": "West Florida Flames",
@@ -27,13 +37,8 @@
   },
   {
    "club": "Florida United",
-   "id": "40071094",
-   "name": "GA 08/09"
-  },
-  {
-   "club": "Team Boca",
-   "id": "40205902",
-   "name": "ECNL G2008/09"
+   "id": "50057717",
+   "name": "Florida United GA 08/09"
   },
   {
    "club": "Montverde Soccer Club",
@@ -46,14 +51,19 @@
    "name": "19U Adrenalina DPL"
   },
   {
+   "club": "IMG Academy",
+   "id": "50007633",
+   "name": "N1 G2008/09 (FL)"
+  },
+  {
+   "club": "Team Boca",
+   "id": "40205902",
+   "name": "ECNL G2008/09"
+  },
+  {
    "club": "Coastal Rush",
    "id": "50055101",
    "name": "ECNL RL G2008/09"
-  },
-  {
-   "club": "Florida Kraze Krush",
-   "id": "40205900",
-   "name": "ECNL G2008/09"
   },
   {
    "club": "Space Coast United",
@@ -66,6 +76,11 @@
    "name": "Lancers U19G Premier N1 G2008/2009 (FL)"
   },
   {
+   "club": "Florida Kraze Krush",
+   "id": "40205900",
+   "name": "ECNL G2008/09"
+  },
+  {
    "club": "DME Academy Sarasota",
    "id": "50020989",
    "name": "TIKI-TAKA DME U18G"
@@ -76,19 +91,9 @@
    "name": "FLORIDA PREMIER FC ECNLRL G2008/09"
   },
   {
-   "club": "Sporting SA",
-   "id": "40205891",
-   "name": "JAX ECNL G2008/09"
-  },
-  {
-   "club": "Strikers Miami FC",
-   "id": "50007704",
-   "name": "Strikers Miami FC N1 G2008/09 (FL)"
-  },
-  {
-   "club": "Jacksonville FC",
-   "id": "40205906",
-   "name": "ECNL G2008/09"
+   "club": "Florida Tropics Academy",
+   "id": "50020991",
+   "name": "N1 G2007/09 Elite Tropics (FL)"
   },
   {
    "club": "Pinecrest Premier Soccer",
@@ -96,14 +101,19 @@
    "name": "GA 08/09G"
   },
   {
-   "club": "Florida Tropics Academy",
-   "id": "50020991",
-   "name": "N1 G2007/09 Elite Tropics (FL)"
-  },
-  {
    "club": "North Port Fusion FC",
    "id": "50007705",
    "name": "Union N1 G2007/08 (FL)"
+  },
+  {
+   "club": "Strikers Miami FC",
+   "id": "50007704",
+   "name": "Strikers Miami FC N1 G2008/09 (FL)"
+  },
+  {
+   "club": "Weston Select Soccer Club",
+   "id": "50020970",
+   "name": "N1 G2008/09 (FL)"
   },
   {
    "club": "Orlando City Soccer School Lake Nona",
@@ -111,9 +121,34 @@
    "name": "Aspire 08/09"
   },
   {
+   "club": "Ormond Beach Soccer Club",
+   "id": "50020971",
+   "name": "OBSC N1 G2008/09 Red (FL)"
+  },
+  {
    "club": "Florida Premier FC",
    "id": "50020997",
    "name": "SWFL ECNL RL G2008/09"
+  },
+  {
+   "club": "Sporting SA",
+   "id": "40205891",
+   "name": "JAX ECNL G2008/09"
+  },
+  {
+   "club": "Sporting SA",
+   "id": "40111591",
+   "name": "U18 Girls South Stubblefield"
+  },
+  {
+   "club": "Jacksonville FC",
+   "id": "40205906",
+   "name": "ECNL G2008/09"
+  },
+  {
+   "club": "Bold and Gold Sports International",
+   "id": "50036565",
+   "name": "U18 BG Girls"
   },
   {
    "club": "Cape Coral Soccer",
@@ -121,9 +156,24 @@
    "name": "Cape Coral SA - ECNL RL G2008/09"
   },
   {
+   "club": "ALBION SC Miami",
+   "id": "50007632",
+   "name": "ALBION SC Miami GU16-18 Academy"
+  },
+  {
    "club": "OCSS Windermere & Clermont",
    "id": "50020994",
    "name": "OCSSW/C SILVER G08/09 (FL)"
+  },
+  {
+   "club": "Ancient City SC",
+   "id": "50007630",
+   "name": "Ancient City SC U18G Lowe/Jarrell N1 (FL)"
+  },
+  {
+   "club": "TLH Reckoning",
+   "id": "50036562",
+   "name": "TLH Reckoning U18"
   },
   {
    "club": "Jacksonville FC",
@@ -131,9 +181,14 @@
    "name": "ECNL RL G2008/09"
   },
   {
-   "club": "West Florida Flames",
-   "id": "40071558",
-   "name": "Aspire 08/09"
+   "club": "Sporting SA",
+   "id": "50027064",
+   "name": "GNV N1 G2008/09 (FL)"
+  },
+  {
+   "club": "Florida Kraze Krush",
+   "id": "50050881",
+   "name": "Florida Kraze Krush ECNL RL G2008/09"
   },
   {
    "club": "Brevard SA",
@@ -141,14 +196,14 @@
    "name": "N1 G2008/09 (FL)"
   },
   {
+   "club": "West Florida Flames",
+   "id": "40071558",
+   "name": "Aspire 08/09"
+  },
+  {
    "club": "Florida Premier FC",
    "id": "50036600",
    "name": "FPFC U19G TRY ELITE"
-  },
-  {
-   "club": "Tampa Bay United",
-   "id": "40205905",
-   "name": "ECNL G2008/09"
   },
   {
    "club": "Florida Premier FC",
@@ -161,9 +216,29 @@
    "name": "N1 G2007/08 PREMIER (FL)"
   },
   {
+   "club": "DME Academy Sarasota",
+   "id": "50027063",
+   "name": "DME Daytona U19G"
+  },
+  {
+   "club": "Ancient City SC",
+   "id": "40016834",
+   "name": "Ancient City SC U18G Lowe/Jarrell N1 (FL)"
+  },
+  {
    "club": "Tampa Bay United",
-   "id": "50036604",
-   "name": "ECNL RL G2008/09"
+   "id": "40205905",
+   "name": "ECNL G2008/09"
+  },
+  {
+   "club": "Florida Premier FC",
+   "id": "50007700",
+   "name": "LPFC LAKELAND N1 G2008/09 (FL)"
+  },
+  {
+   "club": "South Florida Football Academy",
+   "id": "50036557",
+   "name": "SFFA ECNL RL G2008/09"
   },
   {
    "club": "Shark Coast FC",
@@ -171,9 +246,14 @@
    "name": "Shark Coast FC U19"
   },
   {
-   "club": "Florida Premier FC",
-   "id": "50007700",
-   "name": "LPFC LAKELAND N1 G2008/09 (FL)"
+   "club": "Tampa Bay United",
+   "id": "50036604",
+   "name": "ECNL RL G2008/09"
+  },
+  {
+   "club": "Tropical Soccer",
+   "id": "50020974",
+   "name": "Tropical FC 2009G"
   },
   {
    "club": "Chargers SC CLW",
@@ -186,6 +266,11 @@
    "name": "TBU N1 G2008/09 Premier (FL)"
   },
   {
+   "club": "Miami Breakers FC",
+   "id": "50020973",
+   "name": "MBFC U-18G ELITE"
+  },
+  {
    "club": "Florida Premier FC",
    "id": "50020993",
    "name": "WECPFC N1 G2008/09 (FL)"
@@ -196,14 +281,29 @@
    "name": "IdeaSport U19 G DPL"
   },
   {
-   "club": "Tampa Knights",
-   "id": "50036601",
-   "name": "Tampa Knights U18 Girls Blue"
+   "club": "Rip City Surf Soccer Club",
+   "id": "40020274",
+   "name": "Rip City Surf N1 Girls 2007-2008 East FL"
   },
   {
    "club": "Kings Hammer Lakeland",
    "id": "50020995",
    "name": "Aspire 08/09"
+  },
+  {
+   "club": "Tampa Knights",
+   "id": "50036601",
+   "name": "Tampa Knights U18 Girls Blue"
+  },
+  {
+   "club": "FC Sarasota Inc",
+   "id": "50036561",
+   "name": "Aspire 08/09"
+  },
+  {
+   "club": "Sporting SA",
+   "id": "40111593",
+   "name": "U19 Girls Central Bagrow"
   },
   {
    "club": "Florida Premier FC",
@@ -212,13 +312,28 @@
   },
   {
    "club": "Sporting SA",
-   "id": "40111593",
-   "name": "U19 Girls Central Bagrow"
+   "id": "50036564",
+   "name": "Sporting SA JAX ECNL RL G2008/09"
   },
   {
-   "club": "Rip City Surf Soccer Club",
-   "id": "40020274",
-   "name": "Rip City Surf N1 Girls 2007-2008 East FL"
+   "club": "Davie United SC",
+   "id": "50020972",
+   "name": "U18G N1 FL"
+  },
+  {
+   "club": "Seminole United",
+   "id": "50020976",
+   "name": "ECNL RL G2008/09"
+  },
+  {
+   "club": "Coastal Rush",
+   "id": "40020277",
+   "name": "PBFC Rush N1 Girls 2008-2010 Blue FL"
+  },
+  {
+   "club": "Central Brevard Soccer",
+   "id": "50036560",
+   "name": "CBS U18G Navy"
   },
   {
    "club": "Orlando City Soccer School Lake Nona",
@@ -229,6 +344,11 @@
    "club": "Weston FC",
    "id": "50007695",
    "name": "Weston FC U19G DPL"
+  },
+  {
+   "club": "Winter Haven SC",
+   "id": "40056089",
+   "name": "WHSC 18U Girls Premier (2008)"
   },
   {
    "club": "Amelia Island YSO",
@@ -246,9 +366,24 @@
    "name": "U19 USA DPL GIRLS"
   },
   {
+   "club": "Warner Soccer Club",
+   "id": "50036563",
+   "name": "ASG Competitive Premier Senior Girls"
+  },
+  {
    "club": "Space Coast United",
    "id": "50036595",
    "name": "SCU N1 G2008/09 White (FL)"
+  },
+  {
+   "club": "Florida Kraze Krush",
+   "id": "50036559",
+   "name": "N1 G2008/09 (FL)"
+  },
+  {
+   "club": "Cooper City Optimist",
+   "id": "50027065",
+   "name": "CCO Cobras U18G"
   },
   {
    "club": "Palm Beach Kicks",
@@ -264,6 +399,46 @@
    "club": "Florida Prime Soccer",
    "id": "50036602",
    "name": "Prime Girls High School"
+  },
+  {
+   "club": "Sporting SA",
+   "id": "50036558",
+   "name": "JAX N1 G2008/09 NORTH (FL)"
+  },
+  {
+   "club": "Deltona Youth SC",
+   "id": "40056224",
+   "name": "DYSC - U18 Yellow"
+  },
+  {
+   "club": "Warner Soccer (ASG Florida FC)",
+   "id": "40105325",
+   "name": "ASG Competitive Premier Senior Girls"
+  },
+  {
+   "club": "Bayside Rush",
+   "id": "40105761",
+   "name": "Bayside Rush G2009/10/11/12 Black"
+  },
+  {
+   "club": "Parkland Soccer Club",
+   "id": "50007631",
+   "name": "N1 G2008/09 (FL)"
+  },
+  {
+   "club": "Florida Premier FC",
+   "id": "40107806",
+   "name": "FLORIDA PREMIER FC ECNL G2008/09"
+  },
+  {
+   "club": "Oldsmar SC",
+   "id": "40113888",
+   "name": "Oldsmar Soccer Club HS Girls"
+  },
+  {
+   "club": "St Pete Raiders",
+   "id": "40113890",
+   "name": "CSNER Northeast Raiders NER-871"
   },
   {
    "club": "Miramar DA",
@@ -283,6 +458,11 @@
   {
    "club": "Fort Lauderdale United FC",
    "id": "50007703",
+   "name": "N1 G2008/09 (FL)"
+  },
+  {
+   "club": "Parkland Soccer Club",
+   "id": "50057950",
    "name": "N1 G2008/09 (FL)"
   },
   {
@@ -392,13 +572,18 @@
   },
   {
    "club": "IMG Academy",
-   "id": "40206692",
+   "id": "50057718",
    "name": "GA 08/09"
   },
   {
    "club": "Athletic Club Florida",
    "id": "40207213",
    "name": "Athletic Club Florida ECNL RL G2008/09"
+  },
+  {
+   "club": "West Florida Flames",
+   "id": "40215408",
+   "name": "West Florida Flames GA U19"
   }
  ]
 }

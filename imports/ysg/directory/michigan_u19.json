@@ -1,10 +1,15 @@
 {
  "age": "GU19",
  "age_slug": "u19",
- "fetched_at": "2026-11-24T18:41:52.192625+00:00",
+ "fetched_at": "2026-12-02T03:51:52.195242+00:00",
  "state": "MI",
  "state_slug": "michigan",
  "teams": [
+  {
+   "club": "Michigan Jaguars",
+   "id": "40070597",
+   "name": "GA 08/09"
+  },
   {
    "club": "Michigan Hawks",
    "id": "50055225",
@@ -17,8 +22,13 @@
   },
   {
    "club": "Midwest United",
-   "id": "40071006",
+   "id": "50057751",
    "name": "GA 08/09"
+  },
+  {
+   "club": "Nationals",
+   "id": "50011558",
+   "name": "TriCounty N1 G2008/09 Black (MI)"
   },
   {
    "club": "Athletic Soccer Club Michigan",
@@ -36,19 +46,9 @@
    "name": "Magic ECNL G2008/09"
   },
   {
-   "club": "Holt Soccer Club",
-   "id": "40067057",
-   "name": "HJR SC U19 Girls (7v7)"
-  },
-  {
    "club": "Michigan Tigers FC",
-   "id": "40070440",
-   "name": "GA 08/09"
-  },
-  {
-   "club": "Michigan Rangers FC",
-   "id": "40092158",
-   "name": "ECNL RL GU19"
+   "id": "50057749",
+   "name": "Michigan Tigers FC GA 08/09"
   },
   {
    "club": "Traverse Bay Area YS",
@@ -56,9 +56,24 @@
    "name": "North Storm U19G White"
   },
   {
-   "club": "Portage Soccer Club",
-   "id": "50055229",
-   "name": "Portage SC ECNL RL G2008/09 Green"
+   "club": "Holt Soccer Club",
+   "id": "40067057",
+   "name": "HJR SC U19 Girls (7v7)"
+  },
+  {
+   "club": "Michigan Rangers FC",
+   "id": "40092158",
+   "name": "ECNL RL GU19"
+  },
+  {
+   "club": "Michigan Rangers FC",
+   "id": "40059373",
+   "name": "MI Rangers FC U19G Elite"
+  },
+  {
+   "club": "Michigan Jaguars",
+   "id": "40071309",
+   "name": "Aspire 08/09"
   },
   {
    "club": "AC Grand Rapids Academy",
@@ -66,9 +81,14 @@
    "name": "Aspire 08/09"
   },
   {
+   "club": "Portage Soccer Club",
+   "id": "50055229",
+   "name": "Portage SC ECNL RL G2008/09 Green"
+  },
+  {
    "club": "Nationals",
-   "id": "40206154",
-   "name": "SC-Union ECNL RL G2008/09 GMA"
+   "id": "50011555",
+   "name": "Nationals SC Union ECNL RL G2008/09"
   },
   {
    "club": "Legends FC",
@@ -77,43 +97,18 @@
   },
   {
    "club": "Nationals",
+   "id": "40206154",
+   "name": "SC-Union ECNL RL G2008/09 GMA"
+  },
+  {
+   "club": "Nationals",
    "id": "40008174",
    "name": "Nationals Anchor Bay G2008/09 Black DPL*"
   },
   {
-   "club": "Liverpool FC-IA Michigan",
-   "id": "40205841",
-   "name": "Liverpool FC MI ECNL G2008/09"
-  },
-  {
-   "club": "Laingsburg Soccer Club",
-   "id": "40066932",
-   "name": "Laingsburg u19 Girls"
-  },
-  {
-   "club": "Jackson NW AYSO Alliance",
-   "id": "40067184",
-   "name": "Jackson NW AYSO Alliance U19G"
-  },
-  {
-   "club": "Charlotte Orioles",
-   "id": "40067072",
-   "name": "Charlotte U19 girls"
-  },
-  {
-   "club": "United Soccer Athletes",
-   "id": "50011581",
-   "name": "USA Premier Gold U19 Girls"
-  },
-  {
-   "club": "Detroit City FC",
-   "id": "40206161",
-   "name": "West ECNL RL G2008/09"
-  },
-  {
-   "club": "Midwest United",
-   "id": "40071723",
-   "name": "Aspire 08/09"
+   "club": "Southwest Michigan Soccer Club Inc",
+   "id": "50011562",
+   "name": "SWM SC 08/09G Premier I"
   },
   {
    "club": "Flint Area United Soccer Club",
@@ -121,14 +116,29 @@
    "name": "FAU 2008 Girls Premier"
   },
   {
+   "club": "United Soccer Athletes",
+   "id": "50011581",
+   "name": "USA Premier Gold U19 Girls"
+  },
+  {
    "club": "Michigan Jaguars",
    "id": "50011580",
    "name": "Michigan Jaguars Dearborn U19 Girls Green"
   },
   {
-   "club": "Williamston Soccer Club",
-   "id": "40067005",
-   "name": "Williamston Girls U19"
+   "club": "Liverpool FC-IA Michigan",
+   "id": "40205841",
+   "name": "Liverpool FC MI ECNL G2008/09"
+  },
+  {
+   "club": "Petoskey YS",
+   "id": "50011565",
+   "name": "Breakers Black U18"
+  },
+  {
+   "club": "Midwest United",
+   "id": "40071723",
+   "name": "Aspire 08/09"
   },
   {
    "club": "Detroit City FC",
@@ -136,9 +146,29 @@
    "name": "Detroit City FC North 08G Rouge"
   },
   {
-   "club": "Nationals",
-   "id": "50040667",
-   "name": "SC ECNL RL G2008/09"
+   "club": "Force SC",
+   "id": "50011553",
+   "name": "Force SC 08/09G Green"
+  },
+  {
+   "club": "Jackson NW AYSO Alliance",
+   "id": "40067184",
+   "name": "Jackson NW AYSO Alliance U19G"
+  },
+  {
+   "club": "Laingsburg Soccer Club",
+   "id": "40066932",
+   "name": "Laingsburg u19 Girls"
+  },
+  {
+   "club": "Charlotte Orioles",
+   "id": "40067072",
+   "name": "Charlotte U19 girls"
+  },
+  {
+   "club": "Detroit City FC",
+   "id": "40206161",
+   "name": "West ECNL RL G2008/09"
   },
   {
    "club": "Midwest United FC SCOR",
@@ -146,39 +176,49 @@
    "name": "Aspire 08/09"
   },
   {
-   "club": "ER United",
-   "id": "40067109",
-   "name": "ER HS Girls"
+   "club": "Michigan Rangers FC",
+   "id": "50011556",
+   "name": "MI Rangers FC N1 G2009/2008 Black (MI)"
   },
   {
-   "club": "Lakewood Soccer Club",
-   "id": "40067032",
-   "name": "Lakewood 2008A"
-  },
-  {
-   "club": "Michigan Stars Elite SC",
-   "id": "40070520",
-   "name": "GA 08/09"
-  },
-  {
-   "club": "Portland Soccer Club",
-   "id": "40067143",
-   "name": "Portland U19 Girls"
-  },
-  {
-   "club": "County Western",
-   "id": "40066892",
-   "name": "WSC U19G White"
-  },
-  {
-   "club": "Michigan Burn",
-   "id": "50055227",
-   "name": "ECNL RL G2008/09"
+   "club": "Reeths-Puffer YSC",
+   "id": "40065091",
+   "name": "West Coast United U19 Premier Girls"
   },
   {
    "club": "Liverpool FC-IA Michigan",
-   "id": "40096154",
-   "name": "Liverpool FC MI ECNL RL G2008/09"
+   "id": "50040654",
+   "name": "North Oakland 08/09 G Academy"
+  },
+  {
+   "club": "Michigan Stars Elite SC",
+   "id": "50057750",
+   "name": "GA 08/09"
+  },
+  {
+   "club": "Okemos Soccer Club",
+   "id": "40066986",
+   "name": "Okemos HSG Maroon"
+  },
+  {
+   "club": "Nationals",
+   "id": "50040667",
+   "name": "SC ECNL RL G2008/09"
+  },
+  {
+   "club": "Williamston Soccer Club",
+   "id": "40067005",
+   "name": "Williamston Girls U19"
+  },
+  {
+   "club": "Nationals",
+   "id": "40065442",
+   "name": "Nationals Union G2008/09 Red"
+  },
+  {
+   "club": "Michigan Burn",
+   "id": "50011557",
+   "name": "Michigan Burn ECNL RL G2008/09"
   },
   {
    "club": "AC Grand Rapids Academy",
@@ -191,14 +231,79 @@
    "name": "MPSC U19 Girls"
   },
   {
-   "club": "LA Dragons",
-   "id": "40066942",
-   "name": "LA Dragons - Girls U19"
+   "club": "ER United",
+   "id": "40067109",
+   "name": "ER HS Girls"
   },
   {
    "club": "Royal Oak FC",
    "id": "50011576",
    "name": "N1 G2009/10 Green(MI)"
+  },
+  {
+   "club": "Portland Soccer Club",
+   "id": "40067143",
+   "name": "Portland U19 Girls"
+  },
+  {
+   "club": "Lakewood Soccer Club",
+   "id": "40067032",
+   "name": "Lakewood 2008A"
+  },
+  {
+   "club": "Michigan Burn",
+   "id": "50055227",
+   "name": "ECNL RL G2008/09"
+  },
+  {
+   "club": "Liverpool FC-IA Michigan",
+   "id": "40096154",
+   "name": "Liverpool FC MI ECNL RL G2008/09"
+  },
+  {
+   "club": "PASS FC",
+   "id": "50011560",
+   "name": "N1 G2008/2009/2010 Navy (MI)"
+  },
+  {
+   "club": "County Western",
+   "id": "40066892",
+   "name": "WSC U19G White"
+  },
+  {
+   "club": "Detroit City FC",
+   "id": "50011585",
+   "name": "Downriver 08/09G Rouge"
+  },
+  {
+   "club": "FFC Soccer",
+   "id": "40067792",
+   "name": "FFC U19 Girls"
+  },
+  {
+   "club": "Lakeshore Football Club",
+   "id": "50011559",
+   "name": "Lakeshore FC N1 G2008/10 (MI)"
+  },
+  {
+   "club": "Michigan Jaguars",
+   "id": "50011575",
+   "name": "DPL 08/09"
+  },
+  {
+   "club": "Bay Area SA",
+   "id": "40065291",
+   "name": "BASA HS Girls"
+  },
+  {
+   "club": "Kalamazoo SC",
+   "id": "40065402",
+   "name": "Kalamazoo SC 08/09G Red"
+  },
+  {
+   "club": "Detroit City FC",
+   "id": "50040664",
+   "name": "Detroit City FC Genesee U19G Rouge"
   },
   {
    "club": "TKO Premier SC",
@@ -211,9 +316,9 @@
    "name": "NO G 08/09 ECNL RL GMA"
   },
   {
-   "club": "Michigan Jaguars",
-   "id": "50011575",
-   "name": "DPL 08/09"
+   "club": "Flint Area United Soccer Club",
+   "id": "40068042",
+   "name": "FAU 2008 Girls MYSL"
   },
   {
    "club": "Michigan Jaguars",
@@ -221,19 +326,14 @@
    "name": "Lansing U19 G DPL"
   },
   {
-   "club": "FFC Soccer",
-   "id": "40067792",
-   "name": "FFC U19 Girls"
+   "club": "Holly Elite",
+   "id": "40065392",
+   "name": "Elite FC 08/09 Girls"
   },
   {
-   "club": "Detroit City FC",
-   "id": "50011585",
-   "name": "Downriver 08/09G Rouge"
-  },
-  {
-   "club": "Bay Area SA",
-   "id": "40065291",
-   "name": "BASA HS Girls"
+   "club": "LA Dragons",
+   "id": "40066942",
+   "name": "LA Dragons - Girls U19"
   },
   {
    "club": "Michigan Hawks",
@@ -246,34 +346,24 @@
    "name": "OSC U19 Girls 11v11"
   },
   {
-   "club": "Detroit City FC",
-   "id": "50040664",
-   "name": "Detroit City FC Genesee U19G Rouge"
-  },
-  {
-   "club": "Flint Area United Soccer Club",
-   "id": "40068042",
-   "name": "FAU 2008 Girls MYSL"
-  },
-  {
-   "club": "Holly Elite",
-   "id": "40065392",
-   "name": "Elite FC 08/09 Girls"
-  },
-  {
-   "club": "Owosso Soccer Club",
-   "id": "40067193",
-   "name": "OSC U19 Girls 7v7"
-  },
-  {
    "club": "Nationals",
    "id": "50011577",
    "name": "Genesee N1 G2007/08/09 Black (MI)"
   },
   {
-   "club": "Holt Soccer Club",
-   "id": "40067059",
-   "name": "HJR SC U19 Girls (11v11)"
+   "club": "Plymouth Soccer Club",
+   "id": "50011554",
+   "name": "Plymouth Reign ECNL RL G2008/09"
+  },
+  {
+   "club": "Michigan Burn",
+   "id": "40065315",
+   "name": "MI Burn G2008/09 White"
+  },
+  {
+   "club": "Michigan Jaguars",
+   "id": "40065165",
+   "name": "Marshall U17 Girls Green"
   },
   {
    "club": "Athletic Soccer Club Michigan",
@@ -281,9 +371,14 @@
    "name": "Athletic SC GEO HSG Premier"
   },
   {
-   "club": "ER United",
-   "id": "40067118",
-   "name": "ERHS Girls Grey"
+   "club": "Oxford SC",
+   "id": "50011567",
+   "name": "OSC HSO Girls"
+  },
+  {
+   "club": "Detroit City FC South Oakland",
+   "id": "50011563",
+   "name": "DCFC South Oakland U18/U19 Girls Rouge"
   },
   {
    "club": "Michigan Jaguars",
@@ -291,14 +386,84 @@
    "name": "Michigan Jaguars Dearborn U19 Girls White"
   },
   {
+   "club": "Nationals",
+   "id": "40065387",
+   "name": "Nationals Macomb Select G2008/09 Black"
+  },
+  {
+   "club": "Detroit City FC",
+   "id": "50011561",
+   "name": "N1 G2009/2010 Genesee MI"
+  },
+  {
+   "club": "Holt Soccer Club",
+   "id": "40067059",
+   "name": "HJR SC U19 Girls (11v11)"
+  },
+  {
    "club": "Michigan Tigers FC",
    "id": "50011578",
    "name": "N1 G2008/09 (MI)"
   },
   {
+   "club": "Owosso Soccer Club",
+   "id": "40067193",
+   "name": "OSC U19 Girls 7v7"
+  },
+  {
+   "club": "Great Lakes Alliance",
+   "id": "50011564",
+   "name": "Storm HS Girls"
+  },
+  {
    "club": "Michigan Jaguars",
    "id": "40065350",
    "name": "ANN ARBOR U19 GIRLS GREEN"
+  },
+  {
+   "club": "ER United",
+   "id": "40067118",
+   "name": "ERHS Girls Grey"
+  },
+  {
+   "club": "Royal Oak FC",
+   "id": "50011566",
+   "name": "Royal Oak FC U17/U18 Girls White"
+  },
+  {
+   "club": "Midwest United",
+   "id": "50011587",
+   "name": "Midwest United FC Girls U19 Royal"
+  },
+  {
+   "club": "Detroit City FC",
+   "id": "40067925",
+   "name": "DCFC City U17/U18G Rouge"
+  },
+  {
+   "club": "Goodrich Soccer Club",
+   "id": "40065316",
+   "name": "GSC Girls HS"
+  },
+  {
+   "club": "DBSS",
+   "id": "50011552",
+   "name": "DBSS 08/09G Blue"
+  },
+  {
+   "club": "Southwest Michigan Soccer Club Inc",
+   "id": "50021805",
+   "name": "SWM SC 08/09G Premier II"
+  },
+  {
+   "club": "Midland SC",
+   "id": "40065113",
+   "name": "Midland Fusion u18 Girls Green"
+  },
+  {
+   "club": "Monroe United",
+   "id": "40065252",
+   "name": "GHSO Monroe United"
   },
   {
    "club": "Nationals",
@@ -311,34 +476,19 @@
    "name": "Comets SC u19"
   },
   {
-   "club": "Midwest United",
-   "id": "50011587",
-   "name": "Midwest United FC Girls U19 Royal"
-  },
-  {
-   "club": "St. Johns Soccer Club",
-   "id": "40067132",
-   "name": "SJSC REDWINGS U19 GIRLS RED"
-  },
-  {
-   "club": "Plymouth Soccer Club",
-   "id": "40206152",
-   "name": "Plymouth Reign ECNL RL G2008/09"
-  },
-  {
-   "club": "Monroe United",
-   "id": "40065252",
-   "name": "GHSO Monroe United"
-  },
-  {
-   "club": "JACS",
-   "id": "40067160",
-   "name": "JACS Storm HS Girls"
-  },
-  {
    "club": "Portage Soccer Club",
    "id": "50040659",
    "name": "Portage SC 07/08G White"
+  },
+  {
+   "club": "Liverpool FC-IA Michigan",
+   "id": "50040651",
+   "name": "Liverpool FC MI ECNL RL GMA G2008/09"
+  },
+  {
+   "club": "Nationals",
+   "id": "50040657",
+   "name": "Nationals Bluewater G2008/09 Black"
   },
   {
    "club": "West Michigan Galaxy",
@@ -351,9 +501,24 @@
    "name": "Nationals Capital Area G2008/09 Girls Black"
   },
   {
+   "club": "St. Johns Soccer Club",
+   "id": "40067132",
+   "name": "SJSC REDWINGS U19 GIRLS RED"
+  },
+  {
+   "club": "Plymouth Soccer Club",
+   "id": "40206152",
+   "name": "Plymouth Reign ECNL RL G2008/09"
+  },
+  {
    "club": "Fraser SC",
    "id": "50040665",
    "name": "FSC Select U19 Girls"
+  },
+  {
+   "club": "Blackhawks Sports Club",
+   "id": "50040658",
+   "name": "Blackhawks U18 Girls Gold"
   },
   {
    "club": "Harbor Soccer, Inc.",
@@ -361,9 +526,14 @@
    "name": "Sailors"
   },
   {
-   "club": "Liverpool FC-IA Michigan",
-   "id": "40206156",
-   "name": "Liverpool FC MI ECNL RL GMA G2008/09"
+   "club": "JACS",
+   "id": "40067160",
+   "name": "JACS Storm HS Girls"
+  },
+  {
+   "club": "Huron S.A.",
+   "id": "50040655",
+   "name": "Lady Chiefs HSO PREMIER"
   },
   {
    "club": "Legends FC",
@@ -371,9 +541,29 @@
    "name": "Legends FC N1 G09"
   },
   {
+   "club": "North Macomb Community Youth Soccer",
+   "id": "50040652",
+   "name": "Romeo FC Storm"
+  },
+  {
+   "club": "Liverpool FC-IA Michigan",
+   "id": "40206156",
+   "name": "Liverpool FC MI ECNL RL GMA G2008/09"
+  },
+  {
+   "club": "Nationals",
+   "id": "50040656",
+   "name": "Nationals Bluewater G2008/09 Red"
+  },
+  {
    "club": "DBSS",
    "id": "50040661",
    "name": "DBSS 07/08G Blue"
+  },
+  {
+   "club": "Force SC",
+   "id": "50040653",
+   "name": "Force SC 08/09G White"
   },
   {
    "club": "Novi Parks SC",
@@ -384,6 +574,31 @@
    "club": "Detroit City FC South Oakland",
    "id": "40067847",
    "name": "DCFC South Oakland Girls HS Open Rouge"
+  },
+  {
+   "club": "Liverpool FC-IA Michigan",
+   "id": "40059261",
+   "name": "North Oakland 08/09 G ECNL RL GMA"
+  },
+  {
+   "club": "Marquette United Soccer Club",
+   "id": "40082574",
+   "name": "Marquette United SC U18G"
+  },
+  {
+   "club": "MI Burn",
+   "id": "40083983",
+   "name": "Michigan Burn u18 ECNL-RL"
+  },
+  {
+   "club": "Superiorland Soccer Association",
+   "id": "40127778",
+   "name": "MUSC 2008-U18 Girls (26/27)"
+  },
+  {
+   "club": "Nationals",
+   "id": "40160845",
+   "name": "Nationals SC Capital Area ECNL RL G2008/09"
   },
   {
    "club": "Saginaw Township SA",
@@ -444,6 +659,11 @@
    "club": "East Futbol Club",
    "id": "40160829",
    "name": "East FC HSG Azul"
+  },
+  {
+   "club": "Michigan Jaguars",
+   "id": "40215458",
+   "name": "08/09 GA"
   }
  ]
 }

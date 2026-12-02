@@ -1,7 +1,7 @@
 {
  "age": "GU12",
  "age_slug": "u12",
- "fetched_at": "2026-11-24T18:42:32.149573+00:00",
+ "fetched_at": "2026-12-02T03:52:32.277578+00:00",
  "state": "MN",
  "state_slug": "minnesota",
  "teams": [
@@ -16,6 +16,11 @@
    "name": "TCSL Regional G2014/15 Academy 1"
   },
   {
+   "club": "Manitou FC",
+   "id": "50040901",
+   "name": "TCSL Regional G2014/15"
+  },
+  {
    "club": "Bloomington United",
    "id": "50051809",
    "name": "TCSL State G2014/15 Red"
@@ -24,11 +29,6 @@
    "club": "Minnesota Thunder Academy",
    "id": "50040884",
    "name": "TCSL National G2014/15 Pre-ECNL"
-  },
-  {
-   "club": "Manitou FC",
-   "id": "50040901",
-   "name": "TCSL Regional G2014/15"
   },
   {
    "club": "Boreal FC",
@@ -46,19 +46,9 @@
    "name": "TCSL Regional G2014/15 WW VSA"
   },
   {
-   "club": "Legacy FC",
-   "id": "50040893",
-   "name": "TCSL State G2014/15 Elite"
-  },
-  {
    "club": "Lakeville Soccer Club",
    "id": "50051819",
    "name": "TCSL Cities G2014/15 Gold 2"
-  },
-  {
-   "club": "Waconia SC",
-   "id": "40182497",
-   "name": "TCSL State G2014/15"
   },
   {
    "club": "St. Croix",
@@ -71,9 +61,19 @@
    "name": "TCSL National G2014/15 Academy 1"
   },
   {
+   "club": "Legacy FC",
+   "id": "50040893",
+   "name": "TCSL State G2014/15 Elite"
+  },
+  {
    "club": "North United SC",
    "id": "50040876",
    "name": "TCSL State G2014/15 Platinum"
+  },
+  {
+   "club": "Waconia SC",
+   "id": "40182497",
+   "name": "TCSL State G2014/15"
   },
   {
    "club": "Minneapolis United",
@@ -236,6 +236,11 @@
    "name": "TCSL Cities G2014/15 2"
   },
   {
+   "club": "St. Paul Blackhawks",
+   "id": "50040902",
+   "name": "TCSL State G2014/15 Red"
+  },
+  {
    "club": "Park Valley United FC",
    "id": "40182027",
    "name": "TCSL State G2014/15"
@@ -244,11 +249,6 @@
    "club": "Tonka United SA",
    "id": "50011627",
    "name": "TCSL Regional G2014/15 Academy 2"
-  },
-  {
-   "club": "St. Paul Blackhawks",
-   "id": "50040902",
-   "name": "TCSL State G2014/15 Red"
   },
   {
    "club": "Cottage Grove United SC",
@@ -301,6 +301,11 @@
    "name": "TCSL Regional G2014/15 Air"
   },
   {
+   "club": "Centennial Soccer Club",
+   "id": "40182153",
+   "name": "TCSL State G2014/15 Red"
+  },
+  {
    "club": "Minnesota Rush",
    "id": "50040887",
    "name": "TCSL National G2014/15 EDT 1"
@@ -311,9 +316,9 @@
    "name": "TCSL National G2014/15 Black"
   },
   {
-   "club": "Centennial Soccer Club",
-   "id": "40182153",
-   "name": "TCSL State G2014/15 Red"
+   "club": "Fusion Soccer Club",
+   "id": "40182344",
+   "name": "TCSL State G2014/15 Navy 2"
   },
   {
    "club": "North Star FC",
@@ -324,11 +329,6 @@
    "club": "Wave SC",
    "id": "50040903",
    "name": "TCSL State G2014/15 Elite"
-  },
-  {
-   "club": "Fusion Soccer Club",
-   "id": "40182344",
-   "name": "TCSL State G2014/15 Navy 2"
   },
   {
    "club": "Minneapolis United",
@@ -351,11 +351,6 @@
    "name": "TCSL Regional G2014/15 Navy 1"
   },
   {
-   "club": "United FC Rush",
-   "id": "50040895",
-   "name": "TCSL State G2014/15 Select 2"
-  },
-  {
    "club": "Salvo SC",
    "id": "50040882",
    "name": "TCSL Regional G2014/15 Academy 2"
@@ -369,6 +364,11 @@
    "club": "Boreal FC",
    "id": "40182266",
    "name": "TCSL Cities G2014/15 Danielson"
+  },
+  {
+   "club": "United FC Rush",
+   "id": "50040895",
+   "name": "TCSL State G2014/15 Select 2"
   },
   {
    "club": "Lakeville Soccer Club",
@@ -391,14 +391,14 @@
    "name": "TCSL Cities G2014/15 Tango"
   },
   {
-   "club": "MapleBrook SC",
-   "id": "50040886",
-   "name": "TCSL State G2014/15 - Reineck"
-  },
-  {
    "club": "Salvo SC",
    "id": "50051813",
    "name": "TCSL State G2014/15 Woodbury Select 2"
+  },
+  {
+   "club": "MapleBrook SC",
+   "id": "50040886",
+   "name": "TCSL State G2014/15 - Reineck"
   },
   {
    "club": "MapleBrook SC",
@@ -409,11 +409,6 @@
    "club": "Fusion Soccer Club",
    "id": "40182343",
    "name": "TCSL Cities G2014/15 Navy 3"
-  },
-  {
-   "club": "Orono Westonka Soccer Club",
-   "id": "40182213",
-   "name": "TCSL State G2014/15"
   },
   {
    "club": "Cottage Grove United SC",
@@ -429,6 +424,11 @@
    "club": "North Surf",
    "id": "50040890",
    "name": "TCSL Regional G2014/15 Royal"
+  },
+  {
+   "club": "Orono Westonka Soccer Club",
+   "id": "40182213",
+   "name": "TCSL State G2014/15"
   },
   {
    "club": "Tonka United SA",

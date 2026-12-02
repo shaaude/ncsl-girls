@@ -1,7 +1,7 @@
 {
  "age": "GU14",
  "age_slug": "u14",
- "fetched_at": "2026-11-24T18:59:22.183408+00:00",
+ "fetched_at": "2026-12-02T04:09:27.929312+00:00",
  "state": "NY",
  "state_slug": "new-york",
  "teams": [
@@ -51,11 +51,6 @@
    "name": "GA 12/13"
   },
   {
-   "club": "Empire State Youth Soccer Club",
-   "id": "50014766",
-   "name": "Albany Alleycats ECNL RL G2012/13"
-  },
-  {
    "club": "Garden City (LIJSL)",
    "id": "50014745",
    "name": "Rockets 2012/2013 Girls"
@@ -91,6 +86,11 @@
    "name": "ECNL RL G2012/13"
   },
   {
+   "club": "Fox Soccer Academy Premier",
+   "id": "50029053",
+   "name": "FSA Nirvana U14"
+  },
+  {
    "club": "WNY Flash Academy",
    "id": "40092721",
    "name": "WNY Flash Binghamton ECNL RL G2012/13"
@@ -101,9 +101,9 @@
    "name": "World Class FC - ECNL RL G2012-13"
   },
   {
-   "club": "Fox Soccer Academy Premier",
-   "id": "50029053",
-   "name": "FSA Nirvana U14"
+   "club": "Empire State Youth Soccer Club",
+   "id": "50014766",
+   "name": "Albany Alleycats ECNL RL G2012/13"
   },
   {
    "club": "Northport Cow Harbor United Soccer Club",
@@ -131,14 +131,14 @@
    "name": "Commack Stingrays G2012/2013"
   },
   {
-   "club": "East Coast Surf",
-   "id": "50029045",
-   "name": "Dix Hills Surf N1 G2013"
-  },
-  {
    "club": "Cedar Stars Academy (Staten Island)",
    "id": "50029042",
    "name": "G2012/13 Green"
+  },
+  {
+   "club": "East Coast Surf",
+   "id": "50029045",
+   "name": "Dix Hills Surf N1 G2013"
   },
   {
    "club": "DUSC",
@@ -156,6 +156,11 @@
    "name": "ECNL RL G2012/13"
   },
   {
+   "club": "Brooklyn United Academy",
+   "id": "50029052",
+   "name": "BKU G12/13 NAL"
+  },
+  {
    "club": "East Fishkill Soccer Club",
    "id": "50014739",
    "name": "Cheetahs 2012/2013 Girls"
@@ -164,11 +169,6 @@
    "club": "Force FC",
    "id": "50043513",
    "name": "Force FC G2012/2013 EDP"
-  },
-  {
-   "club": "Brooklyn United Academy",
-   "id": "50029052",
-   "name": "BKU G12/13 NAL"
   },
   {
    "club": "NY Rush",
@@ -206,9 +206,9 @@
    "name": "G2012/2013 Blazes"
   },
   {
-   "club": "FC Westchester",
-   "id": "50029051",
-   "name": "GU14 NAL"
+   "club": "Rockville Centre Soccer Club",
+   "id": "50014746",
+   "name": "RVC Rampage"
   },
   {
    "club": "Armonk SC",
@@ -216,14 +216,14 @@
    "name": "Ravens"
   },
   {
-   "club": "Rockville Centre Soccer Club",
-   "id": "50014746",
-   "name": "RVC Rampage"
-  },
-  {
    "club": "Baymen (LIJSL)",
    "id": "40078513",
    "name": "G12/13 United"
+  },
+  {
+   "club": "FC Westchester",
+   "id": "50029051",
+   "name": "GU14 NAL"
   },
   {
    "club": "Atlantic United SB/LGN SC",
@@ -246,19 +246,14 @@
    "name": "Panthers"
   },
   {
-   "club": "East Islip Soccer Club",
-   "id": "40066107",
-   "name": "EAST ISLIP RED WOLVES"
-  },
-  {
-   "club": "Quickstrike FC",
-   "id": "50029059",
-   "name": "Quickstrike FC ECNL RL G2012/13"
-  },
-  {
    "club": "DUSC",
    "id": "50043516",
    "name": "Girls 2012/2013 GA II Blue"
+  },
+  {
+   "club": "East Islip Soccer Club",
+   "id": "40066107",
+   "name": "EAST ISLIP RED WOLVES"
   },
   {
    "club": "New York SC",
@@ -266,14 +261,19 @@
    "name": "Aspire 12/13"
   },
   {
-   "club": "Rye",
-   "id": "40075241",
-   "name": "Cougars"
+   "club": "Atlantic United SB/LGN SC",
+   "id": "50057597",
+   "name": "G2012/G2013 NAL (Tsunami II)"
+  },
+  {
+   "club": "Blau Weiss Gottschee",
+   "id": "50014743",
+   "name": "Blau Weiss Gottschee 2012/13 Girls"
   },
   {
    "club": "Quickstrike FC",
-   "id": "50043509",
-   "name": "Quickstrike FC N1 G2012/13"
+   "id": "50029059",
+   "name": "Quickstrike FC ECNL RL G2012/13"
   },
   {
    "club": "JP Soccer",
@@ -281,9 +281,14 @@
    "name": "G2012/13"
   },
   {
-   "club": "Blau Weiss Gottschee",
-   "id": "50014743",
-   "name": "Blau Weiss Gottschee 2012/13 Girls"
+   "club": "Quickstrike FC",
+   "id": "50043509",
+   "name": "Quickstrike FC N1 G2012/13"
+  },
+  {
+   "club": "Rye",
+   "id": "40075241",
+   "name": "Cougars"
   },
   {
    "club": "Clarkstown Soccer Club",
@@ -301,19 +306,14 @@
    "name": "G12/13 Lightning"
   },
   {
-   "club": "North Salem",
-   "id": "50043523",
-   "name": "Purple Tigers"
-  },
-  {
    "club": "Atletico FC",
    "id": "50043535",
    "name": "Atletico FC G2012/2013"
   },
   {
-   "club": "Beacon",
-   "id": "40053449",
-   "name": "GU14 Bolts"
+   "club": "North Salem",
+   "id": "50043523",
+   "name": "Purple Tigers"
   },
   {
    "club": "WNY Flash Academy",
@@ -331,9 +331,9 @@
    "name": "Quickstrike FC South G2012/13"
   },
   {
-   "club": "Sleepy Hollow",
-   "id": "40075017",
-   "name": "Thunder"
+   "club": "Beacon",
+   "id": "40053449",
+   "name": "GU14 Bolts"
   },
   {
    "club": "Glen Cove (LIJSL)",
@@ -346,19 +346,19 @@
    "name": "LISC Girls 2012/2013 Premier"
   },
   {
-   "club": "North East Reds FC - Long Island",
-   "id": "50014752",
-   "name": "DPL G12/13 (Red)"
-  },
-  {
    "club": "Carmel United",
    "id": "50014741",
    "name": "Crush"
   },
   {
-   "club": "Stars FC",
-   "id": "50014747",
-   "name": "G2012/2013"
+   "club": "North East Reds FC - Long Island",
+   "id": "50014752",
+   "name": "DPL G12/13 (Red)"
+  },
+  {
+   "club": "Sleepy Hollow",
+   "id": "40075017",
+   "name": "Thunder"
   },
   {
    "club": "Island FC",
@@ -371,14 +371,24 @@
    "name": "Ravens"
   },
   {
-   "club": "JP Soccer",
-   "id": "40037648",
-   "name": "G2012/13 Red"
+   "club": "Stars FC",
+   "id": "50014747",
+   "name": "G2012/2013"
   },
   {
    "club": "Hauppauge (LIJSL)",
    "id": "50043530",
    "name": "Lightning"
+  },
+  {
+   "club": "JP Soccer",
+   "id": "40037648",
+   "name": "G2012/13 Red"
+  },
+  {
+   "club": "Asphalt Green",
+   "id": "50043520",
+   "name": "Girls U14 NAL"
   },
   {
    "club": "Central Islip SC (LIJSL)",
@@ -389,11 +399,6 @@
    "club": "Garden City (LIJSL)",
    "id": "40078727",
    "name": "Glory"
-  },
-  {
-   "club": "Asphalt Green",
-   "id": "50043520",
-   "name": "Girls U14 NAL"
   },
   {
    "club": "Island Trees Soccer Club",
@@ -411,14 +416,19 @@
    "name": "Girls 2012/2013"
   },
   {
-   "club": "Atlantic United SB/LGN SC",
-   "id": "40061705",
-   "name": "G2012/G2013 NAL (Tsunami II)"
-  },
-  {
    "club": "Gotham Girls",
    "id": "40037542",
    "name": "2012/2013 Royals"
+  },
+  {
+   "club": "Brooklyn United Academy",
+   "id": "50029048",
+   "name": "BKU G12/13 National"
+  },
+  {
+   "club": "FC Dutchmen",
+   "id": "50014736",
+   "name": "FC Dutchmen Surf 2012/2013 U14g DPL"
   },
   {
    "club": "White Plains YS",
@@ -426,19 +436,14 @@
    "name": "G2012 Black"
   },
   {
-   "club": "Hillcrest FC",
-   "id": "40074984",
-   "name": "Allstars"
-  },
-  {
    "club": "SUSA FC",
    "id": "50029043",
    "name": "N1 G2012/13 (NYE)"
   },
   {
-   "club": "FC Dutchmen",
-   "id": "50014736",
-   "name": "FC Dutchmen Surf 2012/2013 U14g DPL"
+   "club": "Hillcrest FC",
+   "id": "40074984",
+   "name": "Allstars"
   },
   {
    "club": "Levittown Soccer Club (LIJSL)",
@@ -451,14 +456,14 @@
    "name": "Aspire 12/13 East"
   },
   {
-   "club": "Bellport",
-   "id": "50043511",
-   "name": "G12/13 Panthers"
-  },
-  {
    "club": "Albertson Soccer Club",
    "id": "40037729",
    "name": "G12/13 EDP"
+  },
+  {
+   "club": "Bellport",
+   "id": "50043511",
+   "name": "G12/13 Panthers"
   },
   {
    "club": "East Coast Surf",
@@ -471,16 +476,6 @@
    "name": "Eclipse"
   },
   {
-   "club": "Chappaqua",
-   "id": "40075020",
-   "name": "Dragons"
-  },
-  {
-   "club": "Cortlandt SC",
-   "id": "50043524",
-   "name": "United 2013"
-  },
-  {
    "club": "North Babylon Soccer Club (LIJSL)",
    "id": "40079279",
    "name": "North Babylon Wave FC"
@@ -491,14 +486,24 @@
    "name": "Storm G2012/2013"
   },
   {
+   "club": "Chappaqua",
+   "id": "40075020",
+   "name": "Dragons"
+  },
+  {
+   "club": "Showtime FC",
+   "id": "50057598",
+   "name": "Showtime FC GU14"
+  },
+  {
+   "club": "Cortlandt SC",
+   "id": "50043524",
+   "name": "United 2013"
+  },
+  {
    "club": "Force FC",
    "id": "40092688",
    "name": "(NY) ECNL RL G2012/13"
-  },
-  {
-   "club": "Brooklyn United Academy",
-   "id": "50029048",
-   "name": "BKU G12/13 National"
   },
   {
    "club": "North Rockland Soccer Association",
@@ -516,6 +521,11 @@
    "name": "GU14 Reign"
   },
   {
+   "club": "East Coast Surf",
+   "id": "50043517",
+   "name": "Dix Hills Surf EDP G2012/13"
+  },
+  {
    "club": "Rivertowns United",
    "id": "40075145",
    "name": "G13 Raptors"
@@ -524,11 +534,6 @@
    "club": "Lindenhurst Soccer Club (LIJSL)",
    "id": "40079012",
    "name": "Raptors"
-  },
-  {
-   "club": "East Coast Surf",
-   "id": "50043517",
-   "name": "Dix Hills Surf EDP G2012/13"
   },
   {
    "club": "Greater Long Beach (LIJSL)",
@@ -541,14 +546,14 @@
    "name": "East Coast Surf N1 G2012/13 White"
   },
   {
-   "club": "SUSA FC",
-   "id": "50029046",
-   "name": "G12/13 EDP"
-  },
-  {
    "club": "West Side",
    "id": "50043515",
    "name": "Red Bulls Gold G2012/13"
+  },
+  {
+   "club": "SUSA FC",
+   "id": "50029046",
+   "name": "G12/13 EDP"
   },
   {
    "club": "Riverdale",
@@ -566,14 +571,14 @@
    "name": "Met Oval - SSU Girls 2013/2014"
   },
   {
-   "club": "Lansdowne Yonkers",
-   "id": "40075370",
-   "name": "G2012"
-  },
-  {
    "club": "VOB Soccer Club (LIJSL)",
    "id": "40079623",
    "name": "Fury"
+  },
+  {
+   "club": "Lansdowne Yonkers",
+   "id": "40075370",
+   "name": "G2012"
   },
   {
    "club": "New Hyde Park Wildcats Soccer Club",
@@ -601,14 +606,14 @@
    "name": "Aces"
   },
   {
-   "club": "Greenburgh Utd",
-   "id": "40075283",
-   "name": "Reign"
-  },
-  {
    "club": "Long Island Slammers",
    "id": "50029044",
    "name": "N1 G2012/13 (NYE)"
+  },
+  {
+   "club": "Greenburgh Utd",
+   "id": "40075283",
+   "name": "Reign"
   },
   {
    "club": "Huntington Inter FC",
@@ -711,14 +716,14 @@
    "name": "Tide"
   },
   {
-   "club": "Rye Brook",
-   "id": "40075151",
-   "name": "Sirens"
-  },
-  {
    "club": "Floral Park (LIJSL)",
    "id": "50043529",
    "name": "Emerald Warriors"
+  },
+  {
+   "club": "Rye Brook",
+   "id": "40075151",
+   "name": "Sirens"
   },
   {
    "club": "VOB Soccer Club (LIJSL)",
@@ -726,14 +731,14 @@
    "name": "Shamrocks"
   },
   {
-   "club": "Bellport",
-   "id": "50043526",
-   "name": "G12/13 Pride (Blue)"
-  },
-  {
    "club": "Unique Ballers FC",
    "id": "40037836",
    "name": "UBFC 2012/13 Spirit"
+  },
+  {
+   "club": "Bellport",
+   "id": "50043526",
+   "name": "G12/13 Pride (Blue)"
   },
   {
    "club": "Harrison",
@@ -741,14 +746,14 @@
    "name": "Spirit"
   },
   {
-   "club": "Plainview Old Bethpage (LIJSL)",
-   "id": "40079638",
-   "name": "Ravens"
-  },
-  {
    "club": "LMFC",
    "id": "50014742",
    "name": "Premier 2012/13 Girls"
+  },
+  {
+   "club": "Plainview Old Bethpage (LIJSL)",
+   "id": "40079638",
+   "name": "Ravens"
   },
   {
    "club": "Merrick/South Merrick PAL",
@@ -761,14 +766,14 @@
    "name": "G2012"
   },
   {
-   "club": "Staten Island Soccer Club",
-   "id": "50043506",
-   "name": "SISC Lightning 2013 Girls"
-  },
-  {
    "club": "Met Oval",
    "id": "50052697",
    "name": "Met Oval Brooklyn City U14"
+  },
+  {
+   "club": "Staten Island Soccer Club",
+   "id": "50043506",
+   "name": "SISC Lightning 2013 Girls"
   },
   {
    "club": "Longwood Soccer Club",
@@ -792,7 +797,7 @@
   },
   {
    "club": "Buffalo Pro Soccer Academy",
-   "id": "40023110",
+   "id": "50056891",
    "name": "Buffalo Pro Soccer USL Academy U14G"
   },
   {
@@ -802,7 +807,7 @@
   },
   {
    "club": "Buffalo Stallions",
-   "id": "40023522",
+   "id": "50056892",
    "name": "Buffalo Stallions N1 G2012/13 NY"
   },
   {
@@ -824,6 +829,11 @@
    "club": "East Islip Soccer Club",
    "id": "40066108",
    "name": "Cubs"
+  },
+  {
+   "club": "Empire State Youth Soccer Club",
+   "id": "50029056",
+   "name": "970 United Girls U14"
   },
   {
    "club": "Our Lady Queen of Peace",
@@ -894,11 +904,6 @@
    "club": "ROC SC",
    "id": "40147158",
    "name": "Roc SC N1 G2012/13"
-  },
-  {
-   "club": "Showtime FC",
-   "id": "40180668",
-   "name": "Showtime FC GU14"
   },
   {
    "club": "ROC SC",

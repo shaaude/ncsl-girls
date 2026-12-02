@@ -1,14 +1,19 @@
 {
  "age": "GU19",
  "age_slug": "u19",
- "fetched_at": "2026-11-24T18:08:38.709506+00:00",
+ "fetched_at": "2026-12-02T03:18:52.107784+00:00",
  "state": "AZ",
  "state_slug": "arizona",
  "teams": [
   {
    "club": "SC del Sol",
-   "id": "40071088",
+   "id": "50057693",
    "name": "GA 08/09"
+  },
+  {
+   "club": "FC Tucson Youth Soccer",
+   "id": "40070973",
+   "name": "08/09 GA"
   },
   {
    "club": "Arizona Arsenal Soccer Club",
@@ -21,24 +26,24 @@
    "name": "Utah Royals FC AZ ECNL G2008/09"
   },
   {
-   "club": "FC Tucson Youth Soccer",
-   "id": "40070973",
-   "name": "08/09 GA"
-  },
-  {
    "club": "Utah Royals FC - AZ",
    "id": "50054917",
    "name": "Utah Royals FC-AZ RL G2008/09"
   },
   {
-   "club": "Arizona Arsenal Soccer Club",
-   "id": "50054918",
-   "name": "Arizona Arsenal ECNL RL G2008/09"
-  },
-  {
    "club": "Phoenix Rising FC",
    "id": "50054913",
    "name": "ECNL G2008/09"
+  },
+  {
+   "club": "Phoenix Rising FC",
+   "id": "50031102",
+   "name": "ECNL RL G2008/09"
+  },
+  {
+   "club": "Arizona Arsenal Soccer Club",
+   "id": "50054918",
+   "name": "Arizona Arsenal ECNL RL G2008/09"
   },
   {
    "club": "Arizona Arsenal Soccer Club",
@@ -61,6 +66,11 @@
    "name": "Tuzos Academy 08 G NL"
   },
   {
+   "club": "RSL-AZ Southern AZ",
+   "id": "50031101",
+   "name": "U18G Pacheco"
+  },
+  {
    "club": "CCV STARS",
    "id": "50031114",
    "name": "CCV Stars ECNL RL G2008/09 (U19)"
@@ -71,9 +81,14 @@
    "name": "U19G Hansen Royals DPL"
   },
   {
-   "club": "Phoenix Rising FC",
-   "id": "40206340",
-   "name": "ECNL RL G2008/09"
+   "club": "Arizona Soccer Club",
+   "id": "40019717",
+   "name": "N1L G2008/09"
+  },
+  {
+   "club": "Excel Soccer Academy",
+   "id": "50024796",
+   "name": "U19G DPL"
   },
   {
    "club": "East Valley/NSFC",
@@ -82,8 +97,8 @@
   },
   {
    "club": "Phoenix Rising FC",
-   "id": "50000834",
-   "name": "Scottsdale N1 G2007/09 AZ"
+   "id": "40206340",
+   "name": "ECNL RL G2008/09"
   },
   {
    "club": "Southern Arizona Soccer Club",
@@ -91,14 +106,29 @@
    "name": "SASC U19G Cardinals Lopez"
   },
   {
-   "club": "Arizona Soccer Club",
-   "id": "50054916",
-   "name": "ECNL RL G2008/09"
+   "club": "Phoenix Rising FC",
+   "id": "50000834",
+   "name": "Scottsdale N1 G2007/09 AZ"
   },
   {
-   "club": "CCV STARS",
-   "id": "40206199",
-   "name": "ECNL RL G2007/08"
+   "club": "SC del Sol",
+   "id": "50031103",
+   "name": "U-18 (2008-12) Girls Yuma Academy"
+  },
+  {
+   "club": "Kingman SC",
+   "id": "40114681",
+   "name": "G18U: Mike's Gas N Grub"
+  },
+  {
+   "club": "Kingman SC",
+   "id": "40114674",
+   "name": "G18U: Premier Title"
+  },
+  {
+   "club": "RSL-AZ West Valley",
+   "id": "50000799",
+   "name": "RSL WV U18 GIRLS N1L"
   },
   {
    "club": "Phoenix Premier FC",
@@ -111,9 +141,19 @@
    "name": "Phoenix Rush N1 G2008/09 (AZ)"
   },
   {
+   "club": "Arizona Soccer Club",
+   "id": "50054916",
+   "name": "ECNL RL G2008/09"
+  },
+  {
    "club": "CCV STARS",
    "id": "50000833",
    "name": "CCV Stars U19 Girls Surprise N1"
+  },
+  {
+   "club": "CCV STARS",
+   "id": "40206199",
+   "name": "ECNL RL G2007/08"
   },
   {
    "club": "Arizona Surf Soccer Club",
@@ -121,13 +161,13 @@
    "name": "Pima U18G DPL - Torres"
   },
   {
-   "club": "Arizona Arsenal Soccer Club",
-   "id": "50000827",
+   "club": "Phoenix Rising FC",
+   "id": "50024798",
    "name": "U19G DPL"
   },
   {
-   "club": "Phoenix Rising FC",
-   "id": "50024798",
+   "club": "Arizona Arsenal Soccer Club",
+   "id": "50000827",
    "name": "U19G DPL"
   },
   {
@@ -141,14 +181,34 @@
    "name": "Select 07/08G Red"
   },
   {
+   "club": "Southern Arizona Soccer Club",
+   "id": "50000797",
+   "name": "SASC U18G Cardinals HS"
+  },
+  {
+   "club": "Arizona Soccer Club",
+   "id": "50000798",
+   "name": "U19G DPL"
+  },
+  {
    "club": "SC del Sol",
    "id": "50000838",
    "name": "Aspire 08/09"
   },
   {
+   "club": "RSL-AZ Yuma",
+   "id": "50031099",
+   "name": "RSL-AZ Yuma U18 Girls Huff Royals"
+  },
+  {
    "club": "North Scottsdale Soccer Club",
    "id": "40041913",
    "name": "Scottsdale 08 Sandsharks Select Girls"
+  },
+  {
+   "club": "NOS Santos SC",
+   "id": "50000800",
+   "name": "U18/19 Girls Blue"
   },
   {
    "club": "Phoenix Rising FC",
@@ -161,9 +221,9 @@
    "name": "PSG 09/10 Blue Ladies"
   },
   {
-   "club": "RSL-AZ Southern AZ",
-   "id": "50024799",
-   "name": "U19G DPL"
+   "club": "North Valley FC Arizona",
+   "id": "50031113",
+   "name": "NVFCA GU19 NL Premier"
   },
   {
    "club": "East Valley/NSFC",
@@ -171,9 +231,14 @@
    "name": "East Valley FC 08/09G Morales"
   },
   {
-   "club": "North Valley FC Arizona",
-   "id": "50031113",
-   "name": "NVFCA GU19 NL Premier"
+   "club": "RSL-AZ Southern AZ",
+   "id": "50024799",
+   "name": "U19G DPL"
+  },
+  {
+   "club": "Flagstaff SC",
+   "id": "50031100",
+   "name": "FSC United U18 Girls N1L"
   },
   {
    "club": "North Scottsdale Soccer Club",
@@ -186,9 +251,24 @@
    "name": "Pima U18G"
   },
   {
+   "club": "FC Tucson Youth Soccer",
+   "id": "50025386",
+   "name": "U18 (2009) Girls Soul Warriors"
+  },
+  {
    "club": "Athletic Soccer Club (AZ)",
    "id": "50020336",
    "name": "ASC GU19 EV (SERVICE)"
+  },
+  {
+   "club": "Epic Soccer Club",
+   "id": "40011407",
+   "name": "ESC - Girls Red 2009/10"
+  },
+  {
+   "club": "RSL-AZ Southern AZ",
+   "id": "40012606",
+   "name": "U18G PCJSL"
   },
   {
    "club": "Arizona Arsenal Soccer Club",

@@ -1,7 +1,7 @@
 {
  "age": "GU13",
  "age_slug": "u13",
- "fetched_at": "2026-11-24T18:42:42.136741+00:00",
+ "fetched_at": "2026-12-02T03:52:42.193765+00:00",
  "state": "MN",
  "state_slug": "minnesota",
  "teams": [
@@ -11,14 +11,14 @@
    "name": "GA 13/14"
   },
   {
-   "club": "CC United Soccer Club",
-   "id": "50051850",
-   "name": "N1 G2013/14"
-  },
-  {
    "club": "Minnesota Thunder Academy",
    "id": "40090223",
    "name": "MN Thunder Academy ECNL G2013/14"
+  },
+  {
+   "club": "CC United Soccer Club",
+   "id": "50051850",
+   "name": "N1 G2013/14"
   },
   {
    "club": "Minnesota Rush",
@@ -46,14 +46,14 @@
    "name": "ECNL RL G2013/14"
   },
   {
-   "club": "EPSC",
-   "id": "50051864",
-   "name": "TCSL Cities G2013/14 Grey"
-  },
-  {
    "club": "Bloomington United",
    "id": "50051857",
    "name": "TCSL Regional G2013/14 Royal"
+  },
+  {
+   "club": "EPSC",
+   "id": "50051864",
+   "name": "TCSL Cities G2013/14 Grey"
   },
   {
    "club": "North United SC",
@@ -96,6 +96,11 @@
    "name": "ECNL RL G2013/14"
   },
   {
+   "club": "EPSC",
+   "id": "50040931",
+   "name": "TCSL Regional G2013/14 Red"
+  },
+  {
    "club": "North Surf",
    "id": "40182456",
    "name": "TCSL Cities G2013/14 White"
@@ -106,14 +111,14 @@
    "name": "TCSL Cities G2013/14 Gold"
   },
   {
-   "club": "EPSC",
-   "id": "50040931",
-   "name": "TCSL Regional G2013/14 Red"
-  },
-  {
    "club": "Prior Lake SC",
    "id": "50040922",
    "name": "TCSL Regional G2013/14 Navy"
+  },
+  {
+   "club": "Mahtomedi Soccer Association",
+   "id": "50051863",
+   "name": "TCSL Regional G2013/14 Zephyrs Gold"
   },
   {
    "club": "United FC Rush",
@@ -121,23 +126,13 @@
    "name": "N1 G2013/14"
   },
   {
-   "club": "Manitou FC",
-   "id": "50051854",
-   "name": "TCSL State G2013/14"
-  },
-  {
-   "club": "Keliix-Intra Soccer Club",
-   "id": "50011648",
-   "name": "ECNL RL G2013/14"
-  },
-  {
    "club": "Salvo SC",
    "id": "40112040",
    "name": "GA 13/14"
   },
   {
-   "club": "MapleBrook SC",
-   "id": "50011643",
+   "club": "Keliix-Intra Soccer Club",
+   "id": "50011648",
    "name": "ECNL RL G2013/14"
   },
   {
@@ -146,9 +141,14 @@
    "name": "TCSL Regional G2013/14"
   },
   {
-   "club": "Minneapolis United",
-   "id": "50051862",
-   "name": "TCSL State G2013/14 Copa"
+   "club": "MapleBrook SC",
+   "id": "50011643",
+   "name": "ECNL RL G2013/14"
+  },
+  {
+   "club": "Manitou FC",
+   "id": "50051854",
+   "name": "TCSL State G2013/14"
   },
   {
    "club": "Fusion Soccer Club",
@@ -156,19 +156,9 @@
    "name": "TCSL Regional G2013/14 Select 2"
   },
   {
-   "club": "Mahtomedi Soccer Association",
-   "id": "50051863",
-   "name": "TCSL Regional G2013/14 Zephyrs Gold"
-  },
-  {
-   "club": "Lakeville Soccer Club",
-   "id": "50040921",
-   "name": "N1 G2013/14"
-  },
-  {
-   "club": "Edina Soccer Club",
-   "id": "50040923",
-   "name": "TCSL State G2013/14 Black"
+   "club": "Minneapolis United",
+   "id": "50051862",
+   "name": "TCSL State G2013/14 Copa"
   },
   {
    "club": "St. Paul Blackhawks",
@@ -176,19 +166,19 @@
    "name": "TCSL Regional G2013/14 Black"
   },
   {
+   "club": "Lakeville Soccer Club",
+   "id": "50040921",
+   "name": "N1 G2013/14"
+  },
+  {
    "club": "North Surf",
    "id": "50011652",
    "name": "ECNL RL G2013/14"
   },
   {
-   "club": "Tonka United SA",
-   "id": "50040924",
-   "name": "TCSL State G2013/14 Academy"
-  },
-  {
-   "club": "Legacy FC",
-   "id": "50040932",
-   "name": "TCSL State G2013/14 Elite"
+   "club": "Edina Soccer Club",
+   "id": "50040923",
+   "name": "TCSL State G2013/14 Black"
   },
   {
    "club": "Fusion Soccer Club",
@@ -201,9 +191,9 @@
    "name": "ECNL RL G2013/14"
   },
   {
-   "club": "CC United Soccer Club",
-   "id": "50040930",
-   "name": "TCSL State G2013/14"
+   "club": "Legacy FC",
+   "id": "50040932",
+   "name": "TCSL State G2013/14 Elite"
   },
   {
    "club": "Minneapolis United",
@@ -216,9 +206,19 @@
    "name": "ECNL RL G2013/14"
   },
   {
-   "club": "Park Valley United FC",
-   "id": "40182028",
+   "club": "Tonka United SA",
+   "id": "50040924",
+   "name": "TCSL State G2013/14 Academy"
+  },
+  {
+   "club": "CC United Soccer Club",
+   "id": "50040930",
    "name": "TCSL State G2013/14"
+  },
+  {
+   "club": "Minnesota Rush",
+   "id": "50040928",
+   "name": "TCSL Regional G2013/14 EDT 1"
   },
   {
    "club": "Minneapolis United",
@@ -226,9 +226,19 @@
    "name": "N1 G2013/14"
   },
   {
-   "club": "Minnesota Rush",
-   "id": "50040928",
-   "name": "TCSL Regional G2013/14 EDT 1"
+   "club": "Cottage Grove United SC",
+   "id": "50051856",
+   "name": "TCSL Regional G2013/14"
+  },
+  {
+   "club": "Park Valley United FC",
+   "id": "40182028",
+   "name": "TCSL State G2013/14"
+  },
+  {
+   "club": "Orono Westonka Soccer Club",
+   "id": "50051858",
+   "name": "TCSL Regional G2013/14"
   },
   {
    "club": "Shakopee SA",
@@ -241,29 +251,14 @@
    "name": "TCSL Regional G2013/14 - Soukup"
   },
   {
-   "club": "Cottage Grove United SC",
-   "id": "50051856",
-   "name": "TCSL Regional G2013/14"
-  },
-  {
    "club": "Fusion Soccer Club",
    "id": "40019213",
    "name": "N1 G2013/14"
   },
   {
-   "club": "Orono Westonka Soccer Club",
-   "id": "50051858",
-   "name": "TCSL Regional G2013/14"
-  },
-  {
    "club": "East Ridge Soccer Club",
    "id": "50051855",
    "name": "TCSL State G2013/14 Black"
-  },
-  {
-   "club": "Lakeville Soccer Club",
-   "id": "50040927",
-   "name": "TCSL State G2013/14 Gold"
   },
   {
    "club": "Fusion Soccer Club",
@@ -274,6 +269,11 @@
    "club": "Minnesota Thunder Academy",
    "id": "40093287",
    "name": "MN Thunder Academy ECNL RL G2013/14"
+  },
+  {
+   "club": "Lakeville Soccer Club",
+   "id": "50040927",
+   "name": "TCSL State G2013/14 Gold"
   },
   {
    "club": "Cottage Grove United SC",
