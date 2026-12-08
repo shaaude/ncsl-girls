@@ -1,10 +1,15 @@
 {
  "age": "GU14",
  "age_slug": "u14",
- "fetched_at": "2026-12-02T04:14:58.884641+00:00",
+ "fetched_at": "2026-12-08T19:56:57.287700+00:00",
  "state": "OH",
  "state_slug": "ohio",
  "teams": [
+  {
+   "club": "Cincinnati United Soccer Club",
+   "id": "50058152",
+   "name": "GA 12/13"
+  },
   {
    "club": "Cleveland Force SC",
    "id": "50015840",
@@ -14,11 +19,6 @@
    "club": "Ohio Premier",
    "id": "50015842",
    "name": "Ohio Premier ECNL G2012/13"
-  },
-  {
-   "club": "Cincinnati United Soccer Club",
-   "id": "40070750",
-   "name": "GA 12/13"
   },
   {
    "club": "Ohio Elite Soccer Academy",
@@ -61,14 +61,14 @@
    "name": "Ohio Premier ECNL RL G2012/13"
   },
   {
-   "club": "Little Miami FC",
-   "id": "50015814",
-   "name": "LMFC U14G Elite"
-  },
-  {
    "club": "T3 Futbol Club",
    "id": "50029432",
    "name": "T3FC ECNL RL G2012/13"
+  },
+  {
+   "club": "Little Miami FC",
+   "id": "50015814",
+   "name": "LMFC U14G Elite"
   },
   {
    "club": "Sporting Queen City",
@@ -96,14 +96,19 @@
    "name": "Oregon Crew FC GU14"
   },
   {
+   "club": "Ohio Strikers United",
+   "id": "40023499",
+   "name": "OSUG13Black"
+  },
+  {
    "club": "Oakwood United SC",
    "id": "50015799",
    "name": "Oakwood United - G12/13 Gold"
   },
   {
-   "club": "Ohio Strikers United",
-   "id": "40023499",
-   "name": "OSUG13Black"
+   "club": "Club Ohio",
+   "id": "50015835",
+   "name": "GA 12/13"
   },
   {
    "club": "Cincinnati United Soccer Club",
@@ -114,11 +119,6 @@
    "club": "Fairfield Optimist Soccer Club",
    "id": "50029406",
    "name": "FOSC N1 G2012/13 Elite (OH)"
-  },
-  {
-   "club": "Club Ohio",
-   "id": "50015835",
-   "name": "GA 12/13"
   },
   {
    "club": "Warrior Soccer Club",
@@ -141,6 +141,11 @@
    "name": "TFA N1 G2012-13 Elite OH"
   },
   {
+   "club": "FC Dayton",
+   "id": "50044248",
+   "name": "FC Dayton ECNL RL G2012/13"
+  },
+  {
    "club": "GTFC Impact",
    "id": "50015847",
    "name": "Impact GFC GU14 Premier"
@@ -149,11 +154,6 @@
    "club": "Anthony Wayne United SC",
    "id": "50029426",
    "name": "AW United u14 Girls Blue"
-  },
-  {
-   "club": "FC Dayton",
-   "id": "50044248",
-   "name": "FC Dayton ECNL RL G2012/13"
   },
   {
    "club": "Appleseed Premier",
@@ -181,6 +181,11 @@
    "name": "Elite FC N1 Girls 2012/13"
   },
   {
+   "club": "Internationals SC",
+   "id": "40092963",
+   "name": "ECNL RL G2012/13"
+  },
+  {
    "club": "GTFC IMPACT",
    "id": "50015831",
    "name": "GTFC IMPACT GIRLS U14 WEST"
@@ -189,6 +194,11 @@
    "club": "Worthington United",
    "id": "50044226",
    "name": "Worthington United 94 U14 Girls Navy 1"
+  },
+  {
+   "club": "Cincinnati United Soccer Club",
+   "id": "40023650",
+   "name": "CUSC N1 G2012/13 Premier Black (OH)"
   },
   {
    "club": "Bellbrook Soccer Association",
@@ -201,34 +211,9 @@
    "name": "KHE Columbus GU14 DPL"
   },
   {
-   "club": "Cincinnati United Soccer Club",
-   "id": "40023650",
-   "name": "CUSC N1 G2012/13 Premier Black (OH)"
-  },
-  {
-   "club": "Internationals SC",
-   "id": "40092963",
-   "name": "ECNL RL G2012/13"
-  },
-  {
-   "club": "Total Futbol Academy (OH)",
-   "id": "50015812",
-   "name": "TFA G2012-13 Premier"
-  },
-  {
-   "club": "ISC Storm",
-   "id": "50022162",
-   "name": "ISC STORM G12 Lightning"
-  },
-  {
    "club": "Ohio Premier",
    "id": "50015775",
    "name": "Ohio Premier N1 Girls 2012/2013 GLA (OH)"
-  },
-  {
-   "club": "Springboro Force SC",
-   "id": "50015800",
-   "name": "Springboro Force G2031"
   },
   {
    "club": "Cleveland Force SC",
@@ -236,9 +221,24 @@
    "name": "Cleveland Force SC ECNL RL G2012/13"
   },
   {
-   "club": "Canton Akron United Force",
-   "id": "50044244",
-   "name": "CAU ECNLRL U14 G2012/2013"
+   "club": "Total Futbol Academy (OH)",
+   "id": "50015812",
+   "name": "TFA G2012-13 Premier"
+  },
+  {
+   "club": "Springboro Force SC",
+   "id": "50015800",
+   "name": "Springboro Force G2031"
+  },
+  {
+   "club": "ISC Storm",
+   "id": "50022162",
+   "name": "ISC STORM G12 Lightning"
+  },
+  {
+   "club": "Mercury",
+   "id": "50029434",
+   "name": "Mercury ECNL RL G2012/13"
   },
   {
    "club": "Cleveland Football Academy",
@@ -246,9 +246,9 @@
    "name": "Cleveland Football Academy (CFA) U14 Girls"
   },
   {
-   "club": "Mercury",
-   "id": "50029434",
-   "name": "Mercury ECNL RL G2012/13"
+   "club": "Canton Akron United Force",
+   "id": "50044244",
+   "name": "CAU ECNLRL U14 G2012/2013"
   },
   {
    "club": "Cincinnati United Soccer Club",
@@ -261,11 +261,6 @@
    "name": "MSC Express Girls U14"
   },
   {
-   "club": "FC Storm",
-   "id": "50015804",
-   "name": "FC Storm GU14 Premier 1"
-  },
-  {
    "club": "Austintown Junior SL",
    "id": "50022164",
    "name": "Austintown U14 girls"
@@ -276,9 +271,9 @@
    "name": "GTFC Impact ECNL RL G2012/13"
   },
   {
-   "club": "STAR Rush Cincinnati",
-   "id": "50015816",
-   "name": "STAR Rush U14G Blue"
+   "club": "FC Storm",
+   "id": "50015804",
+   "name": "FC Storm GU14 Premier 1"
   },
   {
    "club": "Perrysburg SC",
@@ -291,6 +286,16 @@
    "name": "Columbus Force ECNL RL G2012/13"
   },
   {
+   "club": "Canton Akron United Force",
+   "id": "40092116",
+   "name": "Canton Force ECNL RL G2012/13"
+  },
+  {
+   "club": "STAR Rush Cincinnati",
+   "id": "50015816",
+   "name": "STAR Rush U14G Blue"
+  },
+  {
    "club": "Elite FC",
    "id": "50044245",
    "name": "Elite FC ECNL RL G2012/13"
@@ -301,39 +306,9 @@
    "name": "Internationals SC N1 Girls 2012/2013 GLA (OH)"
   },
   {
-   "club": "Canton Akron United Force",
-   "id": "40092116",
-   "name": "Canton Force ECNL RL G2012/13"
-  },
-  {
-   "club": "Sporting Columbus",
-   "id": "50015778",
-   "name": "Sporting Columbus United Girls 2031 North N1"
-  },
-  {
-   "club": "Club Ohio",
-   "id": "50015836",
-   "name": "Aspire 12/13"
-  },
-  {
-   "club": "Kings Hammer Columbus",
-   "id": "50029425",
-   "name": "KHA New Albany U14G Black"
-  },
-  {
    "club": "Internationals SC",
    "id": "50044225",
    "name": "Internationals SC N1 Girls 2012/2013 Premier (OH)"
-  },
-  {
-   "club": "Club Ohio",
-   "id": "50015820",
-   "name": "Club Ohio North U14G Green"
-  },
-  {
-   "club": "Columbus United",
-   "id": "50015832",
-   "name": "Aspire 12/13"
   },
   {
    "club": "Manta United Soccer Club",
@@ -341,14 +316,24 @@
    "name": "Manta ECNL RL G2012/13"
   },
   {
+   "club": "Kings Hammer Columbus",
+   "id": "50029425",
+   "name": "KHA New Albany U14G Black"
+  },
+  {
+   "club": "Sporting Columbus",
+   "id": "50015778",
+   "name": "Sporting Columbus United Girls 2031 North N1"
+  },
+  {
+   "club": "Columbus United",
+   "id": "50015832",
+   "name": "Aspire 12/13"
+  },
+  {
    "club": "Central Ohio Elite",
    "id": "50015819",
    "name": "COE U14G State"
-  },
-  {
-   "club": "GTFC Impact",
-   "id": "50015813",
-   "name": "Impact GFC GU14 Blue"
   },
   {
    "club": "Ohio Galaxies FC",
@@ -356,14 +341,19 @@
    "name": "Ohio Galaxies FC ECNL RL G2012/13"
   },
   {
-   "club": "STAR Rush",
-   "id": "50022168",
-   "name": "STAR Rush GU14 Blue"
+   "club": "Club Ohio",
+   "id": "50015820",
+   "name": "Club Ohio North U14G Green"
   },
   {
-   "club": "Cincinnati United Soccer Club",
-   "id": "50029412",
-   "name": "CUSC GU14 North Elite 1"
+   "club": "Club Ohio",
+   "id": "50015836",
+   "name": "Aspire 12/13"
+  },
+  {
+   "club": "GTFC Impact",
+   "id": "50015813",
+   "name": "Impact GFC GU14 Blue"
   },
   {
    "club": "Worthington United",
@@ -371,14 +361,39 @@
    "name": "WSP Wildcats 2012/13 Girls"
   },
   {
+   "club": "STAR Rush",
+   "id": "50022168",
+   "name": "STAR Rush GU14 Blue"
+  },
+  {
+   "club": "Croatia Jrs",
+   "id": "50015786",
+   "name": "Croatia Juniors N1 Girls 2012/2013 (OH)"
+  },
+  {
+   "club": "Cincinnati United Soccer Club",
+   "id": "50029412",
+   "name": "CUSC GU14 North Elite 1"
+  },
+  {
    "club": "Genoa Premier United",
    "id": "50015850",
    "name": "Genoa Premier United GU14"
   },
   {
+   "club": "Cuyahoga Valley Soccer Academy",
+   "id": "50022169",
+   "name": "Cuyahoga Valley Soccer Academy - ECNL RL G2012/13"
+  },
+  {
    "club": "ESSL Arsenal",
    "id": "40068651",
    "name": "ESSL 14U Girls Green"
+  },
+  {
+   "club": "Club Ohio",
+   "id": "50015782",
+   "name": "Club Ohio East U14G Green N1 (OH)"
   },
   {
    "club": "Marauders Premier Football Club",
@@ -391,24 +406,9 @@
    "name": "NWC Alliance N1 G2012/13 Girls Elite (OH)"
   },
   {
-   "club": "Club Ohio",
-   "id": "50015782",
-   "name": "Club Ohio East U14G Green N1 (OH)"
-  },
-  {
-   "club": "Lancaster Select Soccer Association (LSSA)",
-   "id": "50015795",
-   "name": "LSSA U14 Girls"
-  },
-  {
    "club": "Shelby County Youth Soccer",
    "id": "50015808",
    "name": "WOU G12/13"
-  },
-  {
-   "club": "Tempest FC",
-   "id": "50015801",
-   "name": "TempesTFC G12/13 Premier"
   },
   {
    "club": "Total Futbol Academy (OH)",
@@ -416,9 +416,9 @@
    "name": "TFA G2012-13 Gold"
   },
   {
-   "club": "Soccer Vision Academy Girls",
-   "id": "40072912",
-   "name": "Soccer Vision Academy 2013 Girls"
+   "club": "Tempest FC",
+   "id": "50015801",
+   "name": "TempesTFC G12/13 Premier"
   },
   {
    "club": "Club Ohio",
@@ -426,14 +426,9 @@
    "name": "Club Ohio Marietta U14G"
   },
   {
-   "club": "Croatia Jrs",
-   "id": "50015786",
-   "name": "Croatia Juniors N1 Girls 2012/2013 (OH)"
-  },
-  {
-   "club": "Cuyahoga Valley Soccer Academy",
-   "id": "50022169",
-   "name": "Cuyahoga Valley Soccer Academy - ECNL RL G2012/13"
+   "club": "Appleseed Premier",
+   "id": "50044237",
+   "name": "Appleseed Premier U14G White"
   },
   {
    "club": "Ida Soccer Club",
@@ -441,14 +436,14 @@
    "name": "Ida SC G2013"
   },
   {
+   "club": "Soccer Vision Academy Girls",
+   "id": "40072912",
+   "name": "Soccer Vision Academy 2013 Girls"
+  },
+  {
    "club": "Oakwood United SC",
    "id": "40042071",
    "name": "Oakwood United - G12/13 Navy"
-  },
-  {
-   "club": "Appleseed Premier",
-   "id": "50044237",
-   "name": "Appleseed Premier U14G White"
   },
   {
    "club": "On Goal Passion FC",
@@ -456,14 +451,14 @@
    "name": "Passion FC 2012/2013G Gray"
   },
   {
-   "club": "Troy Rattlers",
-   "id": "50015845",
-   "name": "Troy Rattlers SC U14 Girls"
-  },
-  {
    "club": "Mercury",
    "id": "50029407",
    "name": "Mercury G2012/13 N1"
+  },
+  {
+   "club": "Troy Rattlers",
+   "id": "50015845",
+   "name": "Troy Rattlers SC U14 Girls"
   },
   {
    "club": "Toledo Celtics",
@@ -476,19 +471,14 @@
    "name": "Liederkranz U14"
   },
   {
-   "club": "Northern Buckeye United SC",
-   "id": "50029429",
-   "name": "Northern Buckeye United 2013"
-  },
-  {
    "club": "T3 Futbol Club",
    "id": "50015787",
    "name": "T3FC N1 G2012/13 WEST (OH)"
   },
   {
-   "club": "Kolping SC",
-   "id": "50029414",
-   "name": "Kolping SC G31 Orange"
+   "club": "Northern Buckeye United SC",
+   "id": "50029429",
+   "name": "Northern Buckeye United 2013"
   },
   {
    "club": "Stark United Premier SC",
@@ -496,9 +486,9 @@
    "name": "Stark United Premier N1 Girls 12/13 U14 Black - OH"
   },
   {
-   "club": "Pleasant Ridge Football Club",
-   "id": "50015822",
-   "name": "Pleasant Ridge Football Club G2013"
+   "club": "Kolping SC",
+   "id": "50029414",
+   "name": "Kolping SC G31 Orange"
   },
   {
    "club": "SP Soccer Academy",
@@ -506,19 +496,9 @@
    "name": "SP Soccer Academy 2013 Girls Blue"
   },
   {
-   "club": "Mercury",
-   "id": "50022161",
-   "name": "BSC Premier G12/13"
-  },
-  {
-   "club": "AC Elite",
-   "id": "50044246",
-   "name": "AC Elite G12"
-  },
-  {
-   "club": "Kolping SC",
-   "id": "50015810",
-   "name": "Kolping SC G31 Fall"
+   "club": "Pleasant Ridge Football Club",
+   "id": "50015822",
+   "name": "Pleasant Ridge Football Club G2013"
   },
   {
    "club": "ESSL Arsenal",
@@ -526,9 +506,24 @@
    "name": "ESSL 14U Girls Black"
   },
   {
-   "club": "Kings Hammer Cincinnati",
-   "id": "50015776",
-   "name": "U14G DPL"
+   "club": "AC Elite",
+   "id": "50044246",
+   "name": "AC Elite G12"
+  },
+  {
+   "club": "Lancaster Select Soccer Association (LSSA)",
+   "id": "50015795",
+   "name": "LSSA U14 Girls"
+  },
+  {
+   "club": "Kolping SC",
+   "id": "50015810",
+   "name": "Kolping SC G31 Fall"
+  },
+  {
+   "club": "Mercury",
+   "id": "50022161",
+   "name": "BSC Premier G12/13"
   },
   {
    "club": "Northwest FC",
@@ -536,9 +531,9 @@
    "name": "Northwest FC U14G Orange"
   },
   {
-   "club": "Jackson Fury Soccer Club",
-   "id": "50022163",
-   "name": "Jackson Fury 2012/13 Girls"
+   "club": "Kings Hammer Cincinnati",
+   "id": "50015776",
+   "name": "U14G DPL"
   },
   {
    "club": "Defiance SA",
@@ -546,14 +541,19 @@
    "name": "Defiance Strikers Girls 2013/2012"
   },
   {
+   "club": "Salem Youth Soccer League",
+   "id": "50015839",
+   "name": "Salem U14 Girls"
+  },
+  {
    "club": "Butler United SC",
    "id": "50044231",
    "name": "BUSC G12/13 Hurricanes"
   },
   {
-   "club": "Salem Youth Soccer League",
-   "id": "50015839",
-   "name": "Salem U14 Girls"
+   "club": "Liberty Benton SA",
+   "id": "40068673",
+   "name": "LB Eagles 2013 Travel"
   },
   {
    "club": "Ohio Galaxies FC",
@@ -561,9 +561,9 @@
    "name": "Ohio Galaxies FC N1 G2012/13 Black (OH)"
   },
   {
-   "club": "Liberty Benton SA",
-   "id": "40068673",
-   "name": "LB Eagles 2013 Travel"
+   "club": "Legend SC",
+   "id": "40063295",
+   "name": "Legend SC U14 Girls"
   },
   {
    "club": "Cincinnati United Soccer Club",
@@ -576,14 +576,9 @@
    "name": "CUSC GU14 South Elite I"
   },
   {
-   "club": "Legend SC",
-   "id": "40063295",
-   "name": "Legend SC U14 Girls"
-  },
-  {
-   "club": "Cleveland Kickers Soccer Club",
-   "id": "40072826",
-   "name": "Cleveland Kickers U14 Girls"
+   "club": "Jackson Fury Soccer Club",
+   "id": "50022163",
+   "name": "Jackson Fury 2012/13 Girls"
   },
   {
    "club": "Grove City Kids Association",
@@ -591,9 +586,9 @@
    "name": "GCKA U14G"
   },
   {
-   "club": "Cleveland Cobras",
-   "id": "50044242",
-   "name": "Cleveland Cobras U14 Girls"
+   "club": "Canal Winchester Soccer Club",
+   "id": "50052975",
+   "name": "Canal Winchester SC 2013G"
   },
   {
    "club": "GTFC IMPACT",
@@ -611,14 +606,9 @@
    "name": "Northern Alliance U14"
   },
   {
-   "club": "Canal Winchester Soccer Club",
-   "id": "50052975",
-   "name": "Canal Winchester SC 2013G"
-  },
-  {
-   "club": "Northwest Cincy Soccer Coalition",
-   "id": "50029419",
-   "name": "Northwest Cincy SC G12/13 Phoenix"
+   "club": "Cleveland Cobras",
+   "id": "50044242",
+   "name": "Cleveland Cobras U14 Girls"
   },
   {
    "club": "FC Storm",
@@ -626,34 +616,9 @@
    "name": "FC Storm GU14 Premier 2"
   },
   {
-   "club": "All American FC Patriots",
-   "id": "50044241",
-   "name": "All American FC G2013"
-  },
-  {
-   "club": "Cincinnati West",
-   "id": "50015811",
-   "name": "CWSC GU14 Academy Red"
-  },
-  {
-   "club": "Hubbard Eagles Soccer Club",
-   "id": "50015837",
-   "name": "U14 Girls"
-  },
-  {
    "club": "Cleveland Kickers Soccer Club",
-   "id": "50054736",
-   "name": "Cleveland Kickers U13 Girls"
-  },
-  {
-   "club": "Mercury",
-   "id": "50029421",
-   "name": "Mercury G2012/13 West"
-  },
-  {
-   "club": "Franklin Youth Soccer Association",
-   "id": "40054992",
-   "name": "Franklin Premier FC U14 Girls"
+   "id": "40072826",
+   "name": "Cleveland Kickers U14 Girls"
   },
   {
    "club": "Cuyahoga Valley Soccer Academy",
@@ -661,9 +626,39 @@
    "name": "Cuyahoga Valley Soccer Academy G2012/13 Red"
   },
   {
-   "club": "Cincy SC",
-   "id": "50029413",
-   "name": "Cincy SC G12-13 Navy"
+   "club": "All American FC Patriots",
+   "id": "50044241",
+   "name": "All American FC G2013"
+  },
+  {
+   "club": "Hubbard Eagles Soccer Club",
+   "id": "50015837",
+   "name": "U14 Girls"
+  },
+  {
+   "club": "Northwest Cincy Soccer Coalition",
+   "id": "50029419",
+   "name": "Northwest Cincy SC G12/13 Phoenix"
+  },
+  {
+   "club": "Cincinnati West",
+   "id": "50015811",
+   "name": "CWSC GU14 Academy Red"
+  },
+  {
+   "club": "Franklin Youth Soccer Association",
+   "id": "40054992",
+   "name": "Franklin Premier FC U14 Girls"
+  },
+  {
+   "club": "Mercury",
+   "id": "50029421",
+   "name": "Mercury G2012/13 West"
+  },
+  {
+   "club": "Cleveland Kickers Soccer Club",
+   "id": "50054736",
+   "name": "Cleveland Kickers U13 Girls Ahern"
   },
   {
    "club": "Ohio Valley Football Club",
@@ -674,6 +669,11 @@
    "club": "Delaware Knights",
    "id": "50015796",
    "name": "Delaware Knights U14G"
+  },
+  {
+   "club": "Cincy SC",
+   "id": "50029413",
+   "name": "Cincy SC G12-13 Navy"
   },
   {
    "club": "Butler United SC",
@@ -696,14 +696,14 @@
    "name": "Cincy SC G12-13 Elite"
   },
   {
-   "club": "Shelby County Youth Soccer",
-   "id": "50044240",
-   "name": "Western Ohio United G13"
-  },
-  {
    "club": "Cincinnati Elite FC",
    "id": "50052980",
    "name": "Cincinnati Elite FC ECNL RL G2012/13"
+  },
+  {
+   "club": "Shelby County Youth Soccer",
+   "id": "50044240",
+   "name": "Western Ohio United G13"
   },
   {
    "club": "Bluffton SC",
@@ -726,19 +726,14 @@
    "name": "Club Ohio West U14G Green"
   },
   {
-   "club": "LSO United",
-   "id": "40055255",
-   "name": "LSO United G2012/13"
-  },
-  {
    "club": "Caps FC",
    "id": "50024128",
    "name": "CAPS FC U14 Girls"
   },
   {
-   "club": "Port Clinton",
-   "id": "50044230",
-   "name": "Port Clinton 2012-2013G"
+   "club": "LSO United",
+   "id": "40055255",
+   "name": "LSO United G2012/13"
   },
   {
    "club": "Whetstone Park Rangers",
@@ -751,9 +746,9 @@
    "name": "Bluffton Legacy G2013 RED"
   },
   {
-   "club": "Greater Firelands FC",
-   "id": "50015790",
-   "name": "GFFC U14 Girls CASA (LC)"
+   "club": "Port Clinton",
+   "id": "50044230",
+   "name": "Port Clinton 2012-2013G"
   },
   {
    "club": "Club Ohio",
@@ -766,6 +761,11 @@
    "name": "VBSC 2012 Girls"
   },
   {
+   "club": "Greater Firelands FC",
+   "id": "50015790",
+   "name": "GFFC U14 Girls CASA (LC)"
+  },
+  {
    "club": "MVSA Sting",
    "id": "50052976",
    "name": "MV Sting u14 Girls 2012/2013/2014"
@@ -776,14 +776,14 @@
    "name": "Ambassadors FC 2012/13 Girls"
   },
   {
-   "club": "Warrior Soccer Club",
-   "id": "50022165",
-   "name": "Warrior SC G12/13 White"
-  },
-  {
    "club": "Kings Hammer Columbus",
    "id": "50029424",
    "name": "KHA New Albany U14G Gold"
+  },
+  {
+   "club": "Warrior Soccer Club",
+   "id": "50022165",
+   "name": "Warrior SC G12/13 White"
   },
   {
    "club": "Fairfield Optimist Soccer Club",
@@ -796,14 +796,14 @@
    "name": "CUSC GU14 North Yellow"
   },
   {
-   "club": "Cincinnati United Soccer Club",
-   "id": "50015818",
-   "name": "CUSC GU14 South Elite II"
-  },
-  {
    "club": "Elite FC",
    "id": "50029422",
    "name": "Elite FC Girls Select 2012/13"
+  },
+  {
+   "club": "Cincinnati United Soccer Club",
+   "id": "50015818",
+   "name": "CUSC GU14 South Elite II"
   },
   {
    "club": "Columbus Force SC",
@@ -811,24 +811,19 @@
    "name": "Columbus Force G12/13 Blue 2"
   },
   {
-   "club": "Cincinnati Elite FC",
-   "id": "50044232",
-   "name": "Cincinnati Elite FC GU14 Gold (2012/13)"
-  },
-  {
    "club": "Lakeview Soccer",
    "id": "50015838",
    "name": "Lakeview U14 Girls"
   },
   {
+   "club": "Cincinnati Elite FC",
+   "id": "50044232",
+   "name": "Cincinnati Elite FC GU14 Gold (2012/13)"
+  },
+  {
    "club": "Wauseon SC",
    "id": "40068720",
    "name": "Wauseon SC G U14"
-  },
-  {
-   "club": "T3 Futbol Club",
-   "id": "50015793",
-   "name": "T3FC NAVY G13/14 WEST"
   },
   {
    "club": "Bryan SA",
@@ -846,9 +841,14 @@
    "name": "Shelby Storm 2013G"
   },
   {
-   "club": "Cleveland Force SC",
-   "id": "40072884",
-   "name": "Cleveland Force 12/13/14G Black"
+   "club": "Manta United Soccer Club",
+   "id": "50015781",
+   "name": "Manta Girls N1 2012/13"
+  },
+  {
+   "club": "T3 Futbol Club",
+   "id": "50015793",
+   "name": "T3FC NAVY G13/14 WEST"
   },
   {
    "club": "SouthStars SC",
@@ -861,9 +861,14 @@
    "name": "FC Dayton N1 G2012/13 Navy"
   },
   {
-   "club": "Manta United Soccer Club",
-   "id": "50015781",
-   "name": "Manta Girls N1 2012/13"
+   "club": "Cleveland Force SC",
+   "id": "40072884",
+   "name": "Cleveland Force 12/13/14G Black"
+  },
+  {
+   "club": "Columbus Force SC",
+   "id": "50044221",
+   "name": "Columbus Force G12/13 Blue"
   },
   {
    "club": "Lakota Futbol Club",
@@ -886,11 +891,6 @@
    "name": "Ohio United FC G12 Evolution"
   },
   {
-   "club": "Columbus Force SC",
-   "id": "50044221",
-   "name": "Columbus Force G12/13 Blue"
-  },
-  {
    "club": "Bellbrook Soccer Association",
    "id": "50029409",
    "name": "Ohio Fusion SC GU14/13 Black"
@@ -906,14 +906,14 @@
    "name": "Monroe Premier FC U14G Chaos"
   },
   {
-   "club": "Columbus Force SC",
-   "id": "50015792",
-   "name": "Columbus Force G12/13 White"
-  },
-  {
    "club": "Lawrenceburg Greendale Soccer Club",
    "id": "40054742",
    "name": "LGSC Tiger Pride"
+  },
+  {
+   "club": "Columbus Force SC",
+   "id": "50015792",
+   "name": "Columbus Force G12/13 White"
   },
   {
    "club": "LFC United",
@@ -923,7 +923,7 @@
   {
    "club": "Pennine FC",
    "id": "50054771",
-   "name": "Pennine FC Blue"
+   "name": "Pennine FC girls"
   },
   {
    "club": "Columbus Force SC",
@@ -1209,6 +1209,11 @@
    "club": "Stars FC",
    "id": "40202986",
    "name": "Stars FC"
+  },
+  {
+   "club": "Tri-County Soccer Club",
+   "id": "40212056",
+   "name": "TCSC 2013/2014 Girls"
   }
  ]
 }

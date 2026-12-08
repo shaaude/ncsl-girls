@@ -1,7 +1,7 @@
 {
  "age": "GU17",
  "age_slug": "u17",
- "fetched_at": "2026-12-02T04:09:57.841578+00:00",
+ "fetched_at": "2026-12-08T19:51:57.241404+00:00",
  "state": "NY",
  "state_slug": "new-york",
  "teams": [
@@ -16,9 +16,34 @@
    "name": "Thunder"
   },
   {
+   "club": "WNY Flash Academy",
+   "id": "50043619",
+   "name": "WNY Flash ECNL G2009/10"
+  },
+  {
+   "club": "World Class FC",
+   "id": "50043616",
+   "name": "ECNL G2009/10"
+  },
+  {
    "club": "Blau Weiss Gottschee",
    "id": "50057622",
    "name": "Blau Weiss Gottschee 2009/10 Girls"
+  },
+  {
+   "club": "New Rochelle",
+   "id": "50057621",
+   "name": "New Rochelle Girls 2010/2011"
+  },
+  {
+   "club": "EPC-BK (Elite Players Center Brooklyn)",
+   "id": "40038062",
+   "name": "G-2009/2010"
+  },
+  {
+   "club": "SUSA FC",
+   "id": "50014832",
+   "name": "ECNL RL G2009/10 Northeast"
   },
   {
    "club": "Terryville (LIJSL)",
@@ -31,14 +56,19 @@
    "name": "Dash"
   },
   {
-   "club": "New Rochelle",
-   "id": "50057621",
-   "name": "New Rochelle Girls 2010/2011"
+   "club": "Empire State Youth Soccer Club",
+   "id": "50014834",
+   "name": "Albany Alleycats ECNL RL G2009/10"
   },
   {
-   "club": "SUSA FC",
-   "id": "50014832",
-   "name": "ECNL RL G2009/10 Northeast"
+   "club": "Merrick/South Merrick PAL",
+   "id": "40038869",
+   "name": "Thunder 2009/2010"
+  },
+  {
+   "club": "Force FC",
+   "id": "50043625",
+   "name": "ECNL RL G2009/10"
   },
   {
    "club": "Glen Cove (LIJSL)",
@@ -46,9 +76,29 @@
    "name": "Lynx"
   },
   {
+   "club": "LMFC",
+   "id": "40038729",
+   "name": "Premier 2009/10 Girls"
+  },
+  {
+   "club": "WNY Flash Academy",
+   "id": "50024114",
+   "name": "WNY Flash Binghamton ECNL RL G2009/10"
+  },
+  {
    "club": "Lynbrook/East Rockaway SC",
    "id": "40079025",
    "name": "Thunder"
+  },
+  {
+   "club": "WNY Flash Academy",
+   "id": "50043620",
+   "name": "WNY Flash Rochester ECNL RL G2009/10"
+  },
+  {
+   "club": "Empire State Youth Soccer Club",
+   "id": "50014828",
+   "name": "U17G DPL"
   },
   {
    "club": "Southern Ulster FC",
@@ -59,11 +109,6 @@
    "club": "Asphalt Green",
    "id": "50054611",
    "name": "Girls U17 NAL"
-  },
-  {
-   "club": "Empire State Youth Soccer Club",
-   "id": "50014828",
-   "name": "U17G DPL"
   },
   {
    "club": "New Hyde Park Wildcats Soccer Club",
@@ -81,14 +126,14 @@
    "name": "EOC Blue Panthers"
   },
   {
-   "club": "EPC-BK (Elite Players Center Brooklyn)",
-   "id": "40038062",
-   "name": "G-2009/2010"
-  },
-  {
    "club": "Oceanside United Soccer (LIJSL)",
    "id": "40079201",
    "name": "Riptide"
+  },
+  {
+   "club": "Manhattan SC",
+   "id": "40038866",
+   "name": "Paradise G2009/10"
   },
   {
    "club": "Barca Academy Pro NY",
@@ -96,9 +141,19 @@
    "name": "G2009/2010 PRO"
   },
   {
+   "club": "SUSA FC",
+   "id": "50043628",
+   "name": "N1 G2009/10 (NYE)"
+  },
+  {
    "club": "Mastic (LIJSL)",
    "id": "50043615",
    "name": "VALKYRIES"
+  },
+  {
+   "club": "Brooklyn United Academy",
+   "id": "40038848",
+   "name": "BKU G09/10 National"
   },
   {
    "club": "NY Rush",
@@ -112,7 +167,7 @@
   },
   {
    "club": "Buffalo Pro Soccer Academy",
-   "id": "40023109",
+   "id": "50058635",
    "name": "Buffalo Pro Soccer USL Academy U17G"
   },
   {
@@ -124,26 +179,6 @@
    "club": "NY Rush",
    "id": "50056494",
    "name": "Rochester Rush N1 GU17 (NY)"
-  },
-  {
-   "club": "LMFC",
-   "id": "40038729",
-   "name": "Premier 2009/10 Girls"
-  },
-  {
-   "club": "Brooklyn United Academy",
-   "id": "40038848",
-   "name": "BKU G09/10 National"
-  },
-  {
-   "club": "Manhattan SC",
-   "id": "40038866",
-   "name": "Paradise G2009/10"
-  },
-  {
-   "club": "Merrick/South Merrick PAL",
-   "id": "40038869",
-   "name": "Thunder 2009/2010"
   },
   {
    "club": "Silver Lake Soccer Academy",
@@ -191,14 +226,19 @@
    "name": "GA 09/10"
   },
   {
+   "club": "DUSC",
+   "id": "50058138",
+   "name": "GA 09/10"
+  },
+  {
    "club": "Syracuse Development Academy (SDA)",
    "id": "50057778",
    "name": "GA 09/10"
   },
   {
-   "club": "SUSA FC",
-   "id": "50043628",
-   "name": "N1 G2009/10 (NYE)"
+   "club": "RNY FC Youth",
+   "id": "50058139",
+   "name": "RNYFC GA 09/10"
   },
   {
    "club": "Long Island Slammers",
@@ -211,16 +251,6 @@
    "name": "BWP Football Academy N1 G2009/2010 (NY)"
   },
   {
-   "club": "Empire State Youth Soccer Club",
-   "id": "50014834",
-   "name": "Albany Alleycats ECNL RL G2009/10"
-  },
-  {
-   "club": "World Class FC",
-   "id": "50043616",
-   "name": "ECNL G2009-10"
-  },
-  {
    "club": "East Meadow Soccer Club",
    "id": "50043617",
    "name": "ECNL G2009/10"
@@ -229,16 +259,6 @@
    "club": "SUSA FC",
    "id": "50043618",
    "name": "ECNL G2009/10"
-  },
-  {
-   "club": "WNY Flash Academy",
-   "id": "50043619",
-   "name": "WNY Flash ECNL G2009/10"
-  },
-  {
-   "club": "WNY Flash Academy",
-   "id": "50043620",
-   "name": "WNY Flash Rochester ECNL RL G2009/10"
   },
   {
    "club": "World Class FC",
@@ -261,16 +281,6 @@
    "name": "ECNL RL G2009/10"
   },
   {
-   "club": "Force FC",
-   "id": "50043625",
-   "name": "ECNL RL G2009/10"
-  },
-  {
-   "club": "WNY Flash Academy",
-   "id": "50024114",
-   "name": "WNY Flash Binghamton ECNL RL G2009/10"
-  },
-  {
    "club": "Eastern FC",
    "id": "40092752",
    "name": "ECNL RL G2009/10"
@@ -289,6 +299,11 @@
    "club": "WNY Flash Academy",
    "id": "40092906",
    "name": "WNY Flash ECNL RL G2009/10"
+  },
+  {
+   "club": "Manhattan Kickers",
+   "id": "40119115",
+   "name": "MKSC 2010/2011 Girls"
   },
   {
    "club": "South Shore Futbol Club",
@@ -371,6 +386,11 @@
    "name": "World Class FC Classic GU17 Contreras"
   },
   {
+   "club": "Delaware Soccer Club",
+   "id": "40211984",
+   "name": "DSC N1 G2010/11 (NY)"
+  },
+  {
    "club": "Commack Soccer",
    "id": "40214868",
    "name": "Commack Apex G2009/2010"
@@ -389,6 +409,11 @@
    "club": "RNY FC Youth",
    "id": "40215730",
    "name": "GA 09/10"
+  },
+  {
+   "club": "Capital CIty FC",
+   "id": "40223085",
+   "name": "Capital City FC N1 G2010/11 U17 Integrity (NY)"
   }
  ]
 }

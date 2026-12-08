@@ -1,24 +1,19 @@
 {
  "age": "GU15",
  "age_slug": "u15",
- "fetched_at": "2026-12-02T03:42:02.168471+00:00",
+ "fetched_at": "2026-12-08T19:24:01.196729+00:00",
  "state": "KS",
  "state_slug": "kansas",
  "teams": [
-  {
-   "club": "KC Athletics",
-   "id": "40090187",
-   "name": "Kansas City Athletics ECNL G2011/12"
-  },
   {
    "club": "Sporting Wichita",
    "id": "50009123",
    "name": "SPORTING WICHITA U15G N1L ACADEMY"
   },
   {
-   "club": "Sporting Blue Valley",
-   "id": "40090160",
-   "name": "ECNL G2011/12"
+   "club": "KC Athletics",
+   "id": "40090187",
+   "name": "Kansas City Athletics ECNL G2011/12"
   },
   {
    "club": "Kansas Rush",
@@ -29,6 +24,11 @@
    "club": "KC Athletics",
    "id": "50009128",
    "name": "Kansas City Athletics ECNL RL G2011/12"
+  },
+  {
+   "club": "Sporting Blue Valley",
+   "id": "40090160",
+   "name": "ECNL G2011/12"
   },
   {
    "club": "Wichita Surf Soccer Club",
@@ -56,11 +56,6 @@
    "name": "ECNL RL G2011/12"
   },
   {
-   "club": "Sporting Blue Valley",
-   "id": "50027584",
-   "name": "SPORTING BV Lille 11/12"
-  },
-  {
    "club": "Kansas City Surf",
    "id": "50009127",
    "name": "BLUE ECNL RL G2011/12"
@@ -69,6 +64,11 @@
    "club": "Wichita Surf Soccer Club",
    "id": "50009130",
    "name": "WICHITA SURF ACADEMY 11/12G"
+  },
+  {
+   "club": "Sporting Blue Valley",
+   "id": "50027584",
+   "name": "SPORTING BV Lille 11/12"
   },
   {
    "club": "Union KC Soccer Club",
@@ -86,19 +86,9 @@
    "name": "Toca Fusion Elite ECNL RL G2011/12"
   },
   {
-   "club": "KC Athletics",
-   "id": "50009122",
-   "name": "KC Athletics Academy Select u15G Navy N1"
-  },
-  {
    "club": "Kansas Rush",
    "id": "40091989",
    "name": "Blue ECNL RL 2011/12"
-  },
-  {
-   "club": "HAFC",
-   "id": "50009135",
-   "name": "HAFC Elite U14/15G"
   },
   {
    "club": "KC Athletics",
@@ -107,8 +97,8 @@
   },
   {
    "club": "KC Athletics",
-   "id": "50051315",
-   "name": "KC Athletics Brighton U15G"
+   "id": "50009122",
+   "name": "KC Athletics Academy Select u15G Navy N1"
   },
   {
    "club": "Jambars Futbol Club",
@@ -116,9 +106,19 @@
    "name": "Jambars FC U15G"
   },
   {
+   "club": "KC Athletics",
+   "id": "50051315",
+   "name": "KC Athletics Brighton U15G"
+  },
+  {
    "club": "VC FUSION",
    "id": "40076416",
    "name": "VC FUSION U15G"
+  },
+  {
+   "club": "HAFC",
+   "id": "50009135",
+   "name": "HAFC Elite U14/15G"
   },
   {
    "club": "Union KC Soccer Club",
@@ -136,19 +136,29 @@
    "name": "Toca Fusion Premier ECNL RL G2011/12"
   },
   {
-   "club": "Toca Fusion",
-   "id": "50051313",
-   "name": "Toca Fusion Championship GU15"
-  },
-  {
    "club": "Sporting City",
    "id": "50009124",
    "name": "Aspire 11/12"
   },
   {
+   "club": "KC Athletics",
+   "id": "50051307",
+   "name": "KC Athletics Barca U15G"
+  },
+  {
    "club": "KC Legends",
    "id": "50009125",
    "name": "Aspire 11/12"
+  },
+  {
+   "club": "Toca Fusion",
+   "id": "50051313",
+   "name": "Toca Fusion Championship GU15"
+  },
+  {
+   "club": "KC Athletics",
+   "id": "50051311",
+   "name": "KC Athletics Wrexham U15G"
   },
   {
    "club": "Kansas City Surf",
@@ -211,19 +221,9 @@
    "name": "KCL Black Aspire G12/13"
   },
   {
-   "club": "KC Athletics",
-   "id": "50051307",
-   "name": "KC Athletics Barca U15G"
-  },
-  {
    "club": "KC Atletico",
    "id": "40101344",
    "name": "KC Atletico SC 12G"
-  },
-  {
-   "club": "KC Athletics",
-   "id": "50051311",
-   "name": "KC Athletics Wrexham U15G"
   },
   {
    "club": "Topeka Soccer Club",
@@ -309,6 +309,11 @@
    "club": "Union KC Soccer Club",
    "id": "40215591",
    "name": "11/12G GA"
+  },
+  {
+   "club": "Toca Fusion",
+   "id": "40218160",
+   "name": "Toca Fusion GU15 Premier"
   }
  ]
 }

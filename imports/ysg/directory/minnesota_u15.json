@@ -1,10 +1,15 @@
 {
  "age": "GU15",
  "age_slug": "u15",
- "fetched_at": "2026-12-02T03:53:02.186180+00:00",
+ "fetched_at": "2026-12-08T19:35:01.215105+00:00",
  "state": "MN",
  "state_slug": "minnesota",
  "teams": [
+  {
+   "club": "Minnesota Thunder Academy",
+   "id": "40090225",
+   "name": "MN Thunder Academy ECNL G2011/12"
+  },
   {
    "club": "North Oaks Soccer Club",
    "id": "50028304",
@@ -21,9 +26,34 @@
    "name": "NOSC Blast U15 Girls Yukon"
   },
   {
+   "club": "Shakopee SA",
+   "id": "40019159",
+   "name": "N1 G2011/12"
+  },
+  {
+   "club": "North Star FC",
+   "id": "40019169",
+   "name": "N1 G2011/12"
+  },
+  {
+   "club": "Legacy FC",
+   "id": "50058566",
+   "name": "N1 G2011/12"
+  },
+  {
+   "club": "Fusion Soccer Club",
+   "id": "40019215",
+   "name": "N1 G2011/12"
+  },
+  {
+   "club": "Twin Cities Fire Soccer Club",
+   "id": "40019277",
+   "name": "N1 G2011/12"
+  },
+  {
    "club": "Salvo SC",
    "id": "50057752",
-   "name": "11/12 GA"
+   "name": "GA 11/12"
   },
   {
    "club": "Tonka Fusion Elite",
@@ -31,8 +61,28 @@
    "name": "GA 11/12"
   },
   {
+   "club": "Fusion Soccer Club",
+   "id": "50011691",
+   "name": "ECNL RL G2011/12"
+  },
+  {
+   "club": "Minnesota Rush",
+   "id": "50011694",
+   "name": "ECNL RL G2011/12"
+  },
+  {
+   "club": "Minnesota Thunder Academy",
+   "id": "40075474",
+   "name": "MTA ECNL RL G2011/12"
+  },
+  {
    "club": "North Surf",
    "id": "50011688",
+   "name": "ECNL RL G2011/12"
+  },
+  {
+   "club": "St. Croix",
+   "id": "40075498",
    "name": "ECNL RL G2011/12"
   },
   {
@@ -46,9 +96,29 @@
    "name": "ECNL RL G2011/12"
   },
   {
-   "club": "Minnesota Thunder Academy",
-   "id": "40090225",
-   "name": "MN Thunder Academy ECNL G2011/12"
+   "club": "Keliix-Intra Soccer Club",
+   "id": "40088788",
+   "name": "Keliix Regional G2011/12"
+  },
+  {
+   "club": "North United SC",
+   "id": "40088838",
+   "name": "TCSL Cities G2011/12 Gold"
+  },
+  {
+   "club": "Minnesota Rush",
+   "id": "40088899",
+   "name": "TCSL Regional G2011/12 EDT 1"
+  },
+  {
+   "club": "Tonka United SA",
+   "id": "40088962",
+   "name": "TCSL State G2011/12 Academy"
+  },
+  {
+   "club": "Manitou FC",
+   "id": "50021823",
+   "name": "ECNL RL G2011/12"
   },
   {
    "club": "St. Croix",
@@ -64,6 +134,11 @@
    "club": "Lakers FC",
    "id": "50051906",
    "name": "Lakers FC - U14/15 Girls Academy"
+  },
+  {
+   "club": "North Surf",
+   "id": "40208911",
+   "name": "TCSL State G2011/12 Royal"
   }
  ]
 }

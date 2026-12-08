@@ -1,7 +1,7 @@
 {
  "age": "GU16",
  "age_slug": "u16",
- "fetched_at": "2026-12-02T03:22:03.402201+00:00",
+ "fetched_at": "2026-12-08T19:03:51.278700+00:00",
  "state": "CA",
  "state_slug": "california",
  "teams": [
@@ -23,12 +23,17 @@
   {
    "club": "FRAM SC",
    "id": "50034394",
-   "name": "SC GA 10/11"
+   "name": "GA 10/11"
   },
   {
    "club": "Bay Area Surf",
    "id": "50004677",
    "name": "ECNL G2010/11"
+  },
+  {
+   "club": "Silicon Valley SA",
+   "id": "50057995",
+   "name": "GA 10/11"
   },
   {
    "club": "Legends FC (CA)",
@@ -41,9 +46,9 @@
    "name": "GA 10/11"
   },
   {
-   "club": "Lamorinda SC",
-   "id": "40070932",
-   "name": "GA 10/11"
+   "club": "Slammers FC",
+   "id": "50004693",
+   "name": "SLAMMERS FC ECNL G2010/11"
   },
   {
    "club": "MVLA",
@@ -56,14 +61,14 @@
    "name": "Mustang SC ECNL G2010/11"
   },
   {
-   "club": "Silicon Valley SA",
-   "id": "40070477",
-   "name": "GA 10/11"
+   "club": "So Cal Blues",
+   "id": "50004694",
+   "name": "ECNL G2010/11"
   },
   {
-   "club": "Slammers FC",
-   "id": "50004693",
-   "name": "SLAMMERS FC ECNL G2010/11"
+   "club": "Lamorinda SC",
+   "id": "50057997",
+   "name": "GA 10/11"
   },
   {
    "club": "Almaden FC",
@@ -71,19 +76,9 @@
    "name": "GA 10/11"
   },
   {
-   "club": "So Cal Blues",
-   "id": "50004694",
-   "name": "ECNL G2010/11"
-  },
-  {
    "club": "Slammers FC",
    "id": "50004692",
    "name": "HB Koge ECNL G2010/11"
-  },
-  {
-   "club": "Davis Legacy Soccer Club",
-   "id": "50004670",
-   "name": "Davis Legacy ECNL G2010/11"
   },
   {
    "club": "Force",
@@ -91,24 +86,9 @@
    "name": "ECNL G2010/11"
   },
   {
-   "club": "Santa Barbara Soccer Club",
-   "id": "50004668",
-   "name": "Aspire 10/11"
-  },
-  {
-   "club": "Rangers FC",
-   "id": "50057702",
-   "name": "GA 10/11"
-  },
-  {
-   "club": "City SC Southwest",
-   "id": "50057698",
-   "name": "GA 10/11"
-  },
-  {
-   "club": "SDSC Surf",
-   "id": "50034398",
-   "name": "GA 10/11"
+   "club": "Davis Legacy Soccer Club",
+   "id": "50004670",
+   "name": "Davis Legacy ECNL G2010/11"
   },
   {
    "club": "Los Gatos United Soccer Club",
@@ -121,9 +101,9 @@
    "name": "Walnut Creek Surf ECNL RL G2010/11"
   },
   {
-   "club": "LA Surf Soccer Club",
-   "id": "50034397",
-   "name": "SC - GA 10/11"
+   "club": "City SC Southwest",
+   "id": "50057698",
+   "name": "GA 10/11"
   },
   {
    "club": "South Valley Chivas",
@@ -131,19 +111,14 @@
    "name": "Navy ECNL RL G11"
   },
   {
-   "club": "Legends FC (CA)",
-   "id": "40143600",
-   "name": "Legends FC (CA) ECNL G2010/11"
-  },
-  {
    "club": "California Magic Soccer Club",
    "id": "50004649",
    "name": "Cal Magic ECNL RL G10-11"
   },
   {
-   "club": "Eagles SC",
-   "id": "50004688",
-   "name": "ECNL G2010/11"
+   "club": "Santa Barbara Soccer Club",
+   "id": "50004668",
+   "name": "Aspire 10/11"
   },
   {
    "club": "LAFC So Cal",
@@ -151,9 +126,29 @@
    "name": "ECNL G2010/11"
   },
   {
-   "club": "City SC",
-   "id": "50026416",
-   "name": "GA 10/11 Blue"
+   "club": "Rangers FC",
+   "id": "50057702",
+   "name": "GA 10/11"
+  },
+  {
+   "club": "Eagles SC",
+   "id": "50004688",
+   "name": "ECNL G2010/11"
+  },
+  {
+   "club": "Legends FC (CA)",
+   "id": "40143600",
+   "name": "Legends FC (CA) ECNL G2010/11"
+  },
+  {
+   "club": "SDSC Surf",
+   "id": "50034398",
+   "name": "GA 10/11"
+  },
+  {
+   "club": "LA Surf Soccer Club",
+   "id": "50034397",
+   "name": "GA 10/11"
   },
   {
    "club": "Beach Futbol Club",
@@ -171,24 +166,39 @@
    "name": "Santa Cruz United FC ECNL RL Girls 10/11"
   },
   {
+   "club": "Santa Cruz United Football Club",
+   "id": "50004653",
+   "name": "ECNL RL Girls 10/11"
+  },
+  {
+   "club": "Bay Area Surf",
+   "id": "50004695",
+   "name": "ECNL RL G2010/11"
+  },
+  {
    "club": "Albion SC Riverside",
    "id": "50024909",
    "name": "GU16 DPL"
   },
   {
+   "club": "San Francisco Elite Academy",
+   "id": "50056840",
+   "name": "ECNL RL G2010/11"
+  },
+  {
+   "club": "City SC",
+   "id": "50026416",
+   "name": "GA 10/11 Blue"
+  },
+  {
+   "club": "LA Breakers FC",
+   "id": "50004685",
+   "name": "LA Breakers ECNL G2010/2011"
+  },
+  {
    "club": "Albion SC San Diego",
    "id": "50026415",
    "name": "GA10/11"
-  },
-  {
-   "club": "Sacramento United",
-   "id": "40070931",
-   "name": "GA 10/11"
-  },
-  {
-   "club": "Santa Cruz United Football Club",
-   "id": "50004653",
-   "name": "ECNL RL Girls 10/11"
   },
   {
    "club": "Los Cabos",
@@ -201,21 +211,6 @@
    "name": "ECNL G2010/11"
   },
   {
-   "club": "Bay Area Surf",
-   "id": "50004695",
-   "name": "ECNL RL G2010/11"
-  },
-  {
-   "club": "LA Breakers FC",
-   "id": "50004685",
-   "name": "LA Breakers ECNL G2010/2011"
-  },
-  {
-   "club": "San Francisco Elite Academy",
-   "id": "50056840",
-   "name": "ECNL RL G2010/11"
-  },
-  {
    "club": "Folsom Lake Surf",
    "id": "50004705",
    "name": "ECNL RL G2010/11"
@@ -226,6 +221,16 @@
    "name": "Pleasanton RAGE ECNL G2010/11"
   },
   {
+   "club": "Sacramento United",
+   "id": "50057996",
+   "name": "GA 10/11"
+  },
+  {
+   "club": "Legends FC - Del Mar",
+   "id": "50034413",
+   "name": "ECNL G2010/11"
+  },
+  {
    "club": "Future FC (CAS)",
    "id": "50034358",
    "name": "N1 G2010/11 (CA)"
@@ -234,11 +239,6 @@
    "club": "MVLA",
    "id": "40130434",
    "name": "10/11G MVLA ECNL-RL"
-  },
-  {
-   "club": "Legends FC - Del Mar",
-   "id": "50034413",
-   "name": "ECNL G2010/11"
   },
   {
    "club": "West Coast Soccer",
@@ -256,16 +256,6 @@
    "name": "San Juan SC ECNL G2010/11"
   },
   {
-   "club": "Placer United Soccer Club",
-   "id": "50004676",
-   "name": "Placer United ECNL G2010/11"
-  },
-  {
-   "club": "Slammers FC",
-   "id": "50034420",
-   "name": "HB Koge ECNL RL G2010/11"
-  },
-  {
    "club": "MVLA",
    "id": "40092033",
    "name": "ECNL RL G2010/11"
@@ -276,9 +266,14 @@
    "name": "ECNL RL G2010/11"
   },
   {
-   "club": "Fury FC",
-   "id": "50034376",
-   "name": "N1 G2010/11 Black (CA)"
+   "club": "Placer United Soccer Club",
+   "id": "50004676",
+   "name": "Placer United ECNL G2010/11"
+  },
+  {
+   "club": "Slammers FC",
+   "id": "50034420",
+   "name": "HB Koge ECNL RL G2010/11"
   },
   {
    "club": "Pateadores Soccer Club",
@@ -286,14 +281,24 @@
    "name": "Pateadores ECNL G2010/11"
   },
   {
-   "club": "Tudela FC Los Angeles",
-   "id": "50034379",
-   "name": "N1 G2010/11 White (CA)"
+   "club": "Fury FC",
+   "id": "50034376",
+   "name": "N1 G2010/11 Black (CA)"
   },
   {
    "club": "Pateadores Soccer Club",
    "id": "50004699",
    "name": "Pateadores ECNL RL G2010/11"
+  },
+  {
+   "club": "Tudela FC Los Angeles",
+   "id": "50034379",
+   "name": "N1 G2010/11 White (CA)"
+  },
+  {
+   "club": "Mustang Soccer",
+   "id": "40092046",
+   "name": "Mustang SC ECNL RL G2010/11"
   },
   {
    "club": "TOTAL FUTBOL ACADEMY (CA)",
@@ -306,19 +311,9 @@
    "name": "ECNL RL G2010/11"
   },
   {
-   "club": "San Francisco Glens Soccer Club",
-   "id": "50026417",
-   "name": "10/11G GA"
-  },
-  {
    "club": "San Diego Surf Soccer Club",
    "id": "50034419",
    "name": "San Diego Surf ECNL RL G2010/11"
-  },
-  {
-   "club": "Mustang Soccer",
-   "id": "40092046",
-   "name": "Mustang SC ECNL RL G2010/11"
   },
   {
    "club": "Legends FC (CA)",
@@ -331,9 +326,19 @@
    "name": "Burlingame SC - ECNL RL G2010/11"
   },
   {
+   "club": "San Francisco Glens Soccer Club",
+   "id": "50026417",
+   "name": "10/11G GA"
+  },
+  {
    "club": "Mother Lode Youth Soccer League",
    "id": "50020602",
    "name": "IONE FC LADY LEGENDS U15G - Gonzalez"
+  },
+  {
+   "club": "California Football Academy",
+   "id": "50004663",
+   "name": "Aspire 10/11"
   },
   {
    "club": "Roseville Youth Soccer Club",
@@ -341,24 +346,9 @@
    "name": "Roseville SC ECNL-RL G2010/11"
   },
   {
-   "club": "Legends FC Santa Clarita",
-   "id": "50034348",
-   "name": "N1 G2010/11 SCV (CA)"
-  },
-  {
    "club": "North Coast Futbol Club",
    "id": "50004651",
    "name": "North Coast FC BLUE ECNL RL G2010-11"
-  },
-  {
-   "club": "FC Premier (CA)",
-   "id": "50034374",
-   "name": "N1 G2010/11 HB Blue (CA)"
-  },
-  {
-   "club": "South Valley Surf SC",
-   "id": "50057700",
-   "name": "GA 10/11G"
   },
   {
    "club": "San Juan Soccer Club",
@@ -366,14 +356,24 @@
    "name": "San Juan SC ECNL RL G2010/11"
   },
   {
+   "club": "Legends FC Santa Clarita",
+   "id": "50034348",
+   "name": "N1 G2010/11 SCV (CA)"
+  },
+  {
+   "club": "FC Premier (CA)",
+   "id": "50034374",
+   "name": "N1 G2010/11 HB Blue (CA)"
+  },
+  {
    "club": "South Tahoe FC",
    "id": "50004657",
    "name": "ECNL RL G2010/11"
   },
   {
-   "club": "California Football Academy",
-   "id": "50004663",
-   "name": "Aspire 10/11"
+   "club": "South Valley Surf SC",
+   "id": "50057700",
+   "name": "GA 10/11G"
   },
   {
    "club": "East Bay United",
@@ -391,34 +391,14 @@
    "name": "U16G DPL"
   },
   {
-   "club": "Stanislaus Surf Soccer Club",
-   "id": "50004673",
-   "name": "Stanislaus Surf - ECNL G2010/11"
-  },
-  {
-   "club": "1974 Newark FC",
-   "id": "50057699",
-   "name": "10/11 GA"
-  },
-  {
    "club": "Monterey Surf Soccer Club",
    "id": "50034381",
    "name": "Monterey Surf N1 G2010/11 (CA)"
   },
   {
-   "club": "Davis Legacy Soccer Club",
-   "id": "50004707",
-   "name": "Davis Legacy ECNL RL G2010/11"
-  },
-  {
-   "club": "FRAM SC",
-   "id": "50004659",
-   "name": "SC Aspire 10/11"
-  },
-  {
-   "club": "City SC South Bay",
-   "id": "50004669",
-   "name": "Aspire 10/11"
+   "club": "Stanislaus Surf Soccer Club",
+   "id": "50004673",
+   "name": "Stanislaus Surf - ECNL G2010/11"
   },
   {
    "club": "Sporting California USA",
@@ -431,9 +411,29 @@
    "name": "Central Valley San Jose N1 G2010/11 Strikers(CA)"
   },
   {
+   "club": "FRAM SC",
+   "id": "50004659",
+   "name": "SC Aspire 10/11"
+  },
+  {
    "club": "East Bay United",
    "id": "50004642",
    "name": "EBU Bay Oaks ECNL RL G2010/11"
+  },
+  {
+   "club": "Davis Legacy Soccer Club",
+   "id": "50004707",
+   "name": "Davis Legacy ECNL RL G2010/11"
+  },
+  {
+   "club": "City SC South Bay",
+   "id": "50004669",
+   "name": "Aspire 10/11"
+  },
+  {
+   "club": "Eagles SC",
+   "id": "50004701",
+   "name": "Eagles SC ECNL/RL G2010/11"
   },
   {
    "club": "Los Angeles SC",
@@ -441,9 +441,9 @@
    "name": "N1 G2010/11 (CA)"
   },
   {
-   "club": "Eagles SC",
-   "id": "50004701",
-   "name": "Eagles SC ECNL/RL G2010/11"
+   "club": "1974 Newark FC",
+   "id": "50057699",
+   "name": "GA 10/11"
   },
   {
    "club": "Sonoma County Premier",
@@ -466,14 +466,14 @@
    "name": "Rebels SC ECNL G2010/11"
   },
   {
-   "club": "CDA Slammers",
-   "id": "50024917",
-   "name": "U16G DPL"
-  },
-  {
    "club": "Legends FC (CA)",
    "id": "50056829",
    "name": "ECNL RL S. Cal G2010/11"
+  },
+  {
+   "club": "CDA Slammers",
+   "id": "50024917",
+   "name": "U16G DPL"
   },
   {
    "club": "Walnut Creek Surf Soccer Club",
@@ -481,14 +481,14 @@
    "name": "Walnut Creek Surf N1 G2010/11 White (CA)"
   },
   {
-   "club": "Sporting California USA",
-   "id": "40093087",
-   "name": "ECNL RL G2010/11"
-  },
-  {
    "club": "Association Football Club",
    "id": "50056844",
    "name": "Association FC RL G10/11"
+  },
+  {
+   "club": "Sporting California USA",
+   "id": "40093087",
+   "name": "ECNL RL G2010/11"
   },
   {
    "club": "Valley Surf | America",
@@ -501,9 +501,9 @@
    "name": "R.B.T. United GU16"
   },
   {
-   "club": "Albion SC San Diego",
-   "id": "50004660",
-   "name": "Aspire 10/11"
+   "club": "Mother Lode Youth Soccer League",
+   "id": "50020600",
+   "name": "UP COUNTRY U15 GIRLS TEAM 6 - Hohman"
   },
   {
    "club": "City SC Kings County",
@@ -511,19 +511,14 @@
    "name": "U16G DPL"
   },
   {
-   "club": "Mother Lode Youth Soccer League",
-   "id": "50020600",
-   "name": "UP COUNTRY U15 GIRLS TEAM 6 - Hohman"
-  },
-  {
    "club": "Turlock Academica Jrs",
    "id": "50004609",
    "name": "Academica Jrs U16G Black"
   },
   {
-   "club": "FRAM SC",
-   "id": "50034410",
-   "name": "Fram GU16 GA Aspire"
+   "club": "Albion SC San Diego",
+   "id": "50004660",
+   "name": "Aspire 10/11"
   },
   {
    "club": "Strikers FC Orange",
@@ -534,6 +529,11 @@
    "club": "Express Soccer",
    "id": "50034347",
    "name": "GU16 Elite Bello"
+  },
+  {
+   "club": "FRAM SC",
+   "id": "50034410",
+   "name": "Fram GU16 GA Aspire"
   },
   {
    "club": "So Cal Blues",
@@ -556,24 +556,14 @@
    "name": "N1 G2010/11 Academy (CA)"
   },
   {
-   "club": "Legends FC (CA)",
-   "id": "50004546",
-   "name": "N1 G2010/11 LA (CA)"
+   "club": "Stanislaus Surf Soccer Club",
+   "id": "50026420",
+   "name": "Stanislaus Surf ECNL RL G2010/11"
   },
   {
    "club": "City SC Southwest",
    "id": "50024910",
    "name": "GU16 DPL"
-  },
-  {
-   "club": "Ventura Surf Soccer Club",
-   "id": "50034349",
-   "name": "N1 G2010/11 (CA)"
-  },
-  {
-   "club": "Stanislaus Surf Soccer Club",
-   "id": "50026420",
-   "name": "Stanislaus Surf ECNL RL G2010/11"
   },
   {
    "club": "Merced United FC",
@@ -591,14 +581,9 @@
    "name": "U16G DPLO"
   },
   {
-   "club": "SoCal Reds FC",
-   "id": "50004658",
-   "name": "Aspire 10/11"
-  },
-  {
-   "club": "Davis United",
-   "id": "50034388",
-   "name": "2029G Blue"
+   "club": "Ventura Surf Soccer Club",
+   "id": "50034349",
+   "name": "N1 G2010/11 (CA)"
   },
   {
    "club": "So Cal Blues",
@@ -606,9 +591,19 @@
    "name": "So Cal Blues ECNL RL Blue G2010/11"
   },
   {
-   "club": "Ventura Surf Soccer Club",
-   "id": "50034350",
-   "name": "N1 G2010/11 TO (CA)"
+   "club": "Davis United",
+   "id": "50034388",
+   "name": "2029G Blue"
+  },
+  {
+   "club": "SoCal Reds FC",
+   "id": "50004658",
+   "name": "Aspire 10/11"
+  },
+  {
+   "club": "Legends FC (CA)",
+   "id": "50004546",
+   "name": "N1 G2010/11 LA (CA)"
   },
   {
    "club": "Revolution FC",
@@ -616,19 +611,9 @@
    "name": "East County Revolution FC ECNL RL G2010/11"
   },
   {
-   "club": "FLYTE SC IE",
-   "id": "50004667",
-   "name": "Aspire 10/11"
-  },
-  {
-   "club": "California Odyssey Soccer Club",
-   "id": "50004671",
-   "name": "COSC ECNL G2010/11"
-  },
-  {
-   "club": "Laguna United FC",
-   "id": "50034372",
-   "name": "N1 G2010/11 (CA)"
+   "club": "Ventura Surf Soccer Club",
+   "id": "50034350",
+   "name": "N1 G2010/11 TO (CA)"
   },
   {
    "club": "Hollister Tremors",
@@ -636,14 +621,29 @@
    "name": "Hollister Tremors N1 G2010/11 Black CA"
   },
   {
+   "club": "FLYTE SC IE",
+   "id": "50004667",
+   "name": "Aspire 10/11"
+  },
+  {
    "club": "North State Soccer",
    "id": "50004567",
    "name": "MissFits N1 G2010/11 (CA)"
   },
   {
-   "club": "SDSC Surf",
-   "id": "50004666",
-   "name": "Aspire 10/11"
+   "club": "Laguna United FC",
+   "id": "50034372",
+   "name": "N1 G2010/11 (CA)"
+  },
+  {
+   "club": "San Ramon FC",
+   "id": "50004706",
+   "name": "San Ramon FC ECNL-RL G2010/11"
+  },
+  {
+   "club": "California Odyssey Soccer Club",
+   "id": "50004671",
+   "name": "COSC ECNL G2010/11"
   },
   {
    "club": "Rohnert Park Soccer Club",
@@ -651,14 +651,24 @@
    "name": "RP Hurricanes"
   },
   {
-   "club": "Central Coast United SC",
-   "id": "50024934",
-   "name": "CCU U16 DPL"
-  },
-  {
    "club": "Palo Alto SC",
    "id": "50056238",
    "name": "PASC N1 G2010/11 (CA)"
+  },
+  {
+   "club": "Clovis Crossfire",
+   "id": "50004656",
+   "name": "GA 10/11"
+  },
+  {
+   "club": "SDSC Surf",
+   "id": "50004666",
+   "name": "Aspire 10/11"
+  },
+  {
+   "club": "Central Coast United SC",
+   "id": "50024934",
+   "name": "CCU U16 DPL"
   },
   {
    "club": "Albion SC Santa Monica",
@@ -666,19 +676,14 @@
    "name": "U16G DPL"
   },
   {
+   "club": "Lincoln FC",
+   "id": "50004551",
+   "name": "Lincoln FC N1 G2010/11"
+  },
+  {
    "club": "Beach Futbol Club",
    "id": "50026421",
    "name": "Beach Futbol Club ECNL RL G2010/11 Black"
-  },
-  {
-   "club": "City SC Southwest",
-   "id": "50026419",
-   "name": "GU16 GA"
-  },
-  {
-   "club": "San Ramon FC",
-   "id": "50004706",
-   "name": "San Ramon FC ECNL-RL G2010/11"
   },
   {
    "club": "Natomas Rush FC",
@@ -691,14 +696,9 @@
    "name": "Mt. Diablo Mustang N1 G2010/11 Red (CA)"
   },
   {
-   "club": "Lincoln FC",
-   "id": "50004551",
-   "name": "Lincoln FC N1 G2010/11"
-  },
-  {
-   "club": "Clovis Crossfire",
-   "id": "50004656",
-   "name": "GA 10/11"
+   "club": "Force",
+   "id": "40092028",
+   "name": "(CA) ECNL RL G2010/11"
   },
   {
    "club": "NHB FC",
@@ -711,14 +711,14 @@
    "name": "GU16 White"
   },
   {
+   "club": "USA Stars Academy",
+   "id": "50004549",
+   "name": "USA Stars Academy N1 G2010/11 (CA)"
+  },
+  {
    "club": "Legends FC Santa Clarita",
    "id": "50034316",
    "name": "SCV GU16 BLACK"
-  },
-  {
-   "club": "Sacramento United",
-   "id": "50004624",
-   "name": "10/11G Red"
   },
   {
    "club": "California Rush Soccer Club",
@@ -726,14 +726,14 @@
    "name": "GU16 Azul - Huntington Beach"
   },
   {
-   "club": "Force",
-   "id": "40092028",
-   "name": "(CA) ECNL RL G2010/11"
+   "club": "Sacramento United",
+   "id": "50004624",
+   "name": "10/11G Red"
   },
   {
-   "club": "Pateadores Soccer Club",
-   "id": "50024931",
-   "name": "U16G DPL"
+   "club": "City SC Southwest",
+   "id": "50026419",
+   "name": "GU16 GA"
   },
   {
    "club": "Athletic Soccer Club",
@@ -741,19 +741,9 @@
    "name": "N1 G2010/11 East Valley (CA)"
   },
   {
-   "club": "Santa Rosa United Soccer",
-   "id": "50004681",
-   "name": "Santa Rosa United ECNL G2010/11"
-  },
-  {
-   "club": "USA Stars Academy",
-   "id": "50004549",
-   "name": "USA Stars Academy N1 G2010/11 (CA)"
-  },
-  {
-   "club": "LA Surf Soccer Club",
-   "id": "50024908",
-   "name": "LA Surf DPL U16"
+   "club": "Pateadores Soccer Club",
+   "id": "50024931",
+   "name": "U16G DPL"
   },
   {
    "club": "Desert Empire Surf",
@@ -761,9 +751,9 @@
    "name": "U16G DPLO"
   },
   {
-   "club": "Tudela FC Los Angeles",
-   "id": "50034380",
-   "name": "N1 G2010/11 Blue (CA)"
+   "club": "LA Surf Soccer Club",
+   "id": "50024908",
+   "name": "LA Surf DPL U16"
   },
   {
    "club": "Empire SC",
@@ -771,14 +761,24 @@
    "name": "GU16 Orange"
   },
   {
+   "club": "Santa Rosa United Soccer",
+   "id": "50004681",
+   "name": "Santa Rosa United ECNL G2010/11"
+  },
+  {
+   "club": "Tudela FC Los Angeles",
+   "id": "50034380",
+   "name": "N1 G2010/11 Blue (CA)"
+  },
+  {
    "club": "Chico Cal Soccer Club",
    "id": "50004604",
    "name": "U16G Phoenix (JH)"
   },
   {
-   "club": "Rebels Soccer Club",
-   "id": "40018617",
-   "name": "N1 G2010/11 Carlsbad Blue (CA)"
+   "club": "Solano Surf",
+   "id": "50056843",
+   "name": "ECNL RL G10/11"
   },
   {
    "club": "LA Breakers FC",
@@ -787,13 +787,13 @@
   },
   {
    "club": "Rebels Soccer Club",
-   "id": "50034403",
-   "name": "Rebels SC ECNL RL G010/11"
+   "id": "40018617",
+   "name": "N1 G2010/11 Carlsbad Blue (CA)"
   },
   {
-   "club": "Solano Surf",
-   "id": "50056843",
-   "name": "ECNL RL G10/11"
+   "club": "Mother Lode Youth Soccer League",
+   "id": "50020603",
+   "name": "IONE U15 GIRLS TEAM 2 - Corrigan"
   },
   {
    "club": "West Coast F.C.",
@@ -801,9 +801,9 @@
    "name": "U16G DPL"
   },
   {
-   "club": "LA Breakers FC",
-   "id": "50034364",
-   "name": "N1 G2010/11 (CA)"
+   "club": "LAFC So Cal",
+   "id": "40093140",
+   "name": "ECNL RL G2010/11"
   },
   {
    "club": "FC Premier (CA)",
@@ -811,19 +811,19 @@
    "name": "N1 G2010/11 LB Blue (CA)"
   },
   {
+   "club": "Rebels Soccer Club",
+   "id": "50034403",
+   "name": "Rebels SC ECNL RL G010/11"
+  },
+  {
+   "club": "LA Breakers FC",
+   "id": "50034364",
+   "name": "N1 G2010/11 (CA)"
+  },
+  {
    "club": "Pateadores Soccer Club",
    "id": "50034401",
    "name": "ECNL RL SoCal G2010/11 NB"
-  },
-  {
-   "club": "LAFC So Cal",
-   "id": "40093140",
-   "name": "ECNL RL G2010/11"
-  },
-  {
-   "club": "Mother Lode Youth Soccer League",
-   "id": "50020603",
-   "name": "IONE U15 GIRLS TEAM 2 - Corrigan"
   },
   {
    "club": "Downey United Football Club",
@@ -836,14 +836,24 @@
    "name": "N1 G2010/11 Castro (CA)"
   },
   {
+   "club": "Elk Grove Soccer",
+   "id": "50004611",
+   "name": "U16G Elk Grove Soccer Platinum 1"
+  },
+  {
    "club": "Athletic Soccer Club",
    "id": "50034370",
    "name": "N1 G2010/11 South OC (CA)"
   },
   {
-   "club": "Elk Grove Soccer",
-   "id": "50004611",
-   "name": "U16G Elk Grove Soccer Platinum 1"
+   "club": "Allstars SC",
+   "id": "40027222",
+   "name": "10/11G Red"
+  },
+  {
+   "club": "Sporting California USA",
+   "id": "50034400",
+   "name": "Sporting California USA ECNL RL SoCal GU16"
   },
   {
    "club": "Empire Surf",
@@ -853,12 +863,7 @@
   {
    "club": "Ajax United",
    "id": "50057701",
-   "name": "Ajax United GA 10/11"
-  },
-  {
-   "club": "Sporting California USA",
-   "id": "50034400",
-   "name": "Sporting California USA ECNL RL SoCal GU16"
+   "name": "GA 10/11"
   },
   {
    "club": "Athletic Soccer Club",
@@ -871,34 +876,9 @@
    "name": "GU16 TO White"
   },
   {
-   "club": "Allstars SC",
-   "id": "40027222",
-   "name": "10/11G Red"
-  },
-  {
    "club": "TOTAL FUTBOL ACADEMY (CA)",
    "id": "50034378",
    "name": "N1 G2010/11 IE (CA)"
-  },
-  {
-   "club": "San Diego Sockers Youth",
-   "id": "50034356",
-   "name": "N1 G2010/11 Chiles (CA)"
-  },
-  {
-   "club": "San Carlos United Soccer Club",
-   "id": "50004556",
-   "name": "San Carlos United SC N1 G2010/11 Blue (CA)"
-  },
-  {
-   "club": "San Pablo United YSC",
-   "id": "40031453",
-   "name": "San Pablo United"
-  },
-  {
-   "club": "1974 Newark FC",
-   "id": "50034384",
-   "name": "10/11G ORANGE"
   },
   {
    "club": "Mustang Soccer",
@@ -906,9 +886,24 @@
    "name": "Eilte I G2010/11"
   },
   {
-   "club": "Athletic Soccer Club",
-   "id": "50034371",
-   "name": "N1 G2010/11 South Bay White (CA)"
+   "club": "San Carlos United Soccer Club",
+   "id": "50004556",
+   "name": "San Carlos United SC N1 G2010/11 Blue (CA)"
+  },
+  {
+   "club": "1974 Newark FC",
+   "id": "50034384",
+   "name": "10/11G ORANGE"
+  },
+  {
+   "club": "San Pablo United YSC",
+   "id": "40031453",
+   "name": "San Pablo United"
+  },
+  {
+   "club": "San Diego Sockers Youth",
+   "id": "50034356",
+   "name": "N1 G2010/11 Chiles (CA)"
   },
   {
    "club": "Sporting California USA",
@@ -916,9 +911,9 @@
    "name": "ECNL RL S.Cal G2010/11"
   },
   {
-   "club": "West Coast F.C.",
-   "id": "50004665",
-   "name": "Aspire 10/11"
+   "club": "Pleasanton Rage",
+   "id": "50023516",
+   "name": "Pleasanton RAGE ECNL RL G2010/11"
   },
   {
    "club": "Mill Valley Soccer Club",
@@ -926,39 +921,29 @@
    "name": "N1 G2010/11 United (CA)"
   },
   {
-   "club": "Pateadores Soccer Club",
-   "id": "50034320",
-   "name": "SOC GU16"
-  },
-  {
    "club": "Fallbrook (FYSL)",
    "id": "50026395",
    "name": "GU16"
   },
   {
+   "club": "Athletic Soccer Club",
+   "id": "50034371",
+   "name": "N1 G2010/11 South Bay White (CA)"
+  },
+  {
+   "club": "Pateadores Soccer Club",
+   "id": "50034320",
+   "name": "SOC GU16"
+  },
+  {
+   "club": "West Coast F.C.",
+   "id": "50004665",
+   "name": "Aspire 10/11"
+  },
+  {
    "club": "San Juan South Soccer Club",
    "id": "50004576",
    "name": "San Juan South SC 2011 Girls N1"
-  },
-  {
-   "club": "Legends FC (CA)",
-   "id": "50034360",
-   "name": "N1 G2010/11"
-  },
-  {
-   "club": "Legends FC (CA)",
-   "id": "50034409",
-   "name": "Legends FC (CA) ECNL RL S. Cal G2010/11"
-  },
-  {
-   "club": "Athletic Soccer Club",
-   "id": "40018475",
-   "name": "N1 G2010/11 South Bay Navy (CA)"
-  },
-  {
-   "club": "City SC",
-   "id": "50004661",
-   "name": "Aspire 10/11"
   },
   {
    "club": "MVLA",
@@ -967,8 +952,13 @@
   },
   {
    "club": "Legends FC (CA)",
-   "id": "50034359",
-   "name": "N1 G2010/11 AV (CA)"
+   "id": "50034360",
+   "name": "N1 G2010/11"
+  },
+  {
+   "club": "City SC",
+   "id": "50004661",
+   "name": "Aspire 10/11"
   },
   {
    "club": "Santa Rosa Empire Soccer Club",
@@ -976,14 +966,29 @@
    "name": "2010/11G Reign"
   },
   {
+   "club": "Athletic Soccer Club",
+   "id": "40018475",
+   "name": "N1 G2010/11 South Bay Navy (CA)"
+  },
+  {
+   "club": "Legends FC (CA)",
+   "id": "50034409",
+   "name": "Legends FC (CA) ECNL RL S. Cal G2010/11"
+  },
+  {
+   "club": "Legends FC (CA)",
+   "id": "50034359",
+   "name": "N1 G2010/11 AV (CA)"
+  },
+  {
+   "club": "South Valley United Soccer Club",
+   "id": "50056841",
+   "name": "ECNL RL G2010/11"
+  },
+  {
    "club": "San Clemente Surf Soccer",
    "id": "50034365",
    "name": "N1 G2010/11 Murray (CA)"
-  },
-  {
-   "club": "North Bay Premier Club",
-   "id": "50004619",
-   "name": "BLUE DIAMONDS"
   },
   {
    "club": "Vacaville United Soccer Club",
@@ -991,8 +996,8 @@
    "name": "VUSC 10/11 Girls Premier"
   },
   {
-   "club": "South Valley United Soccer Club",
-   "id": "50056841",
+   "club": "Marin FC",
+   "id": "40092017",
    "name": "ECNL RL G2010/11"
   },
   {
@@ -1001,29 +1006,19 @@
    "name": "ECNL RL G2010/11"
   },
   {
-   "club": "Slammers FC",
-   "id": "50034416",
-   "name": "HB Koge ECNL RL S. Cal G2010/11"
-  },
-  {
    "club": "FC Premier Elite",
    "id": "40000362",
    "name": "GU16"
   },
   {
-   "club": "Marin FC",
-   "id": "40092017",
-   "name": "ECNL RL G2010/11"
+   "club": "North Bay Premier Club",
+   "id": "50004619",
+   "name": "BLUE DIAMONDS"
   },
   {
-   "club": "Ceres Youth Soccer Organization",
-   "id": "50004620",
-   "name": "Ceres Earthquakes G11"
-  },
-  {
-   "club": "Inland Surf",
-   "id": "50024932",
-   "name": "GU16 DPL"
+   "club": "Slammers FC",
+   "id": "50034416",
+   "name": "HB Koge ECNL RL S. Cal G2010/11"
   },
   {
    "club": "Downtown LA Soccer Club",
@@ -1031,9 +1026,14 @@
    "name": "DTLA SC G-10"
   },
   {
-   "club": "Milpitas YSL",
-   "id": "50004580",
-   "name": "FC Milpitas Pumas 10/11G"
+   "club": "Placer United Soccer Club",
+   "id": "50004703",
+   "name": "Placer United ECNL RL G2010/11"
+  },
+  {
+   "club": "Ceres Youth Soccer Organization",
+   "id": "50004620",
+   "name": "Ceres Earthquakes G11"
   },
   {
    "club": "El Camino FC Salinas",
@@ -1041,44 +1041,9 @@
    "name": "N1 G2010/11 (CA)"
   },
   {
-   "club": "Culver City Football Club",
-   "id": "50024929",
-   "name": "U16G DPL"
-  },
-  {
-   "club": "So Cal Blues",
-   "id": "50034367",
-   "name": "N1 G2010/11 (CA)"
-  },
-  {
-   "club": "Almaden FC",
-   "id": "50004570",
-   "name": "N1 G2010/11 Quicksilver Green (CA)"
-  },
-  {
-   "club": "Placer United Soccer Club",
-   "id": "50004703",
-   "name": "Placer United ECNL RL G2010/11"
-  },
-  {
-   "club": "Mustang Soccer",
-   "id": "50004601",
-   "name": "Select G2010/11 Rebels"
-  },
-  {
-   "club": "Pleasanton Rage",
-   "id": "50023516",
-   "name": "Pleasanton RAGE ECNL RL G2010/11"
-  },
-  {
-   "club": "Rebels Soccer Club",
-   "id": "40093105",
-   "name": "Rebels SC ECNL RL G2010/11"
-  },
-  {
-   "club": "Central Valley Premier FC",
-   "id": "50004614",
-   "name": "G2010/11 Elite"
+   "club": "Inland Surf",
+   "id": "50024932",
+   "name": "GU16 DPL"
   },
   {
    "club": "Almaden FC",
@@ -1086,14 +1051,34 @@
    "name": "U16G Quicksilver Black"
   },
   {
-   "club": "Bell Gardens FC",
-   "id": "50026409",
+   "club": "Milpitas YSL",
+   "id": "50004580",
+   "name": "FC Milpitas Pumas 10/11G"
+  },
+  {
+   "club": "Culver City Football Club",
+   "id": "50024929",
+   "name": "U16G DPL"
+  },
+  {
+   "club": "Almaden FC",
+   "id": "50004570",
+   "name": "N1 G2010/11 Quicksilver Green (CA)"
+  },
+  {
+   "club": "So Cal Blues",
+   "id": "50034367",
    "name": "N1 G2010/11 (CA)"
   },
   {
-   "club": "FC Golden State",
-   "id": "50034373",
-   "name": "N1 G2010/11 Force (CA)"
+   "club": "Mustang Soccer",
+   "id": "50004601",
+   "name": "Select G2010/11 Rebels"
+  },
+  {
+   "club": "Rebels Soccer Club",
+   "id": "40093105",
+   "name": "Rebels SC ECNL RL G2010/11"
   },
   {
    "club": "Eastshore Alliance FC",
@@ -1106,9 +1091,9 @@
    "name": "ECNL RL G2010/11"
   },
   {
-   "club": "So Cal Blues",
-   "id": "50034317",
-   "name": "GU16 Redlands"
+   "club": "Central Valley Premier FC",
+   "id": "50004614",
+   "name": "G2010/11 Elite"
   },
   {
    "club": "Union Sacramento FC",
@@ -1116,24 +1101,14 @@
    "name": "Union FC N1 G2010/11(CA)"
   },
   {
-   "club": "Athletic Soccer Club",
-   "id": "50034369",
-   "name": "N1 G2010/11 Menifee (CA)"
+   "club": "Bell Gardens FC",
+   "id": "50026409",
+   "name": "N1 G2010/11 (CA)"
   },
   {
-   "club": "Rangers FC",
-   "id": "50004662",
-   "name": "South Aspire 10/11"
-  },
-  {
-   "club": "Rocklin FC",
-   "id": "50004607",
-   "name": "10/11G Navy"
-  },
-  {
-   "club": "Slammers FC",
-   "id": "50026424",
-   "name": "ECNL RL S. Cal G2010/11"
+   "club": "So Cal Blues",
+   "id": "50034317",
+   "name": "GU16 Redlands"
   },
   {
    "club": "Future FC (CAS)",
@@ -1141,14 +1116,39 @@
    "name": "GU16 White"
   },
   {
+   "club": "Athletic Soccer Club",
+   "id": "50034369",
+   "name": "N1 G2010/11 Menifee (CA)"
+  },
+  {
+   "club": "Rocklin FC",
+   "id": "50004607",
+   "name": "10/11G Navy"
+  },
+  {
+   "club": "FC Golden State",
+   "id": "50034373",
+   "name": "N1 G2010/11 Force (CA)"
+  },
+  {
+   "club": "Slammers FC",
+   "id": "50026424",
+   "name": "ECNL RL S. Cal G2010/11"
+  },
+  {
+   "club": "Rangers FC",
+   "id": "50004662",
+   "name": "South Aspire 10/11"
+  },
+  {
    "club": "Hollister Tremors",
    "id": "50004595",
    "name": "Hollister Tremors 2011G Blue"
   },
   {
-   "club": "City SC - San Marcos",
-   "id": "50024916",
-   "name": "GU16 DPL"
+   "club": "Sierra Gold Soccer Club",
+   "id": "50034387",
+   "name": "SGSC Weedwhackers"
   },
   {
    "club": "Red Star Soccer Academy",
@@ -1161,19 +1161,14 @@
    "name": "GU16 FT Blue"
   },
   {
-   "club": "Sierra Gold Soccer Club",
-   "id": "50034387",
-   "name": "SGSC Weedwhackers"
-  },
-  {
-   "club": "Hawaiian Gardens Eagles Soccer Club",
-   "id": "50026399",
-   "name": "HG Eagles SC"
-  },
-  {
    "club": "Future FC (CAS)",
    "id": "50034341",
    "name": "GU16 Navy"
+  },
+  {
+   "club": "City SC - San Marcos",
+   "id": "50024916",
+   "name": "GU16 DPL"
   },
   {
    "club": "Sacramento Alliance SC",
@@ -1186,9 +1181,9 @@
    "name": "Roseville SC U16G Rose"
   },
   {
-   "club": "San Diego Rush Soccer Club",
-   "id": "50024923",
-   "name": "GU16 DPL"
+   "club": "Hawaiian Gardens Eagles Soccer Club",
+   "id": "50026399",
+   "name": "HG Eagles SC"
   },
   {
    "club": "SoCal Reds FC",
@@ -1196,14 +1191,19 @@
    "name": "U16G DPLO"
   },
   {
-   "club": "LA Surf Soccer Club",
-   "id": "50004664",
-   "name": "Aspire 10/11"
+   "club": "San Diego Rush Soccer Club",
+   "id": "50024923",
+   "name": "GU16 DPL"
   },
   {
    "club": "Folsom Lake Surf",
    "id": "50004566",
    "name": "N1 G2010/11 (CA)"
+  },
+  {
+   "club": "LA Surf Soccer Club",
+   "id": "50004664",
+   "name": "Aspire 10/11"
   },
   {
    "club": "City SC Southwest",
@@ -1241,11 +1241,6 @@
    "name": "SCV GU16"
   },
   {
-   "club": "Stockton TLJ FC",
-   "id": "50004565",
-   "name": "N1 G2010/11 Regulators (CA)"
-  },
-  {
    "club": "Pateadores Soccer Club",
    "id": "50034363",
    "name": "N1 G2010/11 NB (CA)"
@@ -1256,9 +1251,24 @@
    "name": "GU16 White - Aguilar"
   },
   {
+   "club": "Stockton TLJ FC",
+   "id": "50004565",
+   "name": "N1 G2010/11 Regulators (CA)"
+  },
+  {
+   "club": "California Odyssey Soccer Club",
+   "id": "40092012",
+   "name": "COSC ECNL RL G2010/11"
+  },
+  {
    "club": "Atletico Santa Rosa",
    "id": "50004563",
    "name": "Atletico SR Lille N1 G2011 (CA)"
+  },
+  {
+   "club": "SF United FC",
+   "id": "50004708",
+   "name": "ECNL RL G2010/11"
   },
   {
    "club": "Turlock Academica Jrs",
@@ -1271,19 +1281,9 @@
    "name": "GU16 HB Black"
   },
   {
-   "club": "California Odyssey Soccer Club",
-   "id": "40092012",
-   "name": "COSC ECNL RL G2010/11"
-  },
-  {
    "club": "Athletic Soccer Club",
    "id": "40002446",
    "name": "Los Angeles GU16"
-  },
-  {
-   "club": "SF United FC",
-   "id": "50004708",
-   "name": "ECNL RL G2010/11"
   },
   {
    "club": "Fremont Youth Soccer Club",
@@ -1291,19 +1291,9 @@
    "name": "10G ID I"
   },
   {
-   "club": "Athletic Soccer Club",
-   "id": "50034330",
-   "name": "Burbank GU16"
-  },
-  {
    "club": "Chowchilla Magic Soccer Club",
    "id": "50054416",
    "name": "CMSC U16G"
-  },
-  {
-   "club": "City SC",
-   "id": "50026396",
-   "name": "Carlsbad GU16 Premier - Lennox"
   },
   {
    "club": "Livermore Fusion SC",
@@ -1311,14 +1301,14 @@
    "name": "ECNL RL G10/11"
   },
   {
-   "club": "Tulare Force",
-   "id": "50004547",
-   "name": "Tulare Force FC N1 G2010/11 Vieira CA"
+   "club": "Athletic Soccer Club",
+   "id": "50034330",
+   "name": "Burbank GU16"
   },
   {
-   "club": "Strikers FC North",
-   "id": "50034327",
-   "name": "GU16 Black"
+   "club": "City SC",
+   "id": "50026396",
+   "name": "Carlsbad GU16 Premier - Lennox"
   },
   {
    "club": "Vista Storm Soccer Club",
@@ -1331,29 +1321,14 @@
    "name": "El Dorado Hills SC N1 G2010/11 (CA)"
   },
   {
-   "club": "Central California Soccer Alliance",
-   "id": "50004616",
-   "name": "CCSA 2010/11G Premier"
+   "club": "Tulare Force",
+   "id": "50004547",
+   "name": "Tulare Force FC N1 G2010/11 Vieira CA"
   },
   {
-   "club": "Vacaville United Soccer Club",
-   "id": "50034383",
-   "name": "VUSC 10/11 Girls Elite"
-  },
-  {
-   "club": "Simi Valley Soccer Club",
-   "id": "50034329",
-   "name": "GU16-White"
-  },
-  {
-   "club": "Capay Valley AYSO",
-   "id": "50034393",
-   "name": "Capay Valley AYSO U16 Girls"
-  },
-  {
-   "club": "Rangers FC",
-   "id": "50024936",
-   "name": "South 16G DPL"
+   "club": "Strikers FC North",
+   "id": "50034327",
+   "name": "GU16 Black"
   },
   {
    "club": "City SC Southwest",
@@ -1361,9 +1336,29 @@
    "name": "GU16 MUR PREMIER"
   },
   {
-   "club": "Legends FC (CA)",
-   "id": "50034361",
-   "name": "N1 G2010/11 OC Black (CA)"
+   "club": "Vacaville United Soccer Club",
+   "id": "50034383",
+   "name": "VUSC 10/11 Girls Elite"
+  },
+  {
+   "club": "Central California Soccer Alliance",
+   "id": "50004616",
+   "name": "CCSA 2010/11G Premier"
+  },
+  {
+   "club": "Simi Valley Soccer Club",
+   "id": "50034329",
+   "name": "GU16-White"
+  },
+  {
+   "club": "Rangers FC",
+   "id": "50024936",
+   "name": "South 16G DPL"
+  },
+  {
+   "club": "Capay Valley AYSO",
+   "id": "50034393",
+   "name": "Capay Valley AYSO U16 Girls"
   },
   {
    "club": "Albion SC Riverside",
@@ -1376,6 +1371,26 @@
    "name": "San Diego Surf ECNL RL S.Cal G2010/11"
   },
   {
+   "club": "Alameda Soccer Club",
+   "id": "50056849",
+   "name": "Islanders ECNL RL G2010/11"
+  },
+  {
+   "club": "Legends FC (CA)",
+   "id": "50034361",
+   "name": "N1 G2010/11 OC Black (CA)"
+  },
+  {
+   "club": "La Jolla Impact",
+   "id": "50034333",
+   "name": "GU16 Select Mobley"
+  },
+  {
+   "club": "Natives FA",
+   "id": "50026405",
+   "name": "GU16"
+  },
+  {
    "club": "Chula Vista FC",
    "id": "50024919",
    "name": "U16G DPL"
@@ -1386,29 +1401,14 @@
    "name": "N1 G2010/11 Schmidt (CA)"
   },
   {
-   "club": "Ventura Surf Soccer Club",
-   "id": "50034353",
-   "name": "N1 G2010/11 White (CA)"
-  },
-  {
-   "club": "Natives FA",
-   "id": "50026405",
-   "name": "GU16"
-  },
-  {
-   "club": "La Jolla Impact",
-   "id": "50034333",
-   "name": "GU16 Select Mobley"
-  },
-  {
-   "club": "Alameda Soccer Club",
-   "id": "50056849",
-   "name": "Islanders ECNL RL G2010/11"
-  },
-  {
    "club": "SF Aftershocks FC",
    "id": "40029702",
    "name": "U16G Red"
+  },
+  {
+   "club": "Ventura Surf Soccer Club",
+   "id": "50034353",
+   "name": "N1 G2010/11 White (CA)"
   },
   {
    "club": "City SC Santa Clarita",
@@ -1421,19 +1421,9 @@
    "name": "2011/10G Blue Thunder Barragan"
   },
   {
-   "club": "California Magic Soccer Club",
-   "id": "50004555",
-   "name": "Cal Magic 2010 - 11G West"
-  },
-  {
    "club": "ALBION SC Silicon Valley San Mateo",
    "id": "50004569",
    "name": "SM N1 GU16 Academy (CA)"
-  },
-  {
-   "club": "Monterey Surf Soccer Club",
-   "id": "50004613",
-   "name": "U16G Academy I"
   },
   {
    "club": "Albion SC Central Valley",
@@ -1446,14 +1436,19 @@
    "name": "2029G White"
   },
   {
-   "club": "Oaks FC",
-   "id": "50024913",
-   "name": "U16G DPL"
+   "club": "California Magic Soccer Club",
+   "id": "50004555",
+   "name": "Cal Magic 2010 - 11G West"
   },
   {
    "club": "LAFC So Cal",
    "id": "40093055",
    "name": "ECNL RL S.Cal G2010/11"
+  },
+  {
+   "club": "Oaks FC",
+   "id": "50024913",
+   "name": "U16G DPL"
   },
   {
    "club": "Athletic Soccer Club",
@@ -1486,14 +1481,9 @@
    "name": "Dynamo El Centro SC G2010 Lopez"
   },
   {
-   "club": "Yuba Sutter Youth Soccer League",
-   "id": "40069275",
-   "name": "Yuba Sutter U16G - United"
-  },
-  {
-   "club": "FC Corning",
-   "id": "50004583",
-   "name": "Warriors"
+   "club": "Mt Diablo Mustang Soccer",
+   "id": "50004588",
+   "name": "MDM 10/11G White"
   },
   {
    "club": "Desert Empire Surf",
@@ -1501,19 +1491,34 @@
    "name": "GU16 Academy"
   },
   {
-   "club": "Coronado FC",
-   "id": "50034345",
-   "name": "GU16 - Garcia"
+   "club": "FC Corning",
+   "id": "50004583",
+   "name": "Warriors"
   },
   {
-   "club": "Mt Diablo Mustang Soccer",
-   "id": "50004588",
-   "name": "MDM 10/11G White"
+   "club": "Yuba Sutter Youth Soccer League",
+   "id": "40069275",
+   "name": "Yuba Sutter U16G - United"
   },
   {
    "club": "San Bruno Lowen 83",
    "id": "50004597",
    "name": "Cougars Black U16G"
+  },
+  {
+   "club": "Coronado FC",
+   "id": "50034345",
+   "name": "GU16 - Garcia"
+  },
+  {
+   "club": "Association Football Club",
+   "id": "50004575",
+   "name": "N1 G2010/11"
+  },
+  {
+   "club": "Monterey Surf Soccer Club",
+   "id": "50004613",
+   "name": "U16G Academy I"
   },
   {
    "club": "Sheriffs FC",
@@ -1531,11 +1536,6 @@
    "name": "N1 G2010/11 Rivera (CA)"
   },
   {
-   "club": "Association Football Club",
-   "id": "50004575",
-   "name": "N1 G2010/11"
-  },
-  {
    "club": "Titans FC Inland Empire",
    "id": "40003933",
    "name": "GU16"
@@ -1551,9 +1551,14 @@
    "name": "North Coast FC 10-12G Red"
   },
   {
-   "club": "Sunnyvale Alliance SC",
-   "id": "50004626",
-   "name": "Sunnyvale U16G Red 10/11"
+   "club": "Ravenswood Juniors Soccer Club",
+   "id": "40030223",
+   "name": "G-2010/11 Liverpool"
+  },
+  {
+   "club": "Rebels Soccer Club",
+   "id": "50026407",
+   "name": "GU16 Carlsbad White"
   },
   {
    "club": "Belmont United",
@@ -1561,9 +1566,9 @@
    "name": "N1 G2010/11 Breakers (CA)"
   },
   {
-   "club": "Rebels Soccer Club",
-   "id": "50026407",
-   "name": "GU16 Carlsbad White"
+   "club": "Sunnyvale Alliance SC",
+   "id": "50004626",
+   "name": "Sunnyvale U16G Red 10/11"
   },
   {
    "club": "San Diego Sockers Youth",
@@ -1601,16 +1606,6 @@
    "name": "GU16 Black"
   },
   {
-   "club": "Ravenswood Juniors Soccer Club",
-   "id": "40030223",
-   "name": "G-2010/11 Liverpool"
-  },
-  {
-   "club": "West Hills United FC",
-   "id": "50004577",
-   "name": "G2010/11 Gold"
-  },
-  {
    "club": "Walnut Creek Surf Soccer Club",
    "id": "50034382",
    "name": "Fall Select U16G - Allen"
@@ -1626,14 +1621,14 @@
    "name": "MDM 10/11G Red II"
   },
   {
-   "club": "Capital Valley Futbol Club",
-   "id": "50004628",
-   "name": "Crossfire 10/11"
-  },
-  {
    "club": "Santa Clara Sporting",
    "id": "50004644",
    "name": "ECNL RL G2010/11"
+  },
+  {
+   "club": "West Hills United FC",
+   "id": "50004577",
+   "name": "G2010/11 Gold"
   },
   {
    "club": "Mother Lode Youth Soccer League",
@@ -1641,9 +1636,29 @@
    "name": "SUTTER CREEK U15 GIRLS TEAM 5 - Hodson"
   },
   {
+   "club": "Capital Valley Futbol Club",
+   "id": "50004628",
+   "name": "Crossfire 10/11"
+  },
+  {
+   "club": "Santa Rosa United Soccer",
+   "id": "50056839",
+   "name": "Santa Rosa United ECNL-RL G2010/11"
+  },
+  {
    "club": "Los Gatos United Soccer Club",
    "id": "50004586",
    "name": "2011/10G Comp I"
+  },
+  {
+   "club": "San Mateo County FC",
+   "id": "50004629",
+   "name": "Seals G10/11 Red"
+  },
+  {
+   "club": "Napa United",
+   "id": "50004704",
+   "name": "ECNL RL G2010/11"
   },
   {
    "club": "Steel United California",
@@ -1656,39 +1671,9 @@
    "name": "U16G DPLO"
   },
   {
-   "club": "San Mateo County FC",
-   "id": "50004629",
-   "name": "Seals G10/11 Red"
-  },
-  {
-   "club": "Santa Rosa United Soccer",
-   "id": "50056839",
-   "name": "Santa Rosa United ECNL-RL G2010/11"
-  },
-  {
-   "club": "Natomas United Youth Soccer",
-   "id": "50004596",
-   "name": "G2010-2012 Blue (Ravens)"
-  },
-  {
-   "club": "Forza MIS",
-   "id": "50004630",
-   "name": "GLADIATORS"
-  },
-  {
    "club": "Empire SC",
    "id": "40003857",
    "name": "GU16"
-  },
-  {
-   "club": "Napa United",
-   "id": "50004704",
-   "name": "ECNL RL G2010/11"
-  },
-  {
-   "club": "Sporting California USA",
-   "id": "40003649",
-   "name": "Corona GU16 Tiffany"
   },
   {
    "club": "El Camino FC Salinas",
@@ -1696,14 +1681,29 @@
    "name": "G2010/11 White"
   },
   {
-   "club": "Legends FC Santa Clarita",
-   "id": "50034314",
-   "name": "SCV GU16 GOLD"
+   "club": "Sporting California USA",
+   "id": "40003649",
+   "name": "Corona GU16 Tiffany"
+  },
+  {
+   "club": "Forza MIS",
+   "id": "50004630",
+   "name": "GLADIATORS"
+  },
+  {
+   "club": "Natomas United Youth Soccer",
+   "id": "50004596",
+   "name": "G2010-2012 Blue (Ravens)"
   },
   {
    "club": "City SC Southwest",
    "id": "40001242",
    "name": "GU16 MV PREMIER"
+  },
+  {
+   "club": "Legends FC Santa Clarita",
+   "id": "50034314",
+   "name": "SCV GU16 GOLD"
   },
   {
    "club": "Athletic Soccer Club",
@@ -1716,19 +1716,19 @@
    "name": "N1 G2010/11 LA Waves (CA)"
   },
   {
-   "club": "Solano Surf",
-   "id": "50004612",
-   "name": "U16G White / 10/11G White"
-  },
-  {
    "club": "San Leandro YSL",
    "id": "50004634",
    "name": "G2010/11"
   },
   {
-   "club": "Valley United FC",
-   "id": "50024942",
-   "name": "U16G DPL"
+   "club": "Solano Surf",
+   "id": "50004612",
+   "name": "U16G White / 10/11G White"
+  },
+  {
+   "club": "San Francisco Glens Soccer Club",
+   "id": "50026412",
+   "name": "SF Glens Academy U16G II"
   },
   {
    "club": "Yuba Elite FC",
@@ -1736,14 +1736,24 @@
    "name": "U16G"
   },
   {
+   "club": "Valley United FC",
+   "id": "50024942",
+   "name": "U16G DPL"
+  },
+  {
    "club": "City SC South Bay",
    "id": "50024939",
    "name": "GU16 DPLO"
   },
   {
-   "club": "San Francisco Glens Soccer Club",
-   "id": "50026412",
-   "name": "SF Glens Academy U16G II"
+   "club": "AC Marin",
+   "id": "50004625",
+   "name": "2010/11 Girls Black"
+  },
+  {
+   "club": "Stanford Strikers FC",
+   "id": "50034386",
+   "name": "10/11G Red"
   },
   {
    "club": "LA Surf Soccer Club",
@@ -1756,19 +1766,9 @@
    "name": "Elk Grove Surf U16G Blue"
   },
   {
-   "club": "AC Marin",
-   "id": "50004625",
-   "name": "2010/11 Girls Black"
-  },
-  {
    "club": "Boca Orange County",
    "id": "50024921",
    "name": "U16G DPL"
-  },
-  {
-   "club": "San Diego FORCE FC",
-   "id": "50026397",
-   "name": "GU16 Academy"
   },
   {
    "club": "Silicon Valley Eagles",
@@ -1776,14 +1776,14 @@
    "name": "10-11G- PSG"
   },
   {
+   "club": "San Diego FORCE FC",
+   "id": "50026397",
+   "name": "GU16 Academy"
+  },
+  {
    "club": "SF United FC",
    "id": "50004590",
    "name": "SF United FC G2010/11 Azul"
-  },
-  {
-   "club": "SoCal Elite FC",
-   "id": "50024914",
-   "name": "GU16 DPL"
   },
   {
    "club": "FLYTE SC IE",
@@ -1791,14 +1791,19 @@
    "name": "GU16 DPL"
   },
   {
+   "club": "ALBION SC Silicon Valley San Mateo",
+   "id": "40031383",
+   "name": "SM GU16 Premier"
+  },
+  {
+   "club": "SoCal Elite FC",
+   "id": "50024914",
+   "name": "GU16 DPL"
+  },
+  {
    "club": "MANTECA FUTBOL CLUB",
    "id": "50004553",
    "name": "Manteca FC N1 G2010/11 Red (CA)"
-  },
-  {
-   "club": "Stanford Strikers FC",
-   "id": "50034386",
-   "name": "10/11G Red"
   },
   {
    "club": "Oceanside",
@@ -1831,24 +1836,9 @@
    "name": "Rebels SC ECNL RL SoCal G2010/11"
   },
   {
-   "club": "ALBION SC Silicon Valley San Mateo",
-   "id": "40031383",
-   "name": "SM GU16 Premier"
-  },
-  {
    "club": "Woodland Soccer Club",
    "id": "50004603",
    "name": "WSC G2010/11 Orange"
-  },
-  {
-   "club": "Albion SC Antelope Valley",
-   "id": "50024941",
-   "name": "GU16 DPL"
-  },
-  {
-   "club": "FLYTE SC IE",
-   "id": "50024935",
-   "name": "GU16 DPLO"
   },
   {
    "club": "San Diego Rush Soccer Club",
@@ -1861,19 +1851,29 @@
    "name": "Strikers"
   },
   {
+   "club": "Albion SC Antelope Valley",
+   "id": "50024941",
+   "name": "GU16 DPL"
+  },
+  {
+   "club": "FLYTE SC IE",
+   "id": "50024935",
+   "name": "GU16 DPLO"
+  },
+  {
    "club": "Whittier Area Youth Soccer",
    "id": "50034339",
    "name": "GU16"
   },
   {
-   "club": "Alameda Soccer Club",
-   "id": "50004617",
-   "name": "Islanders 2010/11 Girls White"
-  },
-  {
    "club": "Legends FC (CA)",
    "id": "40000846",
    "name": "HD GU16 Black"
+  },
+  {
+   "club": "Alameda Soccer Club",
+   "id": "50004617",
+   "name": "Islanders 2010/11 Girls White"
   },
   {
    "club": "Steel United California",
@@ -1886,14 +1886,14 @@
    "name": "GU16 DPL"
   },
   {
-   "club": "Strikers FC North",
-   "id": "40004142",
-   "name": "GU16 Red"
-  },
-  {
    "club": "Inland Surf",
    "id": "50034318",
    "name": "GU16/15 Socal"
+  },
+  {
+   "club": "Strikers FC North",
+   "id": "40004142",
+   "name": "GU16 Red"
   },
   {
    "club": "California Athletic SC",
@@ -1901,9 +1901,9 @@
    "name": "GU16 Red"
   },
   {
-   "club": "Ravenswood Juniors Soccer Club",
-   "id": "40030191",
-   "name": "G-2011/12 Man City"
+   "club": "East Bay United",
+   "id": "50004610",
+   "name": "Bay Oaks 10/11G Blue"
   },
   {
    "club": "Beach Futbol Club",
@@ -1911,19 +1911,19 @@
    "name": "GU16 SB Escartin"
   },
   {
-   "club": "East Bay United",
-   "id": "50004610",
-   "name": "Bay Oaks 10/11G Blue"
+   "club": "Pleasanton Rage",
+   "id": "50004623",
+   "name": "Pleasanton RAGE G2010/11 Orange"
+  },
+  {
+   "club": "Ravenswood Juniors Soccer Club",
+   "id": "40030191",
+   "name": "G-2011/12 Man City"
   },
   {
    "club": "Sonoma Valley United",
    "id": "50004608",
    "name": "SVU U16G Green"
-  },
-  {
-   "club": "Pleasanton Rage",
-   "id": "50004623",
-   "name": "Pleasanton RAGE G2010/11 Orange"
   },
   {
    "club": "Beach Futbol Club",
@@ -1961,19 +1961,14 @@
    "name": "U16G DPLO"
   },
   {
-   "club": "Sporting San Diego",
-   "id": "40018445",
-   "name": "N1 G2010/11 Black (CA)"
-  },
-  {
    "club": "Albion SC Santa Monica",
    "id": "50034322",
    "name": "GU16 Academy"
   },
   {
-   "club": "Crusaders Soccer League",
-   "id": "50034377",
-   "name": "N1 G2010/11 Arc (CA)"
+   "club": "Sporting San Diego",
+   "id": "40018445",
+   "name": "N1 G2010/11 Black (CA)"
   },
   {
    "club": "Mother Lode Youth Soccer League",
@@ -1981,14 +1976,14 @@
    "name": "IONE U15 GIRLS TEAM 3 - Randolph"
   },
   {
+   "club": "Crusaders Soccer League",
+   "id": "50034377",
+   "name": "N1 G2010/11 Arc (CA)"
+  },
+  {
    "club": "Pateadores Soccer Club",
    "id": "40001218",
    "name": "NB GU16 White"
-  },
-  {
-   "club": "Santa Rosa Empire Soccer Club",
-   "id": "50034385",
-   "name": "2011/12G Aftershocks"
   },
   {
    "club": "Girls Unite",
@@ -1996,14 +1991,19 @@
    "name": "U16 Girls Unite Dream Purple"
   },
   {
-   "club": "A1 Since Day1 FC",
-   "id": "40002544",
-   "name": "GU16"
+   "club": "Santa Rosa Empire Soccer Club",
+   "id": "50034385",
+   "name": "2011/12G Aftershocks"
   },
   {
    "club": "Atletico Santa Rosa",
    "id": "40031519",
    "name": "2011G ASR Lille Blue"
+  },
+  {
+   "club": "A1 Since Day1 FC",
+   "id": "40002544",
+   "name": "GU16"
   },
   {
    "club": "Gold Country United",
@@ -2482,7 +2482,7 @@
   },
   {
    "club": "Inglewood SC",
-   "id": "40159030",
+   "id": "50059597",
    "name": "inglewood sc G U15"
   },
   {

@@ -1,7 +1,7 @@
 {
  "age": "GU15",
  "age_slug": "u15",
- "fetched_at": "2026-12-02T03:36:32.182247+00:00",
+ "fetched_at": "2026-12-08T19:18:31.242681+00:00",
  "state": "IL",
  "state_slug": "illinois",
  "teams": [
@@ -61,24 +61,24 @@
    "name": "ECNL G2011/12"
   },
   {
-   "club": "Elmhurst City Surf",
-   "id": "50027448",
-   "name": "ECS U15 G Elite"
-  },
-  {
    "club": "Palatine Celtic SC",
    "id": "50008373",
    "name": "Palatine Celtic 2012G Black"
   },
   {
-   "club": "Pegasus FC",
-   "id": "50027447",
-   "name": "Pegasus FC Girls 2011/2012 Red"
+   "club": "Elmhurst City Surf",
+   "id": "50027448",
+   "name": "ECS U15 G Elite"
   },
   {
    "club": "Chicago Rush Soccer Club",
    "id": "50008382",
    "name": "ASPIRE 11/12"
+  },
+  {
+   "club": "Pegasus FC",
+   "id": "50027447",
+   "name": "Pegasus FC Girls 2011/2012 Red"
   },
   {
    "club": "Pegasus FC",
@@ -112,8 +112,13 @@
   },
   {
    "club": "Central Illinois United",
-   "id": "40070501",
+   "id": "50058045",
    "name": "GA 11/12"
+  },
+  {
+   "club": "Galaxy SC",
+   "id": "50008378",
+   "name": "Aspire 11/12"
   },
   {
    "club": "Rockford Raptors FC",
@@ -121,9 +126,9 @@
    "name": "Rockford Raptors FC ECNL RL G2011/12"
   },
   {
-   "club": "Galaxy SC",
-   "id": "50008378",
-   "name": "Aspire 11/12"
+   "club": "Forge SC",
+   "id": "50008369",
+   "name": "Forge SC U15 Girls Red Performance"
   },
   {
    "club": "Eclipse Select Soccer Club",
@@ -136,19 +141,9 @@
    "name": "Tinley Park Bobcats U15G"
   },
   {
-   "club": "Forge SC",
-   "id": "50008369",
-   "name": "Forge SC U15 Girls Red Performance"
-  },
-  {
    "club": "Ajax FC Naperville",
    "id": "50008366",
    "name": "Ajax FC Naperville U15 Girls Red"
-  },
-  {
-   "club": "Glen-Ed SC",
-   "id": "50023627",
-   "name": "Glen-Ed SC 2011/12G United"
   },
   {
    "club": "Elite SC",
@@ -156,9 +151,9 @@
    "name": "Elite S.C. U15 Girls Elite 11 (2011/12)"
   },
   {
-   "club": "Roadrunners SC",
-   "id": "50008367",
-   "name": "Roadrunners SC N1 GU15"
+   "club": "Glen-Ed SC",
+   "id": "50023627",
+   "name": "Glen-Ed SC 2011/12G United"
   },
   {
    "club": "Chicago Rush Soccer Club",
@@ -171,24 +166,9 @@
    "name": "AYSO 300 UNITED 11/12 G Blue"
   },
   {
-   "club": "FC Stars (IL)",
-   "id": "40007705",
-   "name": "U15G DPL"
-  },
-  {
-   "club": "Mahomet Ignite FC",
-   "id": "50008365",
-   "name": "Mahomet Ignite FC U15G"
-  },
-  {
-   "club": "Central Illinois United",
-   "id": "50023628",
-   "name": "SASA Spirits 2011/2012/2013G"
-  },
-  {
-   "club": "Chicago Soccer Academy (CSA)",
-   "id": "50008371",
-   "name": "Chicago Soccer Academy 2011/12 G Blue"
+   "club": "Roadrunners SC",
+   "id": "50008367",
+   "name": "Roadrunners SC N1 GU15"
   },
   {
    "club": "Sueno FC",
@@ -196,9 +176,24 @@
    "name": "Gremio FC Chicago U15G Girls Premier"
   },
   {
-   "club": "Gateway Rush Soccer Club",
-   "id": "50008375",
-   "name": "Gateway Rush 2011/12 Girls Premier"
+   "club": "FC Stars (IL)",
+   "id": "40007705",
+   "name": "U15G DPL"
+  },
+  {
+   "club": "Central Illinois United",
+   "id": "50023628",
+   "name": "SASA Spirits 2011/2012/2013G"
+  },
+  {
+   "club": "Mahomet Ignite FC",
+   "id": "50008365",
+   "name": "Mahomet Ignite FC U15G"
+  },
+  {
+   "club": "Chicago Soccer Academy (CSA)",
+   "id": "50008371",
+   "name": "Chicago Soccer Academy 2011/12 G Blue"
   },
   {
    "club": "Chicago Rush Soccer Club",
@@ -209,6 +204,11 @@
    "club": "Gateway Rush Soccer Club",
    "id": "50008363",
    "name": "Gateway Rush N1 G2011/12 United (IL)"
+  },
+  {
+   "club": "Gateway Rush Soccer Club",
+   "id": "50008375",
+   "name": "Gateway Rush 2011/12 Girls Premier"
   },
   {
    "club": "Lagrange Celtics",
@@ -232,7 +232,7 @@
   },
   {
    "club": "Chicago Empire FC",
-   "id": "40018833",
+   "id": "50060348",
    "name": "Chicago Empire FC U15 Gold"
   },
   {
@@ -241,14 +241,14 @@
    "name": "Aspire 11/12"
   },
   {
-   "club": "FC Stars (IL)",
-   "id": "40018686",
-   "name": "FC Stars 2012G Academy"
-  },
-  {
    "club": "Greater Libertyville Soccer Association",
    "id": "50038465",
    "name": "FC 1974 Libertyville Select G2011/12"
+  },
+  {
+   "club": "FC Stars (IL)",
+   "id": "40018686",
+   "name": "FC Stars 2012G Academy"
   },
   {
    "club": "Team Chicago SC",
@@ -256,14 +256,19 @@
    "name": "Team Chicago U15G Performance"
   },
   {
+   "club": "Force Football Club",
+   "id": "50038464",
+   "name": "FORCE U15G N1 (IL)"
+  },
+  {
    "club": "TST",
    "id": "50008362",
    "name": "Spirit"
   },
   {
-   "club": "Force Football Club",
-   "id": "50038464",
-   "name": "FORCE U15G N1 (IL)"
+   "club": "Chicago KICS Football Club",
+   "id": "40007655",
+   "name": "U15G DPL"
   },
   {
    "club": "St. Louis Scott Gallagher",
@@ -271,9 +276,9 @@
    "name": "SLSG IL G 2011/2012 Courage"
   },
   {
-   "club": "Chicago KICS Football Club",
-   "id": "40007655",
-   "name": "U15G DPL"
+   "club": "Central Illinois United",
+   "id": "40071190",
+   "name": "Aspire 11/12"
   },
   {
    "club": "OPRF Alliance",
@@ -286,24 +291,19 @@
    "name": "Carol Stream Panthers U15 Girls"
   },
   {
-   "club": "Central Illinois United",
-   "id": "40071190",
-   "name": "Aspire 11/12"
-  },
-  {
    "club": "Bolingbrook SC",
    "id": "50038471",
    "name": "UESC-BSC Raiders 2011/12 Purple"
   },
   {
-   "club": "Rockford Raptors FC",
-   "id": "40022860",
-   "name": "Rockford Raptors FC N1 G2011/12"
-  },
-  {
    "club": "Evolution SC",
    "id": "40096150",
    "name": "Evolution ECNL RL G2011/12"
+  },
+  {
+   "club": "Rockford Raptors FC",
+   "id": "50060349",
+   "name": "Rockford Raptors FC N1 G2011/12"
   },
   {
    "club": "Illinois FC",
@@ -362,7 +362,7 @@
   },
   {
    "club": "Chicago Legion FC",
-   "id": "40139695",
+   "id": "50060350",
    "name": "Legion FC Chicago U15 Girls"
   },
   {
@@ -372,7 +372,7 @@
   },
   {
    "club": "Glen Ellyn Lakers",
-   "id": "40139848",
+   "id": "50060351",
    "name": "Midwest FC 11/12G Elite"
   },
   {
@@ -417,12 +417,12 @@
   },
   {
    "club": "Bolingbrook SC",
-   "id": "40172386",
+   "id": "50060352",
    "name": "UESC-BSC Raiders 2011/12 Silver"
   },
   {
    "club": "United Elite",
-   "id": "40172517",
+   "id": "50060353",
    "name": "Plainfield United SC 2011/12G Select Green"
   },
   {
@@ -449,6 +449,11 @@
    "club": "Central Illinois United",
    "id": "40215707",
    "name": "U15 GA"
+  },
+  {
+   "club": "PSG Academy Chicago",
+   "id": "40218890",
+   "name": "PSG ACADEMY CHICAGO 2012 GIRLS"
   }
  ]
 }

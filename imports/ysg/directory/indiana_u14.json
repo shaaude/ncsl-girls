@@ -1,7 +1,7 @@
 {
  "age": "GU14",
  "age_slug": "u14",
- "fetched_at": "2026-12-02T03:38:12.161365+00:00",
+ "fetched_at": "2026-12-08T19:20:11.233376+00:00",
  "state": "IN",
  "state_slug": "indiana",
  "teams": [
@@ -31,6 +31,11 @@
    "name": "NWI Lions United ECNL RL G2012/13"
   },
   {
+   "club": "Indy Eleven North",
+   "id": "40056711",
+   "name": "ECU/IXI North 12/13G II"
+  },
+  {
    "club": "Indy Premier SC",
    "id": "50008819",
    "name": "Aspire 12/13"
@@ -41,24 +46,19 @@
    "name": "IXI North 12/13G N1"
   },
   {
-   "club": "Indy Eleven North",
-   "id": "40056711",
-   "name": "ECU/IXI North 12/13G II"
+   "club": "Fort Wayne Sport Club",
+   "id": "50038800",
+   "name": "FWSC U14G Sandhausen"
   },
   {
    "club": "FCE United",
-   "id": "40023594",
+   "id": "50058436",
    "name": "FCE United N1 2012/13 Elite I"
   },
   {
    "club": "Indy Eleven Spirit",
    "id": "50054070",
    "name": "Indy Eleven Spirit GU14"
-  },
-  {
-   "club": "Fort Wayne Sport Club",
-   "id": "50038800",
-   "name": "FWSC U14G Sandhausen"
   },
   {
    "club": "NIFC Academy",
@@ -76,9 +76,9 @@
    "name": "USAI 2012G Red"
   },
   {
-   "club": "Warsaw Travel SC",
-   "id": "50038801",
-   "name": "Warsaw Wave Breakers"
+   "club": "Indy Eleven Academy",
+   "id": "40092943",
+   "name": "Indy Eleven ECNL RL G2012/13"
   },
   {
    "club": "Westside United FC",
@@ -92,8 +92,8 @@
   },
   {
    "club": "Indy Eleven Academy",
-   "id": "40092943",
-   "name": "Indy Eleven ECNL RL G2012/13"
+   "id": "50051121",
+   "name": "Indy Eleven ECNL RL G2012/2013"
   },
   {
    "club": "South Central Soccer Academy Eleven",
@@ -126,9 +126,9 @@
    "name": "Impact SC N1 G2012/13 GE1 (IN)"
   },
   {
-   "club": "Indy Eleven Academy",
-   "id": "50038796",
-   "name": "Indy Eleven 2013G Regional"
+   "club": "FC Pride",
+   "id": "50051124",
+   "name": "FC Pride Elite ECNL RL G2012/13"
   },
   {
    "club": "Hoosier Futbol Club",
@@ -136,14 +136,9 @@
    "name": "Hoosier FC N1 G2012/13 Elite Wolves I (IN)"
   },
   {
-   "club": "NWI Lions United",
-   "id": "50008815",
-   "name": "NWI Lions United U14G Yellow II (2012/13G)"
-  },
-  {
-   "club": "FC Pride",
-   "id": "50051124",
-   "name": "FC Pride Elite ECNL RL G2012/13"
+   "club": "Indy Eleven Academy",
+   "id": "50038796",
+   "name": "Indy Eleven 2013G Regional"
   },
   {
    "club": "Cutters Soccer Club",
@@ -151,14 +146,14 @@
    "name": "Cutters Eleven U14 Girls Red"
   },
   {
+   "club": "NWI Lions United",
+   "id": "50008815",
+   "name": "NWI Lions United U14G Yellow II (2012/13G)"
+  },
+  {
    "club": "Union FC Indy",
    "id": "50038798",
    "name": "Union FC Indy N1 G2012/2013 Teal I (IN)"
-  },
-  {
-   "club": "Indy Eleven Academy",
-   "id": "50038802",
-   "name": "Indy Eleven 2013G Red"
   },
   {
    "club": "Blue River SA",
@@ -171,11 +166,6 @@
    "name": "St Francis Premier U14G Blue"
   },
   {
-   "club": "Hendricks Elite FC",
-   "id": "50008823",
-   "name": "Hendricks Elite FC U14G Gold"
-  },
-  {
    "club": "Indiana Elite F.C.",
    "id": "50038810",
    "name": "Indiana Elite FC ECNL RL G2012/13"
@@ -184,6 +174,16 @@
    "club": "NIFC Academy",
    "id": "50027555",
    "name": "NIFCA - U14G Navy"
+  },
+  {
+   "club": "Hendricks Elite FC",
+   "id": "50008823",
+   "name": "Hendricks Elite FC U14G Gold"
+  },
+  {
+   "club": "Indy Eleven Academy",
+   "id": "50038802",
+   "name": "Indy Eleven 2013G Red"
   },
   {
    "club": "FC Pride",
@@ -231,14 +231,14 @@
    "name": "Indy Premier U14G Copa (2012/13)"
   },
   {
-   "club": "Carmel FC",
-   "id": "50008812",
-   "name": "Carmel FC 2012G Blue"
-  },
-  {
    "club": "Indy Eleven Spirit",
    "id": "50038808",
    "name": "Indy Eleven Spirit GU14 White"
+  },
+  {
+   "club": "Carmel FC",
+   "id": "50008812",
+   "name": "Carmel FC 2012G Blue"
   },
   {
    "club": "Dynamo FC",
@@ -246,14 +246,14 @@
    "name": "Dynamo 2012/13 Girls Red"
   },
   {
-   "club": "NWI Lions United",
-   "id": "50008817",
-   "name": "NWI Lions United U13G Yellow II (2013/14G)"
-  },
-  {
    "club": "USAI",
    "id": "50021301",
    "name": "USAI 2012G White"
+  },
+  {
+   "club": "NWI Lions United",
+   "id": "50008817",
+   "name": "NWI Lions United U13G Yellow II (2013/14G)"
   },
   {
    "club": "Union FC Indy",
@@ -306,11 +306,6 @@
    "name": "Wings FC 11v11 U14 (PF)"
   },
   {
-   "club": "Indy Eleven Academy",
-   "id": "50051121",
-   "name": "Indy Eleven ECNL RL G2012/2013"
-  },
-  {
    "club": "Columbus Express",
    "id": "40154269",
    "name": "Columbus Express 2012/13G Orange N1"
@@ -324,6 +319,21 @@
    "club": "Fort Wayne United FC",
    "id": "40163350",
    "name": "Aspire 12/13"
+  },
+  {
+   "club": "Warsaw Travel SC",
+   "id": "50038801",
+   "name": "Warsaw Wave Breakers"
+  },
+  {
+   "club": "Indy Eleven Academy",
+   "id": "50051122",
+   "name": "Indy Eleven ECNL G2012/2013"
+  },
+  {
+   "club": "FCE United",
+   "id": "40218246",
+   "name": "FCE United U14G Elite II"
   }
  ]
 }

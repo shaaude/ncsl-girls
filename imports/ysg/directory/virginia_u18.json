@@ -1,10 +1,15 @@
 {
  "age": "GU19",
  "age_slug": "u18",
- "fetched_at": "2026-12-02T03:09:32.498859+00:00",
+ "fetched_at": "2026-12-08T18:51:21.343454+00:00",
  "state": "VA",
  "state_slug": "virginia",
  "teams": [
+  {
+   "club": "Virginia Development Academy",
+   "id": "50056110",
+   "name": "VDA ECNL G2008/09"
+  },
   {
    "club": "Virginia Revolution SC",
    "id": "50049182",
@@ -14,11 +19,6 @@
    "club": "Northern Virginia Alliance",
    "id": "50019478",
    "name": "GA 08/09 (U19)"
-  },
-  {
-   "club": "Virginia Development Academy",
-   "id": "50056110",
-   "name": "VDA ECNL G2008/09"
   },
   {
    "club": "Skyline Elite",
@@ -36,9 +36,9 @@
    "name": "GA 08/09"
   },
   {
-   "club": "Virginia Development Academy",
-   "id": "50049166",
-   "name": "VDA ECNL G2008/09"
+   "club": "Arlington Soccer Association",
+   "id": "50056113",
+   "name": "ECNL G2008/09"
   },
   {
    "club": "Loudoun Soccer Club",
@@ -46,9 +46,14 @@
    "name": "GA 08/09 (U19)"
   },
   {
-   "club": "Arlington Soccer Association",
-   "id": "50056113",
-   "name": "ECNL G2008/09"
+   "club": "Virginia Development Academy",
+   "id": "50049166",
+   "name": "VDA ECNL G2008/09"
+  },
+  {
+   "club": "Virginia Soccer Association",
+   "id": "50019480",
+   "name": "VSA ECNL RL G2008/09"
   },
   {
    "club": "Springfield SYC Soccer",
@@ -61,14 +66,14 @@
    "name": "GA 08/09"
   },
   {
-   "club": "Virginia Soccer Association",
-   "id": "50019480",
-   "name": "VSA ECNL RL G2008/09"
-  },
-  {
    "club": "Richmond United",
    "id": "50056122",
    "name": "ECNL RL G2008/09 Blue"
+  },
+  {
+   "club": "Beach FC",
+   "id": "50056114",
+   "name": "(VA) ECNL G2008/09"
   },
   {
    "club": "VA Rush Soccer Club",
@@ -81,19 +86,9 @@
    "name": "VSA ECNL RL G2008/09"
   },
   {
-   "club": "Beach FC",
-   "id": "50056114",
-   "name": "(VA) ECNL G2008/09"
-  },
-  {
    "club": "Virginia Atlantic FC",
    "id": "50024728",
    "name": "U19 Girls Academy I"
-  },
-  {
-   "club": "McLean YS",
-   "id": "50030340",
-   "name": "Aspire 08/09"
   },
   {
    "club": "Chesapeake United SC",
@@ -103,7 +98,12 @@
   {
    "club": "Steel United Virginia",
    "id": "50019516",
-   "name": "Steel United N1 G2008/09 Elite VA"
+   "name": "Steel United Virginia N1 G2008/09 Elite (VA)"
+  },
+  {
+   "club": "McLean YS",
+   "id": "50030340",
+   "name": "Aspire 08/09"
   },
   {
    "club": "Great Falls Reston SC - Travel",
@@ -121,14 +121,14 @@
    "name": "Fredericksburg FC N1 G2008/09 Red (VA)"
   },
   {
-   "club": "Arlington Soccer Association",
-   "id": "40105069",
-   "name": "ARL 2007/09G White (U19)"
-  },
-  {
    "club": "FC Richmond",
    "id": "50019537",
    "name": "Aspire 08/09"
+  },
+  {
+   "club": "Arlington Soccer Association",
+   "id": "40105069",
+   "name": "ARL 2007/09G White (U19)"
   },
   {
    "club": "Beach FC",
@@ -146,6 +146,11 @@
    "name": "ECNL-RL G2008/09"
   },
   {
+   "club": "Vienna Youth Soccer",
+   "id": "50056126",
+   "name": "ECNL RL G2008/09"
+  },
+  {
    "club": "Braddock Road Youth Club",
    "id": "50056116",
    "name": "ECNL RL G2008/09"
@@ -154,11 +159,6 @@
    "club": "Suffolk FC",
    "id": "40068399",
    "name": "U19G Suffolk FC Riptides"
-  },
-  {
-   "club": "Vienna Youth Soccer",
-   "id": "50056126",
-   "name": "ECNL RL G2008/09"
   },
   {
    "club": "Virginia Soccer Association",
@@ -171,24 +171,24 @@
    "name": "Inter Virginia FC N1 G2008 Valor VA"
   },
   {
-   "club": "Great Falls Reston Soccer Club",
-   "id": "50049184",
-   "name": "GFR U18/19G Blue"
-  },
-  {
    "club": "Arlington Soccer Association",
    "id": "50056125",
    "name": "ECNL RL G2008/09"
   },
   {
-   "club": "Vienna Youth Soccer",
-   "id": "50030321",
-   "name": "VYS ECNL RL G2008/09 Phoenix"
-  },
-  {
    "club": "Salem Sabres Football Club",
    "id": "40047058",
    "name": "Sabres 2008_2011 Girls"
+  },
+  {
+   "club": "Great Falls Reston Soccer Club",
+   "id": "50049184",
+   "name": "GFR U18/19G Blue"
+  },
+  {
+   "club": "Vienna Youth Soccer",
+   "id": "50030321",
+   "name": "VYS ECNL RL G2008/09 Phoenix"
   },
   {
    "club": "Richmond United",
@@ -201,19 +201,14 @@
    "name": "ECNL RL G2008/09 Red"
   },
   {
-   "club": "Bedford SA",
-   "id": "40047190",
-   "name": "u19 Girls VCSL"
-  },
-  {
-   "club": "Soccer Organization Charlottesville Area",
-   "id": "50019519",
-   "name": "SOCA Elite ECNL RL G2008/09"
-  },
-  {
    "club": "Colonial Heights SA",
    "id": "50019482",
    "name": "Tri Cities United - CHSA PL G2008/09 (VA)"
+  },
+  {
+   "club": "Burke Athletic Club",
+   "id": "50019532",
+   "name": "N1 G2008/09 Silver Lightning (VA)"
   },
   {
    "club": "Inter Virginia FC",
@@ -221,9 +216,14 @@
    "name": "Inter Virginia FC PL G2009 Reign VA"
   },
   {
-   "club": "Burke Athletic Club",
-   "id": "50019532",
-   "name": "N1 G2008/09 Silver Lightning (VA)"
+   "club": "Soccer Organization Charlottesville Area",
+   "id": "50019519",
+   "name": "SOCA Elite ECNL RL G2008/09"
+  },
+  {
+   "club": "Bedford SA",
+   "id": "40047190",
+   "name": "u19 Girls VCSL"
   },
   {
    "club": "Smithfield Soccer Club",
@@ -241,14 +241,14 @@
    "name": "Elite ECNL RL G2008/09"
   },
   {
-   "club": "Western Branch Soccer Club",
-   "id": "40068408",
-   "name": "WBSC Mamba 2007G"
-  },
-  {
    "club": "Fairfax Virginia Union",
    "id": "50056112",
    "name": "ECNL G2008/09"
+  },
+  {
+   "club": "Western Branch Soccer Club",
+   "id": "40068408",
+   "name": "WBSC Mamba 2007G"
   },
   {
    "club": "Virginia Reign",
@@ -266,14 +266,14 @@
    "name": "Blue Ridge United U19G Orange - N1"
   },
   {
-   "club": "Smith Mountain Lake SC",
-   "id": "40047130",
-   "name": "SML Jets Franklin Girls 11-09"
-  },
-  {
    "club": "Alexandria SA",
    "id": "50019538",
    "name": "ASA Girls Aspire 08/09"
+  },
+  {
+   "club": "New River United",
+   "id": "50049181",
+   "name": "New River United Girls Elite 2008"
   },
   {
    "club": "Beach FC",
@@ -291,19 +291,9 @@
    "name": "Aspire 08/09"
   },
   {
-   "club": "New River United",
-   "id": "50049181",
-   "name": "New River United Girls Elite 2008"
-  },
-  {
    "club": "Prince William Courage - Travel",
    "id": "40103978",
    "name": "PW Courage Pride G2007/08/09"
-  },
-  {
-   "club": "Inter Virginia FC",
-   "id": "50030338",
-   "name": "Inter Virginia FC: CST Courage"
   },
   {
    "club": "Beach FC",
@@ -311,24 +301,24 @@
    "name": "Beach FC N1 G2008/09 Sol (VA)"
   },
   {
+   "club": "Smith Mountain Lake SC",
+   "id": "40047130",
+   "name": "SML Jets Franklin Girls 11-09"
+  },
+  {
+   "club": "Inter Virginia FC",
+   "id": "50030338",
+   "name": "Inter Virginia FC: CST Courage"
+  },
+  {
+   "club": "Fredericksburg FC",
+   "id": "50019484",
+   "name": "FSCI 2008-2009 Girls Orange"
+  },
+  {
    "club": "Virginia Soccer Association - Travel",
    "id": "40104752",
    "name": "VSA U19G Premier Royal"
-  },
-  {
-   "club": "AYSO Region 1475",
-   "id": "40040540",
-   "name": "AFC PL U18/U19 G01 VA"
-  },
-  {
-   "club": "Vienna Youth Soccer",
-   "id": "50020091",
-   "name": "VYS NCSL G2008/09 Red"
-  },
-  {
-   "club": "McLean Youth Soccer - Travel",
-   "id": "40103960",
-   "name": "MCLN U18 Girls White"
   },
   {
    "club": "Lee-Mt. Vernon Sports Club",
@@ -336,19 +326,34 @@
    "name": "LMVSC ECNL RL G2008/09"
   },
   {
+   "club": "AYSO Region 1475",
+   "id": "40040540",
+   "name": "AFC PL U18/U19 G01 VA"
+  },
+  {
    "club": "Prince William Soccer Inc",
    "id": "50056798",
    "name": "PW Courage Pride G2007/08/09"
   },
   {
-   "club": "Beach FC",
-   "id": "50019485",
-   "name": "Beach FC G2008/09 McConnell Phoenix"
+   "club": "McLean Youth Soccer - Travel",
+   "id": "40103960",
+   "name": "MCLN U18 Girls White"
   },
   {
    "club": "Virginia United FC",
    "id": "50030336",
    "name": "VA United ECNL-RL G2008/09"
+  },
+  {
+   "club": "Vienna Youth Soccer",
+   "id": "50020091",
+   "name": "VYS NCSL G2008/09 Red"
+  },
+  {
+   "club": "Beach FC",
+   "id": "50019485",
+   "name": "Beach FC G2008/09 McConnell Phoenix"
   },
   {
    "club": "Northern Virginia Alliance",
@@ -361,9 +366,9 @@
    "name": "SOCA VCSL G2008/10 Blue"
   },
   {
-   "club": "Fredericksburg FC",
-   "id": "50019484",
-   "name": "FSCI 2008-2009 Girls Orange"
+   "club": "Richmond United",
+   "id": "50019522",
+   "name": "RU RED N1 G2008/09 ELITE (VA)"
   },
   {
    "club": "Western Branch Soccer Club",
@@ -371,9 +376,9 @@
    "name": "WBSC G2009 Venom (VA)"
   },
   {
-   "club": "Richmond United",
-   "id": "50019522",
-   "name": "RU RED N1 G2008/09 ELITE (VA)"
+   "club": "Freedom FC",
+   "id": "50019521",
+   "name": "Freedom FC N1 G2009/10 (VA)"
   },
   {
    "club": "Virginia Revolution SC",
@@ -381,9 +386,14 @@
    "name": "Aspire 08/09"
   },
   {
-   "club": "Freedom FC",
-   "id": "50019521",
-   "name": "Freedom FC N1 G2009/10 (VA)"
+   "club": "Richmond United",
+   "id": "50019515",
+   "name": "RU ORANGE N1 G2008/09 ELITE (VA)"
+  },
+  {
+   "club": "Arlington Soccer Association",
+   "id": "50030324",
+   "name": "Arlington Soccer Association ECNL RL G2008/09"
   },
   {
    "club": "Prince William Soccer Inc",
@@ -391,19 +401,14 @@
    "name": "Prince William Courage RL G2007/08/09"
   },
   {
-   "club": "Richmond United",
-   "id": "50019515",
-   "name": "RU ORANGE N1 G2008/09 ELITE (VA)"
-  },
-  {
-   "club": "Piedmont Youth Soccer League",
-   "id": "40047053",
-   "name": "PYSL Hurricanes 2008-10 Girls"
-  },
-  {
    "club": "MC Soccer Club",
    "id": "50019528",
    "name": "MC United"
+  },
+  {
+   "club": "Prince William Courage",
+   "id": "50056128",
+   "name": "ECNL RL G2007/08/09"
   },
   {
    "club": "Springfield South County Youth  - Travel",
@@ -416,19 +421,19 @@
    "name": "VAR U19G Blue Angels"
   },
   {
-   "club": "Prince William Courage",
-   "id": "50056128",
-   "name": "ECNL RL G2007/08/09"
+   "club": "Virginia Valor FC",
+   "id": "50056117",
+   "name": "ECNL RL G2008/09"
+  },
+  {
+   "club": "Piedmont Youth Soccer League",
+   "id": "40047053",
+   "name": "PYSL Hurricanes 2008-10 Girls"
   },
   {
    "club": "Christiansburg SC",
    "id": "40047104",
    "name": "CSC 2008-2011 Girls"
-  },
-  {
-   "club": "Virginia Valor FC",
-   "id": "50056117",
-   "name": "ECNL RL G2008/09"
   },
   {
    "club": "Chesapeake SC",
@@ -446,19 +451,14 @@
    "name": "Stafford Revolution ECNL RL G2008/09"
   },
   {
-   "club": "Colonial Heights SA",
-   "id": "50030322",
-   "name": "Tri Cities United - CHSA PL G2008/09 Premier (VA)"
-  },
-  {
    "club": "Beach FC",
    "id": "40068319",
    "name": "Beach FC G2008/09 Froese Sharks"
   },
   {
-   "club": "Nelson Express Travel Soccer",
-   "id": "50049164",
-   "name": "NETS VCSL HS Girls Travel"
+   "club": "Colonial Heights SA",
+   "id": "50030322",
+   "name": "Tri Cities United - CHSA PL G2008/09 Premier (VA)"
   },
   {
    "club": "Virginia United FC",
@@ -474,6 +474,11 @@
    "club": "Prince William Soccer Inc",
    "id": "50049180",
    "name": "PW Courage N1 G2008/09 Elite"
+  },
+  {
+   "club": "Nelson Express Travel Soccer",
+   "id": "50049164",
+   "name": "NETS VCSL HS Girls Travel"
   },
   {
    "club": "Loudoun Soccer Club",
@@ -512,13 +517,8 @@
   },
   {
    "club": "Lake Gaston Soccer Association",
-   "id": "40057287",
+   "id": "50060289",
    "name": "LGSA Lady Hawks"
-  },
-  {
-   "club": "Arlington Soccer Association",
-   "id": "50030324",
-   "name": "Arlington Soccer Association ECNL RL G2008/09"
   },
   {
    "club": "Commonwealth FC",
@@ -664,6 +664,11 @@
    "club": "SYC",
    "id": "40215754",
    "name": "GA 08/09"
+  },
+  {
+   "club": "Springfield SYC Soccer",
+   "id": "40222373",
+   "name": "SYC U17/U19G Blue"
   }
  ]
 }

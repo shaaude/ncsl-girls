@@ -1,7 +1,7 @@
 {
  "age": "GU9",
  "age_slug": "u9",
- "fetched_at": "2026-12-02T03:09:52.359716+00:00",
+ "fetched_at": "2026-12-08T18:51:41.132675+00:00",
  "state": "MD",
  "state_slug": "maryland",
  "teams": [
@@ -56,19 +56,14 @@
    "name": "CSA U9G Premier"
   },
   {
-   "club": "Pipeline SC",
-   "id": "50028232",
-   "name": "Pipeline SC 2017/18 Girls Red"
-  },
-  {
    "club": "Lutherville Timonium Soccer Club",
    "id": "50028239",
    "name": "LTSC Girls 2017/18 Elite"
   },
   {
-   "club": "SAC/BA",
-   "id": "50011005",
-   "name": "SAC Girls U09 - United Blue"
+   "club": "Pipeline SC",
+   "id": "50028232",
+   "name": "Pipeline SC 2017/18 Girls Red"
   },
   {
    "club": "Maryland United Football Club",
@@ -77,8 +72,8 @@
   },
   {
    "club": "SAC/BA",
-   "id": "50011006",
-   "name": "SAC Girls U09 - United White"
+   "id": "50011005",
+   "name": "SAC Girls U09 - United Blue"
   },
   {
    "club": "Pasadena Soccer Club",
@@ -86,9 +81,9 @@
    "name": "Pasadena Rise - Elite Blue"
   },
   {
-   "club": "FC Charles 1658",
-   "id": "50028250",
-   "name": "FCCH '17/'18 Girls - Red"
+   "club": "SAC/BA",
+   "id": "50011006",
+   "name": "SAC Girls U09 - United White"
   },
   {
    "club": "Freedom Soccer Club",
@@ -99,6 +94,11 @@
    "club": "Harford FC United",
    "id": "50028233",
    "name": "HFC United 2017/2018 Girls Gold"
+  },
+  {
+   "club": "FC Charles 1658",
+   "id": "50028250",
+   "name": "FCCH '17/'18 Girls - Red"
   },
   {
    "club": "Broadneck Soccer Club",
@@ -141,14 +141,14 @@
    "name": "Elvaton Elite Black - U9 Girls"
   },
   {
-   "club": "Maryland Rush",
-   "id": "50028234",
-   "name": "Rush G17/18 Strikers"
-  },
-  {
    "club": "Coppermine Soccer Club",
    "id": "50011010",
    "name": "Coppermine SC U9G Pre-Academy I"
+  },
+  {
+   "club": "Maryland Rush",
+   "id": "50028234",
+   "name": "Rush G17/18 Strikers"
   },
   {
    "club": "Fallston Soccer",
@@ -166,14 +166,9 @@
    "name": "LTSC Girls 2017/18 Premier - Storm"
   },
   {
-   "club": "Olney Boys and Girls Club Community Sports Association",
+   "club": "OBGC",
    "id": "40018112",
    "name": "Strikers Blue 2017-2018 (U9)"
-  },
-  {
-   "club": "Baltimore Bays Soccer Club",
-   "id": "50011011",
-   "name": "Baltimore Bays Galaxy Grey G2017/18"
   },
   {
    "club": "DMV MarksMen Elite",
@@ -181,24 +176,29 @@
    "name": "Lady MarksMen Elite U9s"
   },
   {
-   "club": "Alliance Soccer Club",
-   "id": "50028244",
-   "name": "ASC U9 Girls Scorpions"
-  },
-  {
    "club": "Soccer By Rachel",
    "id": "50011014",
    "name": "SBR Cheetahs"
   },
   {
-   "club": "WSA",
-   "id": "50028243",
-   "name": "Westminster United G2036"
-  },
-  {
    "club": "A3 Soccer",
    "id": "50051550",
    "name": "Blackpool 17G"
+  },
+  {
+   "club": "Alliance Soccer Club",
+   "id": "50028244",
+   "name": "ASC U9 Girls Scorpions"
+  },
+  {
+   "club": "Baltimore Bays Soccer Club",
+   "id": "50011011",
+   "name": "Baltimore Bays Galaxy Grey G2017/18"
+  },
+  {
+   "club": "WSA",
+   "id": "50028243",
+   "name": "Westminster United G2036"
   },
   {
    "club": "Chaos Soccer Club of Maryland",
@@ -226,14 +226,14 @@
    "name": "Bethesda E 2 U9"
   },
   {
-   "club": "Galaxy FC",
-   "id": "50028241",
-   "name": "Galaxy FC U9G Black"
-  },
-  {
    "club": "Hereford Soccer Club",
    "id": "50028245",
    "name": "Hereford U9 2036 Girls Maroon"
+  },
+  {
+   "club": "Galaxy FC",
+   "id": "50028241",
+   "name": "Galaxy FC U9G Black"
   },
   {
    "club": "Calvert Soccer Assn",
@@ -251,9 +251,9 @@
    "name": "Maryland United FC G2017/18 White"
   },
   {
-   "club": "Galaxy FC",
-   "id": "50028242",
-   "name": "Galaxy FC U9G Teal"
+   "club": "Elkridge Youth Organization Soccer",
+   "id": "40010344",
+   "name": "Elkridge United U9 Girls"
   },
   {
    "club": "Maryland Rush",
@@ -261,9 +261,9 @@
    "name": "Rush G17/18 Union"
   },
   {
-   "club": "Elkridge Youth Organization Soccer",
-   "id": "40010344",
-   "name": "Elkridge United U9 Girls"
+   "club": "Galaxy FC",
+   "id": "50028242",
+   "name": "Galaxy FC U9G Teal"
   },
   {
    "club": "Baltimore Union Soccer Club",
@@ -316,7 +316,7 @@
    "name": "Catonsville Cobras U9 Girls Blue"
   },
   {
-   "club": "Olney Boys and Girls Club Community Sports Association",
+   "club": "OBGC",
    "id": "40018113",
    "name": "Strikers White 2017-2018 (U9)"
   },
@@ -479,6 +479,11 @@
    "club": "FC Charles 1658",
    "id": "40202630",
    "name": "FCCH '17/'18 Girls - Classic"
+  },
+  {
+   "club": "Project 90 Training",
+   "id": "40218574",
+   "name": "Project 90 Training U9 Academy"
   }
  ]
 }

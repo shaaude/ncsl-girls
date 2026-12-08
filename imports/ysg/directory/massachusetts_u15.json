@@ -1,19 +1,59 @@
 {
  "age": "GU15",
  "age_slug": "u15",
- "fetched_at": "2026-12-02T03:49:22.220041+00:00",
+ "fetched_at": "2026-12-08T19:31:21.201722+00:00",
  "state": "MA",
  "state_slug": "massachusetts",
  "teams": [
   {
    "club": "FC Stars",
    "id": "50010225",
-   "name": "White ECNL RL G2011/12"
+   "name": "FC Stars White ECNL RL G2011/12"
+  },
+  {
+   "club": "FC Stars",
+   "id": "50010245",
+   "name": "FC Stars New Hampshire ECNL RL G2011/12"
+  },
+  {
+   "club": "NEFC",
+   "id": "50010217",
+   "name": "NEFC Central U15G DPL"
   },
   {
    "club": "Scorpions SC",
    "id": "50010223",
    "name": "South ECNL RL G2011/12"
+  },
+  {
+   "club": "New England Surf",
+   "id": "50010231",
+   "name": "New England Surf GU15 State Sky"
+  },
+  {
+   "club": "FC Stars",
+   "id": "50058492",
+   "name": "FC Stars Acton GU15 Blue"
+  },
+  {
+   "club": "New England Surf",
+   "id": "50058491",
+   "name": "New England Surf GU15 State Royal"
+  },
+  {
+   "club": "New England Force",
+   "id": "50010228",
+   "name": "Aspire 11/12"
+  },
+  {
+   "club": "NEFC",
+   "id": "50058494",
+   "name": "NEFC N1 Girls 2011/2012 South (MA)"
+  },
+  {
+   "club": "FC Stars",
+   "id": "50058493",
+   "name": "FC Stars Lancaster N1 G2011/12"
   },
   {
    "club": "Natick",
@@ -22,8 +62,13 @@
   },
   {
    "club": "New England Force",
-   "id": "50010228",
-   "name": "Aspire 11/12"
+   "id": "50010218",
+   "name": "South Shore U15G DPL"
+  },
+  {
+   "club": "FC Stars",
+   "id": "50010244",
+   "name": "FC Stars Blue ECNL RL G2011/12"
   },
   {
    "club": "Select",
@@ -31,19 +76,19 @@
    "name": "North Shore U15G Pink"
   },
   {
-   "club": "New England Force",
-   "id": "50010218",
-   "name": "South Shore U15G DPL"
+   "club": "Scorpions SC",
+   "id": "50058495",
+   "name": "Girls U15 N1"
+  },
+  {
+   "club": "FC Stars",
+   "id": "50058489",
+   "name": "FC Stars New Hampshire GU15 Granite (Mon.)"
   },
   {
    "club": "Wachusett United FC",
    "id": "50027856",
    "name": "Wachusett United FC U15 Girls"
-  },
-  {
-   "club": "NEFC",
-   "id": "50010217",
-   "name": "NEFC Central U15G DPL"
   },
   {
    "club": "NEFC",
@@ -54,6 +99,11 @@
    "club": "NEFC",
    "id": "50010220",
    "name": "NEFC South U15G DPL"
+  },
+  {
+   "club": "Seacoast United Massachusetts",
+   "id": "50058488",
+   "name": "U15G DPL"
   },
   {
    "club": "Vipers FC",
@@ -96,24 +146,19 @@
    "name": "SFC GU15 NAL Elite"
   },
   {
-   "club": "FC Stars",
-   "id": "40049044",
-   "name": "FC Stars New Hampshire GU15 Granite (Mon.)"
-  },
-  {
    "club": "FC Boston Bolts",
    "id": "40049107",
    "name": "Boston Bolts GU15 Boston Elite"
   },
   {
+   "club": "FC Boston Bolts",
+   "id": "50058490",
+   "name": "Boston Bolts GU15 West NAL"
+  },
+  {
    "club": "FC Stars",
    "id": "50010230",
    "name": "FC Stars NAL GU15"
-  },
-  {
-   "club": "New England Surf",
-   "id": "50010231",
-   "name": "New England Surf GU15 State Sky"
   },
   {
    "club": "Select",
@@ -162,11 +207,6 @@
   },
   {
    "club": "New England Surf",
-   "id": "40080305",
-   "name": "New England Surf GU15 State Royal"
-  },
-  {
-   "club": "New England Surf",
    "id": "50010241",
    "name": "ECNL RL G2011/12"
   },
@@ -196,39 +236,9 @@
    "name": "South ECNL RL G2011/12"
   },
   {
-   "club": "FC Stars",
-   "id": "40080604",
-   "name": "FC Stars Acton GU15 Blue"
-  },
-  {
-   "club": "FC Stars",
-   "id": "50010244",
-   "name": "Blue ECNL RL G2011/12"
-  },
-  {
-   "club": "FC Stars",
-   "id": "50010245",
-   "name": "New Hampshire ECNL RL G2011/12"
-  },
-  {
-   "club": "FC Stars",
-   "id": "40080653",
-   "name": "FC Stars Lancaster N1 G2011/12"
-  },
-  {
    "club": "NEFC",
    "id": "40080662",
    "name": "NEFC Metro West Girls U15 Red"
-  },
-  {
-   "club": "NEFC",
-   "id": "40080666",
-   "name": "NEFC N1 Girls 2011/2012 South (MA)"
-  },
-  {
-   "club": "Scorpions SC",
-   "id": "40080699",
-   "name": "Girls U15 N1"
   },
   {
    "club": "Select",
@@ -254,6 +264,26 @@
    "club": "NEFC",
    "id": "40110164",
    "name": "NEFC Metro North Girls U15 Red"
+  },
+  {
+   "club": "Scorpions SC",
+   "id": "40219504",
+   "name": "Girls U15 MetroWest Black"
+  },
+  {
+   "club": "FC Stars",
+   "id": "40219564",
+   "name": "FC Stars Northboro GU15 Blue"
+  },
+  {
+   "club": "FC Stars",
+   "id": "40219566",
+   "name": "FC Stars Worcester GU15 Blue"
+  },
+  {
+   "club": "NEFC",
+   "id": "40219601",
+   "name": "NEFC North Shore Girls U15 Red"
   }
  ]
 }

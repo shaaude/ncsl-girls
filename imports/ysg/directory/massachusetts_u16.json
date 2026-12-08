@@ -1,19 +1,74 @@
 {
  "age": "GU16",
  "age_slug": "u16",
- "fetched_at": "2026-12-02T03:49:33.687396+00:00",
+ "fetched_at": "2026-12-08T19:31:31.220152+00:00",
  "state": "MA",
  "state_slug": "massachusetts",
  "teams": [
+  {
+   "club": "NEFC",
+   "id": "50010279",
+   "name": "GA 10/11 Red"
+  },
+  {
+   "club": "FC Stars",
+   "id": "50010273",
+   "name": "FC Stars White ECNL RL G2010/11"
+  },
+  {
+   "club": "FC Stars",
+   "id": "50058509",
+   "name": "FC Stars Lancaster N1 G2010/11"
+  },
+  {
+   "club": "FC Stars",
+   "id": "50010288",
+   "name": "FC Stars Blue ECNL RL G2010/11"
+  },
+  {
+   "club": "FC Stars",
+   "id": "50010289",
+   "name": "FC Stars New Hampshire ECNL RL G2010/11"
+  },
+  {
+   "club": "NEFC",
+   "id": "50010278",
+   "name": "GA 10/11 Navy"
+  },
   {
    "club": "Scorpions SC",
    "id": "50010272",
    "name": "South ECNL RL G2010/11"
   },
   {
+   "club": "Best FC",
+   "id": "50058507",
+   "name": "BEST FC U16 Girls National"
+  },
+  {
+   "club": "FC Stars",
+   "id": "50058511",
+   "name": "FC Stars New Hampshire GU16 Granite (Mon.)"
+  },
+  {
    "club": "New England Force",
    "id": "50010275",
    "name": "Aspire 10/11"
+  },
+  {
+   "club": "NEFC",
+   "id": "50058510",
+   "name": "NEFC N1 Girls 2010/2011 South (RI)"
+  },
+  {
+   "club": "AC Independence",
+   "id": "50058508",
+   "name": "ACI N1 U16 Girls ELITE [MA]"
+  },
+  {
+   "club": "New England Surf",
+   "id": "50010276",
+   "name": "New England Surf GU16 State Sky"
   },
   {
    "club": "NEFC",
@@ -34,6 +89,11 @@
    "club": "NEFC",
    "id": "50010266",
    "name": "NEFC Central U16G DPL"
+  },
+  {
+   "club": "Seacoast United Massachusetts",
+   "id": "50058505",
+   "name": "U16G DPL"
   },
   {
    "club": "Vipers FC",
@@ -59,11 +119,6 @@
    "club": "SFC New England",
    "id": "50010271",
    "name": "SFC GU16 NAL Elite"
-  },
-  {
-   "club": "FC Stars",
-   "id": "50010273",
-   "name": "White ECNL RL G2010/11"
   },
   {
    "club": "NEFC",
@@ -106,24 +161,14 @@
    "name": "Boston Bolts GU16 Boston Elite"
   },
   {
-   "club": "New England Surf",
-   "id": "50010276",
-   "name": "New England Surf GU16 State Sky"
+   "club": "FC Stars",
+   "id": "50058506",
+   "name": "FC Stars NAL GU16"
   },
   {
    "club": "Select",
    "id": "50010277",
    "name": "U16G NAL Navy"
-  },
-  {
-   "club": "NEFC",
-   "id": "50010278",
-   "name": "GA 10/11 Navy"
-  },
-  {
-   "club": "NEFC",
-   "id": "50010279",
-   "name": "GA 10/11 Red"
   },
   {
    "club": "Western United Pioneers FC",
@@ -139,11 +184,6 @@
    "club": "NEFC",
    "id": "50010282",
    "name": "Aspire 10/11"
-  },
-  {
-   "club": "Best FC",
-   "id": "40080271",
-   "name": "BEST FC U16 Girls National"
   },
   {
    "club": "Scorpions SC",
@@ -207,33 +247,8 @@
   },
   {
    "club": "FC Stars",
-   "id": "50010288",
-   "name": "Blue ECNL RL G2010/11"
-  },
-  {
-   "club": "FC Stars",
-   "id": "50010289",
-   "name": "New Hampshire ECNL RL G2010/11"
-  },
-  {
-   "club": "FC Stars",
    "id": "40080627",
    "name": "FC Stars New Hampshire GU16 Granite (Kearsage)"
-  },
-  {
-   "club": "AC Independence",
-   "id": "40080643",
-   "name": "ACI N1 U16 Girls ELITE [MA]"
-  },
-  {
-   "club": "FC Stars",
-   "id": "40080654",
-   "name": "FC Stars Lancaster N1 G2010/11"
-  },
-  {
-   "club": "NEFC",
-   "id": "40080674",
-   "name": "NEFC N1 Girls 2010/2011 South (RI)"
   },
   {
    "club": "Scorpions SC",
@@ -276,9 +291,24 @@
    "name": "U16 Girls National"
   },
   {
+   "club": "AC Independence",
+   "id": "40219500",
+   "name": "ACI U15 Girls Lighthouse"
+  },
+  {
+   "club": "Seacoast United Massachusetts",
+   "id": "40219506",
+   "name": "North U16 Girls Carolina Blue"
+  },
+  {
    "club": "FC Stars",
-   "id": "40207433",
-   "name": "FC Stars New Hampshire GU16 Granite (Mon.)"
+   "id": "40219538",
+   "name": "FC Stars East GU15 Blue"
+  },
+  {
+   "club": "FC Boston Bolts",
+   "id": "40219607",
+   "name": "Boston Bolts GU15 Metro North Elite"
   }
  ]
 }

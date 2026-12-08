@@ -1,14 +1,29 @@
 {
  "age": "GU16",
  "age_slug": "u16",
- "fetched_at": "2026-12-02T04:20:47.871645+00:00",
+ "fetched_at": "2026-12-08T20:02:49.501200+00:00",
  "state": "PA",
  "state_slug": "pennsylvania",
  "teams": [
   {
+   "club": "Keystone FC",
+   "id": "50057799",
+   "name": "GA 10/11G"
+  },
+  {
    "club": "FC DELCO",
    "id": "50016982",
    "name": "ECNL RL G2010/11"
+  },
+  {
+   "club": "Warminster SC",
+   "id": "50045540",
+   "name": "Flame"
+  },
+  {
+   "club": "Penn Rising XI",
+   "id": "50057800",
+   "name": "GA 10/11"
   },
   {
    "club": "Lancaster Inferno",
@@ -18,12 +33,37 @@
   {
    "club": "Philadelphia Ukrainian Nationals",
    "id": "50016971",
-   "name": "G2010/11 USYS"
+   "name": "G2010/11 N1 - USYS"
   },
   {
-   "club": "Warminster SC",
-   "id": "50045540",
-   "name": "Flame"
+   "club": "HEX FC",
+   "id": "50016977",
+   "name": "Bucks ECNL G2010/11"
+  },
+  {
+   "club": "FC DELCO",
+   "id": "50016978",
+   "name": "ECNL G2010/11"
+  },
+  {
+   "club": "Beadling SC",
+   "id": "50058176",
+   "name": "GA 10/11"
+  },
+  {
+   "club": "Philadelphia Ukrainian Nationals",
+   "id": "50016976",
+   "name": "ECNL G2010/11"
+  },
+  {
+   "club": "PA Classics",
+   "id": "50016968",
+   "name": "PA Classics NAL Reading 10/11 F"
+  },
+  {
+   "club": "FC DELCO",
+   "id": "50022803",
+   "name": "NAL '10/'11 (G) *"
   },
   {
    "club": "Western Lehigh United SC",
@@ -31,9 +71,19 @@
    "name": "WLUSC U16 Girls - Hain"
   },
   {
-   "club": "PA Classics",
-   "id": "50016968",
-   "name": "PA Classics NAL Reading 10/11 F"
+   "club": "Warrington SC",
+   "id": "40011755",
+   "name": "U15G Warrington Wildcats"
+  },
+  {
+   "club": "Vereinigung Erzgebirge SC",
+   "id": "50056555",
+   "name": "VE Venom 2011"
+  },
+  {
+   "club": "FC Europa",
+   "id": "50016984",
+   "name": "ECNL RL G2010/11"
   },
   {
    "club": "Balls Mills SC",
@@ -44,16 +94,6 @@
    "club": "North Union United SC",
    "id": "50016964",
    "name": "NUU 11F Strikers"
-  },
-  {
-   "club": "Warrington SC",
-   "id": "40011755",
-   "name": "U15G Warrington Wildcats"
-  },
-  {
-   "club": "FC Europa",
-   "id": "50016984",
-   "name": "ECNL RL G2010/11"
   },
   {
    "club": "Philadelphia Ukrainian Nationals",
@@ -71,6 +111,16 @@
    "name": "PA Classics United 11 F"
   },
   {
+   "club": "Steel United PA",
+   "id": "50059998",
+   "name": "Steel United PA U16G Premier"
+  },
+  {
+   "club": "Philadelphia Union",
+   "id": "50059999",
+   "name": "U16 Gold Girls PPP"
+  },
+  {
    "club": "Hunter SC",
    "id": "50045542",
    "name": "Blue"
@@ -81,19 +131,19 @@
    "name": "Penn United Force FC 2011G"
   },
   {
-   "club": "Warriors United",
-   "id": "50016963",
-   "name": "Lady Crusaders"
-  },
-  {
    "club": "AC United",
    "id": "50016969",
    "name": "U16G Wildcats"
   },
   {
-   "club": "Tournament Team",
-   "id": "50056553",
-   "name": "Wave FC 2011G"
+   "club": "Towamencin Youth Assn",
+   "id": "50059997",
+   "name": "Towamencin United"
+  },
+  {
+   "club": "Warriors United",
+   "id": "50016963",
+   "name": "Lady Crusaders"
   },
   {
    "club": "Reading Rage Surf",
@@ -101,14 +151,19 @@
    "name": "ECNL RL G2010/11"
   },
   {
+   "club": "Falls SC",
+   "id": "50056554",
+   "name": "FSC Lady Lions Premier"
+  },
+  {
    "club": "Fox Chase SC",
    "id": "40011516",
    "name": "Fox Chase Force"
   },
   {
-   "club": "Falls SC",
-   "id": "50056554",
-   "name": "FSC Lady Lions Premier"
+   "club": "Tournament Team",
+   "id": "50056553",
+   "name": "Wave FC 2011G"
   },
   {
    "club": "Whitpain Recreation Assoc",
@@ -119,6 +174,11 @@
    "club": "Parkwood Youth Organization",
    "id": "40011509",
    "name": "Flames"
+  },
+  {
+   "club": "Philadelphia International FC",
+   "id": "50056556",
+   "name": "U16 Girls Elite"
   },
   {
    "club": "Glenside Celtic SC",
@@ -176,11 +236,6 @@
    "name": "PSA 11/12 Pride"
   },
   {
-   "club": "Towamencin Youth Assn",
-   "id": "40045677",
-   "name": "Towamencin United"
-  },
-  {
    "club": "Windsor Township",
    "id": "40045683",
    "name": "Red Lion FC Fire"
@@ -209,21 +264,6 @@
    "club": "FC Europa",
    "id": "40058069",
    "name": "FCE U16 Girls ECNL RL"
-  },
-  {
-   "club": "Vereinigung Erzgebirge SC",
-   "id": "50056555",
-   "name": "VE Venom 2011"
-  },
-  {
-   "club": "Philadelphia International FC",
-   "id": "50056556",
-   "name": "U16 Girls Elite"
-  },
-  {
-   "club": "FC DELCO",
-   "id": "50022803",
-   "name": "NAL '10/'11 (G) *"
   },
   {
    "club": "PA Classics Harrisburg (LDSA)",
@@ -271,21 +311,6 @@
    "name": "GA 10/11"
   },
   {
-   "club": "Beadling SC",
-   "id": "40070964",
-   "name": "GA 10/11"
-  },
-  {
-   "club": "Keystone FC",
-   "id": "50057799",
-   "name": "GA 10/11G"
-  },
-  {
-   "club": "Penn Rising XI",
-   "id": "50057800",
-   "name": "GA 10/11"
-  },
-  {
    "club": "Huntingdon Valley AA",
    "id": "50022804",
    "name": "Aspire 10/11"
@@ -299,21 +324,6 @@
    "club": "Penn Rising XI",
    "id": "50056557",
    "name": "Aspire 10/11"
-  },
-  {
-   "club": "Philadelphia Ukrainian Nationals",
-   "id": "50016976",
-   "name": "ECNL G2010/11"
-  },
-  {
-   "club": "HEX FC",
-   "id": "50016977",
-   "name": "Bucks ECNL G2010/11"
-  },
-  {
-   "club": "FC DELCO",
-   "id": "50016978",
-   "name": "ECNL G2010/11"
   },
   {
    "club": "Penn Fusion Soccer Academy",
@@ -426,11 +436,6 @@
    "name": "10/11G GA"
   },
   {
-   "club": "Steel United PA",
-   "id": "40210531",
-   "name": "Steel United PA U16G Premier"
-  },
-  {
    "club": "Back Mountain Surf",
    "id": "40210600",
    "name": "Back Mountain Surf U16G"
@@ -444,11 +449,6 @@
    "club": "Penn Rising XI",
    "id": "40210634",
    "name": "U15/16 Girls EDP"
-  },
-  {
-   "club": "Philadelphia Union",
-   "id": "40214118",
-   "name": "U16 Gold Girls PPP"
   },
   {
    "club": "Beadling SC",

@@ -1,19 +1,39 @@
 {
  "age": "GU16",
  "age_slug": "u16",
- "fetched_at": "2026-12-02T04:15:17.860341+00:00",
+ "fetched_at": "2026-12-08T19:57:17.215479+00:00",
  "state": "OH",
  "state_slug": "ohio",
  "teams": [
+  {
+   "club": "Columbus United",
+   "id": "50058153",
+   "name": "GA 10/11"
+  },
+  {
+   "club": "Cincinnati United Soccer Club",
+   "id": "50057782",
+   "name": "GA 10/11"
+  },
+  {
+   "club": "FC Dayton",
+   "id": "50015908",
+   "name": "ECNL RL G2010/11"
+  },
   {
    "club": "Cincinnati Elite FC",
    "id": "50015906",
    "name": "ECNL RL G2010/11"
   },
   {
-   "club": "FC Dayton",
-   "id": "50015908",
-   "name": "ECNL RL G2010/11"
+   "club": "Club Ohio",
+   "id": "50057783",
+   "name": "GA 10/11"
+  },
+  {
+   "club": "Blast FC Soccer Academy",
+   "id": "50015912",
+   "name": "Blast FC U16 Girls Academy"
   },
   {
    "club": "Club Ohio",
@@ -22,18 +42,28 @@
   },
   {
    "club": "Cincinnati United Soccer Club",
-   "id": "50015909",
-   "name": "CUSC GU16 Premier Red"
-  },
-  {
-   "club": "Cincinnati United Soccer Club",
    "id": "50015910",
    "name": "U16G DPL"
+  },
+  {
+   "club": "Sporting Queen City",
+   "id": "50022189",
+   "name": "Sporting Queen City N1 G2010/2011 Premier (OH)"
   },
   {
    "club": "South Range Soccer Club",
    "id": "50015920",
    "name": "South Range U14G"
+  },
+  {
+   "club": "Cincinnati United Soccer Club",
+   "id": "50015909",
+   "name": "CUSC GU16 Premier Red"
+  },
+  {
+   "club": "Kings Hammer Cincinnati",
+   "id": "50015911",
+   "name": "U16G DPL"
   },
   {
    "club": "Stark United Premier SC",
@@ -56,24 +86,9 @@
    "name": "Northwest FC U16G Blue"
   },
   {
-   "club": "Sporting Queen City",
-   "id": "50022189",
-   "name": "Sporting Queen City N1 G2010/2011 Premier (OH)"
-  },
-  {
    "club": "FC Dayton",
    "id": "50022190",
    "name": "FC Dayton N1 G2010/11 Navy"
-  },
-  {
-   "club": "Kings Hammer Cincinnati",
-   "id": "50015911",
-   "name": "U16G DPL"
-  },
-  {
-   "club": "Blast FC Soccer Academy",
-   "id": "50015912",
-   "name": "Blast FC U16 Girls Academy"
   },
   {
    "club": "Kings Hammer Columbus",
@@ -156,6 +171,16 @@
    "name": "Ohio Premier N1 Girls 2010/2011 GLA (OH)"
   },
   {
+   "club": "Liberty Football Club",
+   "id": "50058154",
+   "name": "Liberty FC U16 2010-11 Girls"
+  },
+  {
+   "club": "Ambassadors FC",
+   "id": "40023410",
+   "name": "Ambassadors FC 2011 Girls"
+  },
+  {
    "club": "Butler United SC",
    "id": "50025117",
    "name": "BUSC G10/11 Purple Chaos"
@@ -164,6 +189,11 @@
    "club": "Butler United SC",
    "id": "40055969",
    "name": "BUSC G10/11 Blue Crew"
+  },
+  {
+   "club": "Ohio Champions League",
+   "id": "40063505",
+   "name": "Club Ohio 11G Aspire"
   },
   {
    "club": "Ohio Champions League",
@@ -179,21 +209,6 @@
    "club": "Ohio Champions League",
    "id": "40063655",
    "name": "z2011 Girls"
-  },
-  {
-   "club": "Columbus United",
-   "id": "40070743",
-   "name": "GA 10/11"
-  },
-  {
-   "club": "Cincinnati United Soccer Club",
-   "id": "50057782",
-   "name": "GA 10/11"
-  },
-  {
-   "club": "Club Ohio",
-   "id": "50057783",
-   "name": "GA 10/11"
   },
   {
    "club": "Ohio Galaxies FC",
@@ -281,6 +296,11 @@
    "name": "Ohio Elite SA ECNL RL G2010/11"
   },
   {
+   "club": "Mercury",
+   "id": "50058649",
+   "name": "Mercury G2010/11 N1"
+  },
+  {
    "club": "Ambassadors FC",
    "id": "40119692",
    "name": "Ambassadors FC 2012 Girls Silver"
@@ -291,14 +311,14 @@
    "name": "CAPS FC U15 Girls"
   },
   {
-   "club": "Liberty Football Club",
-   "id": "40119703",
-   "name": "Liberty FC U16 2010-11 Girls"
-  },
-  {
    "club": "Canton Akron United Force",
    "id": "40119737",
    "name": "CAU ECNLRL U16 G2010/2011"
+  },
+  {
+   "club": "Fairfield Optimist Soccer Club",
+   "id": "50058650",
+   "name": "FOSC G11 Premier"
   },
   {
    "club": "Kings Hammer Academy (KHA)",
@@ -309,6 +329,31 @@
    "club": "Sporting Columbus United",
    "id": "40215717",
    "name": "GA 10/11"
+  },
+  {
+   "club": "Total Futbol Academy (OH)",
+   "id": "40219627",
+   "name": "TFA G2010-11 Premier"
+  },
+  {
+   "club": "Elite FC",
+   "id": "40219629",
+   "name": "Elite FC Girls COPL Premier 2010/11"
+  },
+  {
+   "club": "Cincinnati West",
+   "id": "40219630",
+   "name": "CWSC GU15/U16 Academy Red"
+  },
+  {
+   "club": "Sporting Columbus",
+   "id": "40219637",
+   "name": "Sporting Columbus United Girls 2029 North N1"
+  },
+  {
+   "club": "Sporting Queen City",
+   "id": "40219643",
+   "name": "SQC GU16 Black"
   }
  ]
 }

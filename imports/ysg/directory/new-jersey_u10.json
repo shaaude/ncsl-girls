@@ -1,7 +1,7 @@
 {
  "age": "GU10",
  "age_slug": "u10",
- "fetched_at": "2026-12-02T04:05:07.827319+00:00",
+ "fetched_at": "2026-12-08T19:47:07.305823+00:00",
  "state": "NJ",
  "state_slug": "new-jersey",
  "teams": [
@@ -71,14 +71,14 @@
    "name": "Real FA U10G"
   },
   {
-   "club": "Princeton SA",
-   "id": "50028649",
-   "name": "PSA Monmouth G2016/17 Orange"
-  },
-  {
    "club": "Players Development Academy",
    "id": "50041838",
    "name": "PDA Blue U10G Man City"
+  },
+  {
+   "club": "Princeton SA",
+   "id": "50028649",
+   "name": "PSA Monmouth G2016/17 Orange"
   },
   {
    "club": "Valencia Soccer Academy",
@@ -116,6 +116,11 @@
    "name": "PSC Lightning U10G"
   },
   {
+   "club": "Real Futbol Academy",
+   "id": "50028638",
+   "name": "Real FA U10G II"
+  },
+  {
    "club": "Match Fit Surf",
    "id": "50056349",
    "name": "Matchfit Surf Essex G2016/17 Blue I"
@@ -126,24 +131,24 @@
    "name": "U10 White"
   },
   {
-   "club": "Old Bridge Soccer Club",
-   "id": "50012829",
-   "name": "2017 Girls Elite"
-  },
-  {
    "club": "Cinnaminson SC",
    "id": "50041850",
    "name": "2017 Cinnaminson SC Screamers"
   },
   {
-   "club": "Howell United SC",
-   "id": "50041868",
-   "name": "Howell United Girls Fierce"
+   "club": "Old Bridge Soccer Club",
+   "id": "50012829",
+   "name": "2017 Girls Elite"
   },
   {
    "club": "Voorhees SA",
    "id": "50057091",
    "name": "Chaos 16/17"
+  },
+  {
+   "club": "Howell United SC",
+   "id": "50041868",
+   "name": "Howell United Girls Fierce"
   },
   {
    "club": "Futboltech",
@@ -154,11 +159,6 @@
    "club": "PDA South",
    "id": "50012891",
    "name": "PDA South 2017G Blue"
-  },
-  {
-   "club": "Real Futbol Academy",
-   "id": "50028638",
-   "name": "Real FA U10G II"
   },
   {
    "club": "Freehold SL",
@@ -181,14 +181,14 @@
    "name": "Torpedoes GU10 Red 2 - Solar ~"
   },
   {
-   "club": "Point Pleasant Travel SC",
-   "id": "50012881",
-   "name": "Point Pleasant SC Rapids"
-  },
-  {
    "club": "Maroons Soccer Club",
    "id": "50041832",
    "name": "Maroons GU10 Madrid"
+  },
+  {
+   "club": "Point Pleasant Travel SC",
+   "id": "50012881",
+   "name": "Point Pleasant SC Rapids"
   },
   {
    "club": "Millburn SC",
@@ -226,6 +226,11 @@
    "name": "Cedar Stars Academy Atlantic County U10 16/17 Girls Team"
   },
   {
+   "club": "SJEB FC",
+   "id": "50057090",
+   "name": "16/17G Colonial Red U10"
+  },
+  {
    "club": "Palmyra Riverton SC",
    "id": "50012869",
    "name": "Firecrackers 16/17"
@@ -234,11 +239,6 @@
    "club": "Torpedoes SC",
    "id": "50041812",
    "name": "Torpedoes GU10 Red 2 - Sky ~"
-  },
-  {
-   "club": "SJEB FC",
-   "id": "50057090",
-   "name": "16/17G Colonial Red U10"
   },
   {
    "club": "NJ Crush FC",
@@ -286,6 +286,11 @@
    "name": "CN Wolves G2017"
   },
   {
+   "club": "NJ14 Soccer Club",
+   "id": "50028637",
+   "name": "NJ14 EDP G10 METIS (NJ)"
+  },
+  {
    "club": "Delran FC Soccer",
    "id": "50041853",
    "name": "Delran FC Shooting Stars 16/17G"
@@ -294,11 +299,6 @@
    "club": "Monmouth Coast FC",
    "id": "40072300",
    "name": "Monmouth Coast FC Kraken"
-  },
-  {
-   "club": "NJ14 Soccer Club",
-   "id": "50028637",
-   "name": "NJ14 EDP G10 METIS (NJ)"
   },
   {
    "club": "Sayreville Soccer Association",
@@ -311,19 +311,9 @@
    "name": "2017 Girls Premier"
   },
   {
-   "club": "SPF",
-   "id": "50012825",
-   "name": "G2016/2017 PRE-N1"
-  },
-  {
    "club": "WTSC",
    "id": "50028639",
    "name": "Washington United U10 Girls"
-  },
-  {
-   "club": "WSA",
-   "id": "50041820",
-   "name": "Westfield SA Lorient"
   },
   {
    "club": "Woodstown Soccer Club",
@@ -336,6 +326,16 @@
    "name": "Vineland Kixx 16/17"
   },
   {
+   "club": "WSA",
+   "id": "50041820",
+   "name": "Westfield SA Lorient"
+  },
+  {
+   "club": "SPF",
+   "id": "50012825",
+   "name": "G2016/2017 PRE-N1"
+  },
+  {
    "club": "NJ Premier FC",
    "id": "50012826",
    "name": "NJ Premier G2016/17 - Orange"
@@ -346,14 +346,14 @@
    "name": "U10 Black"
   },
   {
-   "club": "SJEB FC",
-   "id": "50041879",
-   "name": "16/17G Colonial Red (Merge)"
-  },
-  {
    "club": "NLSA Surf",
    "id": "50041818",
    "name": "Elite G2016/17"
+  },
+  {
+   "club": "SJEB FC",
+   "id": "50041879",
+   "name": "16/17G Colonial Red (Merge)"
   },
   {
    "club": "Wall Soccer Club",
@@ -361,24 +361,24 @@
    "name": "Wall Elite Swansea"
   },
   {
-   "club": "Harrison SC",
-   "id": "50012831",
-   "name": "Harrison Venom Elite"
-  },
-  {
    "club": "Princeton SA",
    "id": "50028645",
    "name": "PSA North u10 Girls Orange"
   },
   {
-   "club": "Cherry Hill SC",
-   "id": "50012855",
-   "name": "Cherry Hill Crush 16/17G"
+   "club": "Harrison SC",
+   "id": "50012831",
+   "name": "Harrison Venom Elite"
   },
   {
    "club": "Rumson Futbol Club",
    "id": "50012879",
    "name": "River Dawgs"
+  },
+  {
+   "club": "Cherry Hill SC",
+   "id": "50012855",
+   "name": "Cherry Hill Crush 16/17G"
   },
   {
    "club": "Atlantic United Soccer Club",
@@ -401,24 +401,24 @@
    "name": "Cohansey Premier u10G Navy"
   },
   {
-   "club": "New Jersey Surf",
-   "id": "50028641",
-   "name": "NJ Surf South Marlton 2016/17 Girls"
-  },
-  {
    "club": "WSA",
    "id": "50041857",
    "name": "Westfield SA Nantes"
   },
   {
-   "club": "East Windsor PAL",
-   "id": "50041872",
-   "name": "East Windsor PAL - 2017 Girls Dolphins"
+   "club": "New Jersey Surf",
+   "id": "50028641",
+   "name": "NJ Surf South Marlton 2016/17 Girls"
   },
   {
    "club": "Berkeley Soccer Association",
    "id": "50012890",
    "name": "Berkeley SA Vipers"
+  },
+  {
+   "club": "East Windsor PAL",
+   "id": "50041872",
+   "name": "East Windsor PAL - 2017 Girls Dolphins"
   },
   {
    "club": "STA",
@@ -431,19 +431,14 @@
    "name": "Matchfit Surf Pre-ECNL G2016/17 II"
   },
   {
-   "club": "Highland Youth Soccer Club",
-   "id": "40041469",
-   "name": "17/18G HailStorm"
-  },
-  {
    "club": "Ironbound SC",
    "id": "50028647",
    "name": "GU10 EDP Futures"
   },
   {
-   "club": "Hamilton Wildcats FC",
-   "id": "50012887",
-   "name": "Hamilton Wildcats FC 10U White"
+   "club": "Highland Youth Soccer Club",
+   "id": "40041469",
+   "name": "17/18G HailStorm"
   },
   {
    "club": "Steel United NJ",
@@ -451,9 +446,9 @@
    "name": "WHSA U10G Pride"
   },
   {
-   "club": "Marlboro Soccer Association",
-   "id": "50041873",
-   "name": "MSA 2017 Tigers Blue"
+   "club": "Hamilton Wildcats FC",
+   "id": "50012887",
+   "name": "Hamilton Wildcats FC 10U White"
   },
   {
    "club": "NJ Stallions",
@@ -461,14 +456,14 @@
    "name": "NJSA U10 Courage EDP"
   },
   {
+   "club": "Marlboro Soccer Association",
+   "id": "50041873",
+   "name": "MSA 2017 Tigers Blue"
+  },
+  {
    "club": "East Brunswick",
    "id": "50041828",
    "name": "East Brunswick Hi-Tempo Academy Girls 2017"
-  },
-  {
-   "club": "Summit SC",
-   "id": "50041831",
-   "name": "Mallorca"
   },
   {
    "club": "Glen Rock United",
@@ -476,14 +471,19 @@
    "name": "Glen Rock United U10G - Elite"
   },
   {
-   "club": "Montclair United",
-   "id": "50041827",
-   "name": "Montclair U10G Blue"
+   "club": "Summit SC",
+   "id": "50041831",
+   "name": "Mallorca"
   },
   {
    "club": "West Deptford SC",
    "id": "50012853",
    "name": "West Deptford Tornadoes"
+  },
+  {
+   "club": "Montclair United",
+   "id": "50041827",
+   "name": "Montclair U10G Blue"
   },
   {
    "club": "Mount Laurel United (MLU)",
@@ -496,24 +496,24 @@
    "name": "Medford SC U10G Navy"
   },
   {
-   "club": "Clark SC",
-   "id": "50041836",
-   "name": "Chaos 2016/17G"
-  },
-  {
    "club": "Parsippany SC",
    "id": "50041811",
    "name": "PSC Academy Girls Elite U10"
   },
   {
-   "club": "SJEB FC",
-   "id": "50012845",
-   "name": "16/17G Black U10"
-  },
-  {
    "club": "Hazlet United",
    "id": "50041863",
    "name": "Hazlet Clovers"
+  },
+  {
+   "club": "Clark SC",
+   "id": "50041836",
+   "name": "Chaos 2016/17G"
+  },
+  {
+   "club": "SJEB FC",
+   "id": "50012845",
+   "name": "16/17G Black U10"
   },
   {
    "club": "Wall Soccer Club",
@@ -546,14 +546,14 @@
    "name": "Thorns"
   },
   {
-   "club": "Sporting AC New Jersey",
-   "id": "50041824",
-   "name": "Sporting NJ U10G Black"
-  },
-  {
    "club": "Princeton SA",
    "id": "50028644",
    "name": "PSA Monmouth G2016/17 White"
+  },
+  {
+   "club": "Sporting AC New Jersey",
+   "id": "50041824",
+   "name": "Sporting NJ U10G Black"
   },
   {
    "club": "Red Bank FC",
@@ -576,6 +576,11 @@
    "name": "Westfield SA Rodez"
   },
   {
+   "club": "American Soccer Club of NJ",
+   "id": "40016136",
+   "name": "Gu10 Americans SC Girls 2035 Select"
+  },
+  {
    "club": "Stafford Soccer Club",
    "id": "50012888",
    "name": "Sparks U10G"
@@ -584,11 +589,6 @@
    "club": "Moorestown SC",
    "id": "50012858",
    "name": "Storm U10"
-  },
-  {
-   "club": "American Soccer Club of NJ",
-   "id": "40016136",
-   "name": "Gu10 Americans SC Girls 2035 Select"
   },
   {
    "club": "Ocean Township United SA",
@@ -616,6 +616,11 @@
    "name": "Neptune Sirens Red"
   },
   {
+   "club": "Fort Lee Soccer League",
+   "id": "50028648",
+   "name": "BFA U10"
+  },
+  {
    "club": "Twin County Soccer Association",
    "id": "50012833",
    "name": "Force"
@@ -624,11 +629,6 @@
    "club": "Vikings FC",
    "id": "50041830",
    "name": "Vikings GU10 Blue"
-  },
-  {
-   "club": "Fort Lee Soccer League",
-   "id": "50028648",
-   "name": "BFA U10"
   },
   {
    "club": "Burlington Township Soccer",
@@ -666,19 +666,9 @@
    "name": "Mantua Fireballs 16/17G"
   },
   {
-   "club": "Cherry Hill SC",
-   "id": "50012872",
-   "name": "2017 / 2016 Junior Premier Black Girls"
-  },
-  {
    "club": "PDA South",
    "id": "50012837",
    "name": "PDA SOUTH G2017/18 WHITE"
-  },
-  {
-   "club": "Hamilton Soccer Club",
-   "id": "50012884",
-   "name": "Hamilton SC Hype"
   },
   {
    "club": "Hamilton Wildcats FC",
@@ -686,9 +676,19 @@
    "name": "Hamilton Wildcats FC 10U Maroon"
   },
   {
+   "club": "Hamilton Soccer Club",
+   "id": "50012884",
+   "name": "Hamilton SC Hype"
+  },
+  {
    "club": "Monroe Township YS",
    "id": "50057491",
    "name": "Monroe United - G(16/17)"
+  },
+  {
+   "club": "Rumson Futbol Club",
+   "id": "40072607",
+   "name": "Fire Dawgs"
   },
   {
    "club": "Players Development Academy",
@@ -696,9 +696,14 @@
    "name": "PDA Blue U10G Liverpool"
   },
   {
-   "club": "Rumson Futbol Club",
-   "id": "40072607",
-   "name": "Fire Dawgs"
+   "club": "Cherry Hill SC",
+   "id": "50012872",
+   "name": "2017 / 2016 Junior Premier Black Girls"
+  },
+  {
+   "club": "Secaucus Soccer",
+   "id": "40070235",
+   "name": "Secaucus-G10 Hasan"
   },
   {
    "club": "Penninsula SC",
@@ -711,11 +716,6 @@
    "name": "Gotham Red"
   },
   {
-   "club": "Secaucus Soccer",
-   "id": "40070235",
-   "name": "Secaucus-G10 Hasan"
-  },
-  {
    "club": "New Jersey Surf",
    "id": "50041837",
    "name": "WWPSA U10 Girls Black"
@@ -726,14 +726,14 @@
    "name": "CJFA U10 Girls Royals"
   },
   {
-   "club": "Princeton SA",
-   "id": "50041819",
-   "name": "U10 Girls Black"
-  },
-  {
    "club": "Berkeley Heights Youth Soccer Club",
    "id": "50041861",
    "name": "Lightning Red"
+  },
+  {
+   "club": "Princeton SA",
+   "id": "50041819",
+   "name": "U10 Girls Black"
   },
   {
    "club": "Cherry Hill SC",
@@ -766,19 +766,14 @@
    "name": "SWSA Thunder"
   },
   {
-   "club": "Cherry Hill SC",
-   "id": "50012843",
-   "name": "2017 / 2016 Junior Premier Red Girls"
-  },
-  {
    "club": "Wall Soccer Club",
    "id": "50041875",
    "name": "Wall SC Nice"
   },
   {
-   "club": "Seneca United SC",
-   "id": "50012846",
-   "name": "Seneca United SC Barca 16/17G"
+   "club": "Cherry Hill SC",
+   "id": "50012843",
+   "name": "2017 / 2016 Junior Premier Red Girls"
   },
   {
    "club": "STA",
@@ -791,19 +786,24 @@
    "name": "MTSC Cedar Stars Academy U10 Girls Magic"
   },
   {
+   "club": "Seneca United SC",
+   "id": "50012846",
+   "name": "Seneca United SC Barca 16/17G"
+  },
+  {
    "club": "Millville SA",
    "id": "50012867",
    "name": "Millville Mayhem 16/17G"
   },
   {
-   "club": "Point Pleasant Travel SC",
-   "id": "50041869",
-   "name": "Point Pleasant SC Surge"
-  },
-  {
    "club": "Franklin Township Youth Soccer Association",
    "id": "40041324",
    "name": "Fury U9"
+  },
+  {
+   "club": "Point Pleasant Travel SC",
+   "id": "50041869",
+   "name": "Point Pleasant SC Surge"
   },
   {
    "club": "Montgomery Travel SC",
@@ -849,6 +849,11 @@
    "club": "Cinnaminson SC",
    "id": "50012870",
    "name": "2016/2017 Cinnaminson SC Lady Pirates"
+  },
+  {
+   "club": "East Hanover Soccer Club",
+   "id": "50028634",
+   "name": "Hanover Park Academy-Paisley u10"
   },
   {
    "club": "Branchburg Travel SC",
@@ -901,11 +906,6 @@
    "name": "Logan Blast Blue"
   },
   {
-   "club": "East Hanover Soccer Club",
-   "id": "50028634",
-   "name": "Hanover Park Academy-Paisley u10"
-  },
-  {
    "club": "Rancocas Valley SC",
    "id": "50012860",
    "name": "Rancocas Valley SC 16/17 Girls NAVY"
@@ -931,14 +931,14 @@
    "name": "Haddon Township U10 Girls White"
   },
   {
-   "club": "Middletown SC",
-   "id": "50041877",
-   "name": "Gotham Black"
-  },
-  {
    "club": "Glen Rock United",
    "id": "50041843",
    "name": "Glen Rock United U09G - Elite"
+  },
+  {
+   "club": "Middletown SC",
+   "id": "50041877",
+   "name": "Gotham Black"
   },
   {
    "club": "Freehold SL",

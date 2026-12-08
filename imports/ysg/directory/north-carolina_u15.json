@@ -1,7 +1,7 @@
 {
  "age": "GU15",
  "age_slug": "u15",
- "fetched_at": "2026-12-02T04:11:27.869039+00:00",
+ "fetched_at": "2026-12-08T19:53:27.194421+00:00",
  "state": "NC",
  "state_slug": "north-carolina",
  "teams": [
@@ -41,6 +41,11 @@
    "name": "GA 11/12"
   },
   {
+   "club": "Charlotte Soccer Academy",
+   "id": "40091868",
+   "name": "Charlotte SA Blue ECNL RL G2011/12"
+  },
+  {
    "club": "NCFC Youth",
    "id": "50012560",
    "name": "NCFC Youth ECNL G2011/12"
@@ -51,29 +56,29 @@
    "name": "GA 11/12"
   },
   {
-   "club": "Charlotte Metro FC",
-   "id": "40012929",
-   "name": "Charlotte Metro FC N1 G U15 Black (NC)"
-  },
-  {
    "club": "NCFC Youth",
    "id": "50012565",
    "name": "Elite ECNL RL G2011/12"
   },
   {
-   "club": "Charlotte Soccer Academy",
-   "id": "40091868",
-   "name": "Charlotte SA Blue ECNL RL G2011/12"
-  },
-  {
-   "club": "AC Sandhills",
-   "id": "40012946",
-   "name": "N1 G 2011/12 Orange (NC)"
+   "club": "Charlotte Metro FC",
+   "id": "40012929",
+   "name": "Charlotte Metro FC N1 G U15 Black (NC)"
   },
   {
    "club": "Carolina Core FC Youth",
    "id": "50012555",
    "name": "GA 11/12"
+  },
+  {
+   "club": "Wake FC",
+   "id": "50028584",
+   "name": "Aspire 11/12"
+  },
+  {
+   "club": "AC Sandhills",
+   "id": "40012946",
+   "name": "N1 G 2011/12 Orange (NC)"
   },
   {
    "club": "Charlotte Soccer Academy",
@@ -86,9 +91,9 @@
    "name": "Charlotte SA White ECNL RL G2011/12"
   },
   {
-   "club": "Wake FC",
-   "id": "50028584",
-   "name": "Aspire 11/12"
+   "club": "FC ATHLETICO",
+   "id": "40013173",
+   "name": "FC ATHLETICO Surf N1 G U15 Gold"
   },
   {
    "club": "Onslow Classic Soccer Association",
@@ -96,24 +101,9 @@
    "name": "OCSA N1 G 2012 Coastal Crew (NC)"
   },
   {
-   "club": "FC ATHLETICO",
-   "id": "40013173",
-   "name": "FC ATHLETICO Surf N1 G U15 Gold"
-  },
-  {
    "club": "Charlotte Independence SC",
    "id": "40007692",
    "name": "U15G DPL"
-  },
-  {
-   "club": "NCFC Youth",
-   "id": "50012544",
-   "name": "NCFCY N1 G 2011 United North (NC)"
-  },
-  {
-   "club": "OBX Storm, Inc",
-   "id": "40040498",
-   "name": "OBX Storm PL G2011/12 Seekers (NC)"
   },
   {
    "club": "Wilmington United Futbol Academy",
@@ -121,9 +111,29 @@
    "name": "WUFA 15 Girls Premier"
   },
   {
+   "club": "NCFC Youth",
+   "id": "50012544",
+   "name": "NCFCY N1 G 2011 United North (NC)"
+  },
+  {
    "club": "Fox Soccer Academy of the Carolinas",
    "id": "50012551",
    "name": "Fox Soccer Academy Aspire 11/12"
+  },
+  {
+   "club": "Highland FC",
+   "id": "50012563",
+   "name": "Highland FC ECNL RL G2011/12"
+  },
+  {
+   "club": "OBX Storm, Inc",
+   "id": "50059747",
+   "name": "OBX Storm PL G2011/12 Seekers (NC)"
+  },
+  {
+   "club": "Carolina Velocity FC",
+   "id": "50012553",
+   "name": "Aspire 11/12"
   },
   {
    "club": "Fayetteville SC / Villarreal Force Academy",
@@ -136,19 +146,14 @@
    "name": "NCFCY N1 G 2011 Gold North (NC)"
   },
   {
-   "club": "Highland FC",
-   "id": "50012563",
-   "name": "Highland FC ECNL RL G2011/12"
+   "club": "Charlotte Development Academy",
+   "id": "50012542",
+   "name": "U15G DPL"
   },
   {
-   "club": "Carolina Velocity FC",
-   "id": "50012553",
-   "name": "Aspire 11/12"
-  },
-  {
-   "club": "Fox Soccer Academy of the Carolinas",
-   "id": "40012978",
-   "name": "Fox SA N1 G 2011/12 (NC)"
+   "club": "Charlotte Soccer Academy",
+   "id": "50028583",
+   "name": "Charlotte SA U15G Black 1 N1 NC"
   },
   {
    "club": "NCFC Youth",
@@ -156,19 +161,14 @@
    "name": "Premier ECNL RL G2011/12"
   },
   {
-   "club": "Charlotte Development Academy",
-   "id": "50012542",
-   "name": "U15G DPL"
-  },
-  {
-   "club": "Charlotte Soccer Academy",
-   "id": "50012547",
-   "name": "Charlotte SA U15G Blue 2 N1 NC"
-  },
-  {
    "club": "NC Fusion",
    "id": "50012567",
    "name": "NC Fusion ECNL RL G2011/12"
+  },
+  {
+   "club": "Wake FC",
+   "id": "50028581",
+   "name": "U15G DPL"
   },
   {
    "club": "Charlotte Independence SC",
@@ -177,13 +177,13 @@
   },
   {
    "club": "Charlotte Soccer Academy",
-   "id": "50028583",
-   "name": "Charlotte SA U15G Black 1 N1 NC"
+   "id": "50012547",
+   "name": "Charlotte SA U15G Blue 2 N1 NC"
   },
   {
-   "club": "Wake FC",
-   "id": "50028581",
-   "name": "U15G DPL"
+   "club": "Fox Soccer Academy of the Carolinas",
+   "id": "40012978",
+   "name": "Fox SA N1 G 2011/12 (NC)"
   },
   {
    "club": "Wilmington Hammerheads FC",
@@ -206,11 +206,6 @@
    "name": "Charlotte SA U15G White 1 N1 NC"
   },
   {
-   "club": "Catawba Valley Youth Soccer Association",
-   "id": "40091888",
-   "name": "Catawba Valley YSA ECNL RL G2011/12"
-  },
-  {
    "club": "Wilmington Hammerheads FC",
    "id": "40013004",
    "name": "Jacksonville Hammerheads U15 Girls"
@@ -219,6 +214,11 @@
    "club": "Triangle United",
    "id": "50041389",
    "name": "U15G DPL"
+  },
+  {
+   "club": "Catawba Valley Youth Soccer Association",
+   "id": "40091888",
+   "name": "Catawba Valley YSA ECNL RL G2011/12"
   },
   {
    "club": "NCFC Youth",
@@ -309,6 +309,11 @@
    "club": "NCFC Youth",
    "id": "40207215",
    "name": "11 (U15) NCFCY Red North G"
+  },
+  {
+   "club": "NCFC Youth",
+   "id": "40222283",
+   "name": "11 (U15) NCFCY White DCH G"
   }
  ]
 }

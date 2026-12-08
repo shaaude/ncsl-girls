@@ -1,7 +1,7 @@
 {
  "age": "GU10",
  "age_slug": "u10",
- "fetched_at": "2026-12-02T03:52:12.197681+00:00",
+ "fetched_at": "2026-12-08T19:34:11.234232+00:00",
  "state": "MN",
  "state_slug": "minnesota",
  "teams": [
@@ -116,6 +116,11 @@
    "name": "TCSL Blue G2016/17 Samba"
   },
   {
+   "club": "North Surf",
+   "id": "50059730",
+   "name": "TCSL Red G2016/17 Black 1"
+  },
+  {
    "club": "Prior Lake SC",
    "id": "50051693",
    "name": "TCSL Blue G2016/17 Gold 2"
@@ -129,11 +134,6 @@
    "club": "Edina Soccer Club",
    "id": "40181749",
    "name": "TCSL Blue G2016/17 Gold"
-  },
-  {
-   "club": "North Surf",
-   "id": "40182419",
-   "name": "TCSL Red G2016/17 Black 1"
   },
   {
    "club": "Mahtomedi Soccer Association",
@@ -247,13 +247,18 @@
   },
   {
    "club": "North Surf",
-   "id": "40182431",
+   "id": "50059731",
    "name": "TCSL White G2016/17 Royal"
   },
   {
    "club": "North United SC",
    "id": "50051676",
    "name": "TCSL Blue G2016/17 Gold"
+  },
+  {
+   "club": "Lakeville Soccer Club",
+   "id": "50051704",
+   "name": "TCSL Red G2016/17 Academy 1"
   },
   {
    "club": "Cottage Grove United SC",
@@ -264,11 +269,6 @@
    "club": "Minnesota Rush",
    "id": "50051673",
    "name": "TCSL Red G2016/17 EDT 1"
-  },
-  {
-   "club": "Lakeville Soccer Club",
-   "id": "50051704",
-   "name": "TCSL Red G2016/17 Academy 1"
   },
   {
    "club": "St. Croix",
@@ -357,7 +357,7 @@
   },
   {
    "club": "Tonka United SA",
-   "id": "40181933",
+   "id": "50059729",
    "name": "TCSL White G2016/17 Academy 2"
   },
   {
@@ -426,18 +426,18 @@
    "name": "TCSL Red G2016/17 Academy 1 - Vucinic"
   },
   {
-   "club": "Orono Westonka Soccer Club",
-   "id": "40182205",
-   "name": "TCSL Blue G2016/17"
-  },
-  {
    "club": "Legacy FC",
    "id": "50051682",
    "name": "TCSL Blue G2016/17 Blue"
   },
   {
+   "club": "Orono Westonka Soccer Club",
+   "id": "40182205",
+   "name": "TCSL Blue G2016/17"
+  },
+  {
    "club": "Keliix-Intra Soccer Club",
-   "id": "40182623",
+   "id": "50059732",
    "name": "TCSL Blue G2016/17"
   },
   {
@@ -484,6 +484,11 @@
    "club": "Lakers FC",
    "id": "40193282",
    "name": "Lakers FC - U10 Girls ELITE"
+  },
+  {
+   "club": "EPSC",
+   "id": "40225099",
+   "name": "TCSL G2016/17 Winter"
   }
  ]
 }

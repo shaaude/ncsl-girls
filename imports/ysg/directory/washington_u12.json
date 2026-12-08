@@ -1,14 +1,19 @@
 {
  "age": "GU12",
  "age_slug": "u12",
- "fetched_at": "2026-12-02T04:34:47.830314+00:00",
+ "fetched_at": "2026-12-08T20:16:47.184123+00:00",
  "state": "WA",
  "state_slug": "washington",
  "teams": [
   {
    "club": "Central Washington Sounders",
    "id": "50019576",
-   "name": "CWS Academy G2014/15"
+   "name": "CWS Pre ECNL RLG2014/15"
+  },
+  {
+   "club": "Northwest United FC",
+   "id": "50049492",
+   "name": "NW United PreECNL GU12"
   },
   {
    "club": "Cascade Foothills Soccer Club",
@@ -46,14 +51,14 @@
    "name": "Twin City Union Girls 2014/15"
   },
   {
-   "club": "BVB IA WA - Eastside",
-   "id": "50049481",
-   "name": "BVBIA WA-EASTSIDE-G14-15"
-  },
-  {
    "club": "Crossfire Select",
    "id": "40205056",
    "name": "Crossfire Select GU12 A"
+  },
+  {
+   "club": "BVB IA WA - Eastside",
+   "id": "50049481",
+   "name": "BVBIA WA-EASTSIDE-G14-15"
   },
   {
    "club": "Sound FC",
@@ -66,14 +71,14 @@
    "name": "Seattle Celtic G14 White"
   },
   {
-   "club": "Emerald City FC",
-   "id": "40047787",
-   "name": "ECFC F14/15 White (GU12W)"
-  },
-  {
    "club": "Seattle Celtic",
    "id": "50049486",
    "name": "Inspire 14/15"
+  },
+  {
+   "club": "Emerald City FC",
+   "id": "40047787",
+   "name": "ECFC F14/15 White (GU12W)"
   },
   {
    "club": "North County Alliance Football Club",
@@ -86,6 +91,11 @@
    "name": "Seattle Celtic G14 Green"
   },
   {
+   "club": "Eastside FC (WA)",
+   "id": "50049500",
+   "name": "Eastside FC Pre-ECNL G2014/15 I"
+  },
+  {
    "club": "Terrace Brier SC",
    "id": "50056163",
    "name": "U12G Teal Tigers"
@@ -94,16 +104,6 @@
    "club": "Chuckanut Tide FC",
    "id": "40047548",
    "name": "Chuckanut Tide G14-15 Green"
-  },
-  {
-   "club": "Eastside FC (WA)",
-   "id": "50049500",
-   "name": "Eastside FC Pre-ECNL G2014/15 I"
-  },
-  {
-   "club": "Seattle United",
-   "id": "50049497",
-   "name": "Seattle United G14 Tango"
   },
   {
    "club": "Northshore Select Club",
@@ -126,6 +126,11 @@
    "name": "Sozo FC G2014-2015 Royal Bryce Sargent"
   },
   {
+   "club": "Crossfire Premier",
+   "id": "50049499",
+   "name": "XF Pre-ECNL G2014/15 1"
+  },
+  {
    "club": "TC United",
    "id": "50049483",
    "name": "TC G2014-15 Navy (U12)"
@@ -134,11 +139,6 @@
    "club": "Mukilteo Youth SC",
    "id": "50030473",
    "name": "Mukilteo FC G14/15 Navy - Strikeforce"
-  },
-  {
-   "club": "Seattle United",
-   "id": "40091575",
-   "name": "G14 Pre-ECNL"
   },
   {
    "club": "Wenatchee FA",
@@ -156,14 +156,14 @@
    "name": "VISC G14/15 Claus"
   },
   {
-   "club": "Crossfire Premier",
-   "id": "50049499",
-   "name": "XF Pre-ECNL G2014/15 1"
-  },
-  {
    "club": "NPSA",
    "id": "50049484",
    "name": "WW SURF INSPIRE 14/15"
+  },
+  {
+   "club": "Seattle United",
+   "id": "40091575",
+   "name": "G14 Pre-ECNL"
   },
   {
    "club": "Sozo FC",
@@ -181,14 +181,14 @@
    "name": "CWS Navy G2014/15"
   },
   {
-   "club": "Spokane Legacy Soccer Academy",
-   "id": "50049473",
-   "name": "Legacy-2014/15 G Conlon (u12)"
-  },
-  {
    "club": "LS Thunder",
    "id": "50056167",
    "name": "LS Thunder"
+  },
+  {
+   "club": "Spokane Legacy Soccer Academy",
+   "id": "50049473",
+   "name": "Legacy-2014/15 G Conlon (u12)"
   },
   {
    "club": "Wenatchee FA",
@@ -212,8 +212,13 @@
   },
   {
    "club": "Seattle United",
-   "id": "40204913",
-   "name": "Seattle United NW G14 White"
+   "id": "40095890",
+   "name": "Pre ECNL G2014/15 Copa"
+  },
+  {
+   "club": "Seattle United",
+   "id": "50049497",
+   "name": "Seattle United G14 Tango"
   },
   {
    "club": "Spokane Shadow",
@@ -224,11 +229,6 @@
    "club": "Emerald City FC",
    "id": "40047695",
    "name": "ECFC F14/15 Green (GU12G)"
-  },
-  {
-   "club": "Southlake FC",
-   "id": "40205307",
-   "name": "Southlake FC G14/15B White"
   },
   {
    "club": "Cascade Premier Soccer Club",
@@ -246,14 +246,29 @@
    "name": "Granite FC G14/15"
   },
   {
+   "club": "Southlake FC",
+   "id": "40205307",
+   "name": "Southlake FC G14/15B White"
+  },
+  {
    "club": "Seattle United",
-   "id": "40095892",
-   "name": "Pre-ECNL G2014/15"
+   "id": "40204913",
+   "name": "Seattle United NW G14 White"
+  },
+  {
+   "club": "Fife-Milton-Edgewood Soccer Club",
+   "id": "40205178",
+   "name": "FME SC GU12 Blue"
   },
   {
    "club": "Washington East Surf Soccer Club",
    "id": "50049475",
    "name": "G14-15 PREMIER"
+  },
+  {
+   "club": "Seattle United",
+   "id": "40095892",
+   "name": "Pre-ECNL G2014/15"
   },
   {
    "club": "Mukilteo Youth SC",
@@ -266,14 +281,9 @@
    "name": "Warriors G14/15 Attack"
   },
   {
-   "club": "Seattle United",
-   "id": "40095890",
-   "name": "Pre ECNL G2014/15 Copa"
-  },
-  {
-   "club": "Pilchuck Soccer Alliance",
-   "id": "40205076",
-   "name": "PSA Pilchuck Force GU12"
+   "club": "Harbor FC",
+   "id": "40073877",
+   "name": "Inspire 14/15"
   },
   {
    "club": "Washington East Surf Soccer Club",
@@ -291,14 +301,9 @@
    "name": "2014/15 GIRLS BLACK (26/27)"
   },
   {
-   "club": "Fife-Milton-Edgewood Soccer Club",
-   "id": "40205178",
-   "name": "FME SC GU12 Blue"
-  },
-  {
-   "club": "North Whidbey SC",
-   "id": "40205083",
-   "name": "NWSC Deception FC GU12"
+   "club": "Sky River",
+   "id": "40204977",
+   "name": "Sky River G14/15 Hurst"
   },
   {
    "club": "Mercer Island FC",
@@ -306,24 +311,9 @@
    "name": "MIFC GU12 Maroon"
   },
   {
-   "club": "Harbor FC",
-   "id": "40073877",
-   "name": "Inspire 14/15"
-  },
-  {
    "club": "West Sound Soccer Academy",
    "id": "40047697",
    "name": "WSSA G2014-2015"
-  },
-  {
-   "club": "Washington Premier FC",
-   "id": "50019577",
-   "name": "Washington Premier Pre-ECNL G2014/15"
-  },
-  {
-   "club": "Sky River",
-   "id": "40204977",
-   "name": "Sky River G14/15 Hurst"
   },
   {
    "club": "Seattle United",
@@ -331,19 +321,19 @@
    "name": "Seattle United South G14 Blue"
   },
   {
+   "club": "Pilchuck Soccer Alliance",
+   "id": "40205076",
+   "name": "PSA Pilchuck Force GU12"
+  },
+  {
+   "club": "North Whidbey SC",
+   "id": "40205083",
+   "name": "NWSC Deception FC GU12"
+  },
+  {
    "club": "Columbia Premier Soccer Club",
    "id": "50049489",
    "name": "Columbia Premier SC 14G Gray1"
-  },
-  {
-   "club": "Northshore Select Club",
-   "id": "50054756",
-   "name": "NSC GU12C"
-  },
-  {
-   "club": "Crossfire Premier",
-   "id": "40095898",
-   "name": "XF Pre-ECNL G2014/15 2"
   },
   {
    "club": "Crossfire Select",
@@ -351,24 +341,9 @@
    "name": "Crossfire Select GU12B"
   },
   {
-   "club": "HSA Select",
-   "id": "40205142",
-   "name": "HSA Select GU12 Barros"
-  },
-  {
-   "club": "Albion SC Washington",
-   "id": "40047964",
-   "name": "Albion SC WA G14-15 Premier (U12)"
-  },
-  {
-   "club": "Sno-King Youth Club",
-   "id": "50056166",
-   "name": "G2014-15 - Rhodes"
-  },
-  {
-   "club": "Northlake Soccer Club",
-   "id": "50049477",
-   "name": "Northlake Soccer Club Cyclones G14/15"
+   "club": "Washington Premier FC",
+   "id": "50019577",
+   "name": "Washington Premier Pre-ECNL G2014/15"
   },
   {
    "club": "Issaquah FC",
@@ -376,9 +351,34 @@
    "name": "IFC GU12 Select/Pineyro"
   },
   {
-   "club": "Storm King FC",
-   "id": "40205037",
-   "name": "Storm King FC Hurricane"
+   "club": "Northshore Select Club",
+   "id": "50054756",
+   "name": "NSC GU12C"
+  },
+  {
+   "club": "Sno-King Youth Club",
+   "id": "50056166",
+   "name": "G2014-15 - Rhodes"
+  },
+  {
+   "club": "Albion SC Washington",
+   "id": "40047964",
+   "name": "Albion SC WA G14-15 Premier (U12)"
+  },
+  {
+   "club": "Northlake Soccer Club",
+   "id": "50049477",
+   "name": "Northlake Soccer Club Cyclones G14/15"
+  },
+  {
+   "club": "HSA Select",
+   "id": "40205142",
+   "name": "HSA Select GU12 Barros"
+  },
+  {
+   "club": "Crossfire Premier",
+   "id": "40095898",
+   "name": "XF Pre-ECNL G2014/15 2"
   },
   {
    "club": "Nido Aguila Seattle",
@@ -386,9 +386,19 @@
    "name": "CA Nido Aguila Grays Harbor G2014/G2015 Downey"
   },
   {
-   "club": "Seattle United",
-   "id": "40204910",
-   "name": "Seattle United NW G14 Blue"
+   "club": "Norpoint FC",
+   "id": "40205285",
+   "name": "Norpoint FC -Pintea GU12"
+  },
+  {
+   "club": "Storm King FC",
+   "id": "40205037",
+   "name": "Storm King FC Hurricane"
+  },
+  {
+   "club": "Northwest United FC",
+   "id": "40095906",
+   "name": "Northwest United Pre-ECNL G2014/15"
   },
   {
    "club": "Club America Nido Aguila",
@@ -401,19 +411,14 @@
    "name": "3RSC G14-15 Copa - Briggs"
   },
   {
-   "club": "Eastside FC (WA)",
-   "id": "40095904",
-   "name": "Eastside FC Pre-ECNL G2014/15 II"
+   "club": "Sparta Tacoma",
+   "id": "40073878",
+   "name": "Inspire 14/15"
   },
   {
-   "club": "Northwest United FC",
-   "id": "40095906",
-   "name": "Northwest United Pre-ECNL G2014/15"
-  },
-  {
-   "club": "Norpoint FC",
-   "id": "40205285",
-   "name": "Norpoint FC -Pintea GU12"
+   "club": "Seattle Celtic",
+   "id": "50049487",
+   "name": "Inspire 14/15 II"
   },
   {
    "club": "Three Rivers Soccer Club",
@@ -421,8 +426,23 @@
    "name": "3RSC G14-15 Copa - Moulton"
   },
   {
+   "club": "Seattle Reign Academy",
+   "id": "40073857",
+   "name": "Inspire 14/15 Gold"
+  },
+  {
+   "club": "Seattle United",
+   "id": "40204910",
+   "name": "Seattle United NW G14 Blue"
+  },
+  {
    "club": "Albion SC Washington",
    "id": "40073880",
+   "name": "Inspire 14/15"
+  },
+  {
+   "club": "Washington Rush",
+   "id": "50049485",
    "name": "Inspire 14/15"
   },
   {
@@ -431,24 +451,14 @@
    "name": "SCYSC G14-16-DARLAND"
   },
   {
-   "club": "Seattle Celtic",
-   "id": "50049487",
-   "name": "Inspire 14/15 II"
-  },
-  {
-   "club": "Sparta Tacoma",
-   "id": "40073878",
-   "name": "Inspire 14/15"
+   "club": "Eastside FC (WA)",
+   "id": "40095904",
+   "name": "Eastside FC Pre-ECNL G2014/15 II"
   },
   {
    "club": "FC Edmonds",
    "id": "40047733",
    "name": "FC Edmonds G2014/15 - Mayhem (WA)"
-  },
-  {
-   "club": "Seattle Reign Academy",
-   "id": "40073857",
-   "name": "Inspire 14/15 Gold"
   },
   {
    "club": "Highline Premier FC",
@@ -476,11 +486,6 @@
    "name": "G2014-15 - Fireballs (Madden/Sturm)"
   },
   {
-   "club": "Washington Rush",
-   "id": "50049485",
-   "name": "Inspire 14/15"
-  },
-  {
    "club": "Kittitas Valley Junior Soccer Association",
    "id": "40047603",
    "name": "G14-15 Pumas Ellensburg Redwine"
@@ -491,14 +496,19 @@
    "name": "Crossfire Select GU12 C"
   },
   {
+   "club": "Northshore Select Club",
+   "id": "50049494",
+   "name": "NSC GU12B"
+  },
+  {
    "club": "Fife-Milton-Edgewood Soccer Club",
    "id": "40205179",
    "name": "FME SC GU12 White"
   },
   {
-   "club": "Northshore Select Club",
-   "id": "50049494",
-   "name": "NSC GU12B"
+   "club": "Snohomish United",
+   "id": "40095895",
+   "name": "Pre-ECNL G2014/15"
   },
   {
    "club": "Eastside FC (WA)",
@@ -531,24 +541,14 @@
    "name": "Spokane Shadow G14/15 Navy 2"
   },
   {
-   "club": "Seattle United",
-   "id": "40204925",
-   "name": "Seattle United SH G14 Blue"
-  },
-  {
-   "club": "Snohomish United",
-   "id": "40095895",
-   "name": "Pre-ECNL G2014/15"
-  },
-  {
-   "club": "Kitsap Alliance FC",
-   "id": "50049498",
-   "name": "Kitsap Alliance FC GU12 Blue"
-  },
-  {
    "club": "Columbia Premier Soccer Club",
    "id": "50049490",
    "name": "Columbia Premier SC 14G Gray2"
+  },
+  {
+   "club": "Seattle United",
+   "id": "40204925",
+   "name": "Seattle United SH G14 Blue"
   },
   {
    "club": "North Kitsap Soccer Club",
@@ -556,19 +556,24 @@
    "name": "NK Kraken G14-15"
   },
   {
-   "club": "Seattle Celtic",
-   "id": "40047784",
-   "name": "Seattle Celtic G14 Black"
-  },
-  {
    "club": "90+ Project SC",
    "id": "50049471",
    "name": "90+ G14-15 Vander Hulst"
   },
   {
+   "club": "Seattle Celtic",
+   "id": "40047784",
+   "name": "Seattle Celtic G14 Black"
+  },
+  {
    "club": "Everett Youth Soccer Club",
    "id": "40047795",
    "name": "Everett FC G14/15 - Navy"
+  },
+  {
+   "club": "Kitsap Alliance FC",
+   "id": "50049498",
+   "name": "Kitsap Alliance FC GU12 Blue"
   },
   {
    "club": "Mukilteo Youth SC",
@@ -586,14 +591,14 @@
    "name": "Seattle Celtic G14 Gold"
   },
   {
-   "club": "Stanwood Spartan FC",
-   "id": "40205198",
-   "name": "Stanwood Spartan FC Spartan FC GU12"
-  },
-  {
    "club": "Sequim FC",
    "id": "40205302",
    "name": "Sequim FC SFC GU12"
+  },
+  {
+   "club": "Stanwood Spartan FC",
+   "id": "40205198",
+   "name": "Stanwood Spartan FC Spartan FC GU12"
   },
   {
    "club": "Orcas Island FC",
@@ -789,11 +794,6 @@
    "club": "Pilchuck Soccer Alliance - Force",
    "id": "40135583",
    "name": "Pilchuck Force GU12"
-  },
-  {
-   "club": "Northwest United FC",
-   "id": "50049492",
-   "name": "NW United PreECNL GU12"
   },
   {
    "club": "Northwest United FC",

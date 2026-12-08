@@ -1,7 +1,7 @@
 {
  "age": "GU12",
  "age_slug": "u12",
- "fetched_at": "2026-12-02T03:41:32.182475+00:00",
+ "fetched_at": "2026-12-08T19:23:31.251548+00:00",
  "state": "KS",
  "state_slug": "kansas",
  "teams": [
@@ -9,6 +9,11 @@
    "club": "Sporting Blue Valley",
    "id": "40095467",
    "name": "Pre-ECNL G2014/15"
+  },
+  {
+   "club": "FC Wichita",
+   "id": "40095396",
+   "name": "Red Pre-ECNL G2014/15"
   },
   {
    "club": "Wichita Surf Soccer Club",
@@ -21,11 +26,6 @@
    "name": "WICHITA SURF ELITE 14/15G (U13)"
   },
   {
-   "club": "FC Wichita",
-   "id": "40095396",
-   "name": "Red Pre-ECNL G2014/15"
-  },
-  {
    "club": "KC Legends",
    "id": "50009028",
    "name": "KCL Alpha G14/15"
@@ -36,6 +36,16 @@
    "name": "MISSION FC ELITE 14G"
   },
   {
+   "club": "KC Athletics",
+   "id": "50027577",
+   "name": "Kansas City Athletics Pre-ECNL G2014/15 Royal"
+  },
+  {
+   "club": "Kansas City Surf",
+   "id": "50009024",
+   "name": "Kansas City Surf BLUE Pre-ECNL G2014/15"
+  },
+  {
    "club": "HAFC",
    "id": "50054091",
    "name": "HAFC Elite U12G"
@@ -44,16 +54,6 @@
    "club": "FC Wichita",
    "id": "40076498",
    "name": "FC WICHITA G2014/15 NAVY"
-  },
-  {
-   "club": "Kansas City Surf",
-   "id": "50009024",
-   "name": "Kansas City Surf BLUE Pre-ECNL G2014/15"
-  },
-  {
-   "club": "KC Athletics",
-   "id": "50027577",
-   "name": "Kansas City Athletics Pre-ECNL G2014/15 Royal"
   },
   {
    "club": "KC Athletics",
@@ -76,14 +76,14 @@
    "name": "2014/15 MCFC Girls"
   },
   {
-   "club": "Wichita Surf Soccer Club",
-   "id": "40076537",
-   "name": "WICHITA SURF PREMIER 14/15G"
-  },
-  {
    "club": "Sporting Blue Valley",
    "id": "40095468",
    "name": "Pre-ECNL G2014/15 II"
+  },
+  {
+   "club": "Wichita Surf Soccer Club",
+   "id": "40076537",
+   "name": "WICHITA SURF PREMIER 14/15G"
   },
   {
    "club": "Wichita Regional Soccer Association",
@@ -131,6 +131,11 @@
    "name": "NEWTON RAILERS 14/15G"
   },
   {
+   "club": "FC Wichita",
+   "id": "40095398",
+   "name": "Navy Pre-ECNL G2014/15"
+  },
+  {
    "club": "Union KC Soccer Club",
    "id": "50054089",
    "name": "Union KC 14/15G Jr Elite KS Red"
@@ -151,11 +156,6 @@
    "name": "KCL Academy White G14/15"
   },
   {
-   "club": "FC Wichita",
-   "id": "40095398",
-   "name": "Navy Pre-ECNL G2014/15"
-  },
-  {
    "club": "Toca Fusion",
    "id": "50054090",
    "name": "Toca Fusion Championship GU12"
@@ -166,14 +166,14 @@
    "name": "GB LADY PANTHERS 14G"
   },
   {
-   "club": "FC Atletico",
-   "id": "50009026",
-   "name": "FC Atletico U12G"
-  },
-  {
    "club": "Toca Fusion Athletic Club",
    "id": "40095478",
    "name": "Toca Fusion Elite Pre-ECNL G2014/15"
+  },
+  {
+   "club": "FC Atletico",
+   "id": "50009026",
+   "name": "FC Atletico U12G"
   },
   {
    "club": "Wichita Regional Soccer Association",

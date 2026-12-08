@@ -1,19 +1,19 @@
 {
  "age": "GU12",
  "age_slug": "u12",
- "fetched_at": "2026-12-02T03:17:42.156332+00:00",
+ "fetched_at": "2026-12-08T18:59:31.132140+00:00",
  "state": "AZ",
  "state_slug": "arizona",
  "teams": [
   {
-   "club": "SC del Sol",
-   "id": "50030922",
-   "name": "15G Pre-GA"
-  },
-  {
    "club": "CCV STARS",
    "id": "50000363",
    "name": "CCV Stars Pre-ECNL G2014/15 (U12)"
+  },
+  {
+   "club": "SC del Sol",
+   "id": "50030922",
+   "name": "15G Pre-GA"
   },
   {
    "club": "Arizona Arsenal Soccer Club",
@@ -41,14 +41,14 @@
    "name": "FCTY-U12G Pre-GA RODRIGUEZ"
   },
   {
-   "club": "Arizona Arsenal Soccer Club",
-   "id": "50030925",
-   "name": "AZ Arsenal Pre-ECNL RL G2014/15"
-  },
-  {
    "club": "Dynamos SC",
    "id": "50000366",
    "name": "Dynamos SC U12G SC"
+  },
+  {
+   "club": "Arizona Arsenal Soccer Club",
+   "id": "50030925",
+   "name": "AZ Arsenal Pre-ECNL RL G2014/15"
   },
   {
    "club": "Utah Royals FC - AZ",
@@ -71,9 +71,9 @@
    "name": "East Valley NSFC 14/15 Girls Castleton"
   },
   {
-   "club": "Arizona Surf Soccer Club",
-   "id": "50020255",
-   "name": "Pima U12G Pre-DPL"
+   "club": "SC del Sol",
+   "id": "50000350",
+   "name": "15G Pre-GA II"
   },
   {
    "club": "CCV STARS",
@@ -81,19 +81,19 @@
    "name": "CCV Stars U12 Girls Peoria Orange"
   },
   {
-   "club": "NOS Santos SC",
-   "id": "50000342",
-   "name": "U12 Girls Blue"
-  },
-  {
-   "club": "SC del Sol",
-   "id": "50000350",
-   "name": "15G Pre-GA II"
+   "club": "Arizona Surf Soccer Club",
+   "id": "50020255",
+   "name": "Pima U12G Pre-DPL"
   },
   {
    "club": "Paris Saint-Germain Academy Phoenix",
    "id": "50023393",
    "name": "PSG 15 Blue Ladies"
+  },
+  {
+   "club": "FBSL",
+   "id": "50023389",
+   "name": "Hustle Hard U12"
   },
   {
    "club": "Tucson Elite SC",
@@ -106,14 +106,9 @@
    "name": "G12U: The Tilted Tulip"
   },
   {
-   "club": "FBSL",
-   "id": "50023389",
-   "name": "Hustle Hard U12"
-  },
-  {
-   "club": "Canyon Del Oro Soccer Club",
-   "id": "50000339",
-   "name": "CDO U12 G Rivera"
+   "club": "NOS Santos SC",
+   "id": "50000342",
+   "name": "U12 Girls Blue"
   },
   {
    "club": "Phoenix Rising FC",
@@ -121,9 +116,9 @@
    "name": "North G2014 Predator"
   },
   {
-   "club": "Kingman SC",
-   "id": "40114683",
-   "name": "G12U: Monolith Diagnostics"
+   "club": "Canyon Del Oro Soccer Club",
+   "id": "50000339",
+   "name": "CDO U12 G Rivera"
   },
   {
    "club": "North Scottsdale Soccer Club",
@@ -131,14 +126,19 @@
    "name": "Scottsdale 15 Sandsharks Girls Select"
   },
   {
+   "club": "Level Up Soccer Club",
+   "id": "50058253",
+   "name": "Level Up SC Girls U12"
+  },
+  {
+   "club": "Kingman SC",
+   "id": "40114683",
+   "name": "G12U: Monolith Diagnostics"
+  },
+  {
    "club": "Phoenix Rising FC",
    "id": "50000360",
    "name": "Scottsdale G2014 Predator"
-  },
-  {
-   "club": "CCV STARS",
-   "id": "50023391",
-   "name": "CCV Stars U12 Girls Peoria Navy"
   },
   {
    "club": "Next Level Soccer (AZ)",
@@ -146,34 +146,19 @@
    "name": "Southeast 14/15 Girls Black"
   },
   {
-   "club": "Phoenix Rush",
-   "id": "50000351",
-   "name": "U12 Rush Girls"
-  },
-  {
    "club": "Arizona Surf Soccer Club",
    "id": "50025333",
    "name": "Sierra Vista U12G"
   },
   {
-   "club": "Phoenix Premier FC",
-   "id": "50000369",
-   "name": "Phoenix Premier FC U12G Pre GA Aspire"
+   "club": "CCV STARS",
+   "id": "50023391",
+   "name": "CCV Stars U12 Girls Peoria Navy"
   },
   {
-   "club": "FC Batavia",
-   "id": "50000348",
-   "name": "U12 (14/15) Girls Navy"
-  },
-  {
-   "club": "Kingman SC",
-   "id": "40114657",
-   "name": "G12U: Stellar Heating & Cooling"
-  },
-  {
-   "club": "Arizona Arsenal Soccer Club",
-   "id": "50000368",
-   "name": "U12G Pre-DPL"
+   "club": "Phoenix Rush",
+   "id": "50000351",
+   "name": "U12 Rush Girls"
   },
   {
    "club": "Excel Soccer Academy",
@@ -181,9 +166,24 @@
    "name": "Excel Soccer Academy Pre-DPL U12G"
   },
   {
+   "club": "FC Batavia",
+   "id": "50000348",
+   "name": "U12 (14/15) Girls Navy"
+  },
+  {
+   "club": "Phoenix Premier FC",
+   "id": "50000369",
+   "name": "Phoenix Premier FC U12G Pre GA Aspire"
+  },
+  {
+   "club": "Arizona Arsenal Soccer Club",
+   "id": "50000368",
+   "name": "U12G Pre-DPL"
+  },
+  {
    "club": "Kingman SC",
-   "id": "40114655",
-   "name": "G12U: Aces Mobile Fleet Wash"
+   "id": "40114657",
+   "name": "G12U: Stellar Heating & Cooling"
   },
   {
    "club": "AYSO 350 Alliance",
@@ -196,19 +196,9 @@
    "name": "FSC United 14/15 Girls-AD"
   },
   {
-   "club": "RSL-AZ South",
-   "id": "50030923",
-   "name": "U12G Bevacco Royals"
-  },
-  {
-   "club": "Phoenix Rising FC",
-   "id": "50000346",
-   "name": "West G2014 Pre-DPL"
-  },
-  {
-   "club": "FC Tucson Youth Soccer",
-   "id": "50054908",
-   "name": "FCTY-U12G Pre-GA RODRIGUEZ-Blue"
+   "club": "Kingman SC",
+   "id": "40114655",
+   "name": "G12U: Aces Mobile Fleet Wash"
   },
   {
    "club": "Synergy FC AZ",
@@ -216,14 +206,29 @@
    "name": "Synergy FC U12 Girls Plastow"
   },
   {
-   "club": "Dynamos SC",
-   "id": "50023394",
-   "name": "Dynamos SC U12G Gold"
+   "club": "RSL-AZ South",
+   "id": "50030923",
+   "name": "U12G Bevacco Royals"
+  },
+  {
+   "club": "FC Tucson Youth Soccer",
+   "id": "50054908",
+   "name": "FCTY-U12G Pre-GA RODRIGUEZ-Blue"
+  },
+  {
+   "club": "Phoenix Rising FC",
+   "id": "50000346",
+   "name": "West G2014 Pre-DPL"
   },
   {
    "club": "Ascent United Soccer Club",
    "id": "50023392",
    "name": "Ascent United U12G"
+  },
+  {
+   "club": "Dynamos SC",
+   "id": "50023394",
+   "name": "Dynamos SC U12G Gold"
   },
   {
    "club": "FC Tucson Youth Soccer",
@@ -233,7 +238,7 @@
   {
    "club": "Arizona Surf Soccer Club",
    "id": "50030924",
-   "name": "East Valley Surf U12G Pre N1"
+   "name": "East Valley Surf 14/15G Pre N1"
   },
   {
    "club": "Vail SC",
@@ -266,9 +271,9 @@
    "name": "Pima U12G"
   },
   {
-   "club": "Flagstaff SC",
-   "id": "50030927",
-   "name": "FSC United 14/15 Girls - SO"
+   "club": "East Valley/NSFC",
+   "id": "50049989",
+   "name": "East Valley NSFC 14/15 Girls Aceves"
   },
   {
    "club": "RSL-AZ Southern AZ",
@@ -276,14 +281,9 @@
    "name": "U12G Shaloo"
   },
   {
-   "club": "Playmaker Futbol Academy",
-   "id": "50023396",
-   "name": "PFA Flagstaff Revolution 14/15G"
-  },
-  {
-   "club": "Amore Soccer",
-   "id": "50000347",
-   "name": "Amore U12 Girls"
+   "club": "AZFC",
+   "id": "50058252",
+   "name": "Select 14/15G Red"
   },
   {
    "club": "Phoenix Rush",
@@ -291,19 +291,24 @@
    "name": "U12 Rush Nero Girls"
   },
   {
+   "club": "Amore Soccer",
+   "id": "50000347",
+   "name": "Amore U12 Girls"
+  },
+  {
+   "club": "Playmaker Futbol Academy",
+   "id": "50023396",
+   "name": "PFA Flagstaff Revolution 14/15G"
+  },
+  {
+   "club": "Flagstaff SC",
+   "id": "50030927",
+   "name": "FSC United 14/15 Girls - SO"
+  },
+  {
    "club": "State 48 FC",
    "id": "50023397",
    "name": "Avondale 14/15G Black"
-  },
-  {
-   "club": "AZFC",
-   "id": "40041932",
-   "name": "Select 14/15G Red"
-  },
-  {
-   "club": "North Scottsdale Soccer Club",
-   "id": "50023398",
-   "name": "Scottsdale 15 Sandsharks Black Girls"
   },
   {
    "club": "RSL-AZ North",
@@ -316,19 +321,19 @@
    "name": "CCV Stars U12 Girls Laveen Navy"
   },
   {
+   "club": "North Scottsdale Soccer Club",
+   "id": "50023398",
+   "name": "Scottsdale 15 Sandsharks Black Girls"
+  },
+  {
    "club": "La Academia FC",
-   "id": "40041929",
+   "id": "50060312",
    "name": "La Academia 14/15G"
   },
   {
    "club": "AYSO 350 Alliance",
    "id": "50025331",
    "name": "Pandas 15/16 Girls"
-  },
-  {
-   "club": "East Valley/NSFC",
-   "id": "50049989",
-   "name": "East Valley NSFC 14/15 Girls Aceves"
   },
   {
    "club": "Next Level Soccer (AZ)",
@@ -359,11 +364,6 @@
    "club": "Yavapai Soccer",
    "id": "40114713",
    "name": "Rec U12G-3 Burke"
-  },
-  {
-   "club": "Level Up Soccer Club",
-   "id": "40166985",
-   "name": "Level Up SC Girls U12"
   },
   {
    "club": "RSL-AZ Yuma",

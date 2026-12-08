@@ -1,7 +1,7 @@
 {
  "age": "GU10",
  "age_slug": "u10",
- "fetched_at": "2026-12-02T03:08:22.337934+00:00",
+ "fetched_at": "2026-12-08T18:50:11.201970+00:00",
  "state": "VA",
  "state_slug": "virginia",
  "teams": [
@@ -19,11 +19,6 @@
    "club": "Springfield SYC Soccer",
    "id": "50018864",
    "name": "SYC U10G Pre-GA"
-  },
-  {
-   "club": "Smithfield Soccer Club",
-   "id": "50056013",
-   "name": "Smithfield TASL G2015/16 Shock"
   },
   {
    "club": "Prince William Soccer Inc",
@@ -61,19 +56,14 @@
    "name": "TSJFC U10G South Pre-GA"
   },
   {
-   "club": "FC Richmond",
-   "id": "50030037",
-   "name": "FC Richmond U10 Mystx Futures Navy"
-  },
-  {
    "club": "Arlington Soccer Association",
    "id": "50030054",
    "name": "Arlington SA 2016/17G Pre-Academy 1 (U10)"
   },
   {
-   "club": "Beach FC",
-   "id": "50018868",
-   "name": "Beach FC G2016/17 Piranhas PL"
+   "club": "FC Richmond",
+   "id": "50030037",
+   "name": "FC Richmond U10 Mystx Futures Navy"
   },
   {
    "club": "Loudoun Soccer Club",
@@ -81,9 +71,19 @@
    "name": "Loudoun U10G Spirit Red"
   },
   {
+   "club": "Beach FC",
+   "id": "50018868",
+   "name": "Beach FC G2016/17 Piranhas PL"
+  },
+  {
    "club": "Virginia Valor FC",
    "id": "50030057",
    "name": "Virginia Valor FC G2016/17 Gold"
+  },
+  {
+   "club": "Virginia Valor FC",
+   "id": "50048718",
+   "name": "Virginia Valor FC G2016/17 White"
   },
   {
    "club": "Virginia Atlantic FC",
@@ -121,11 +121,6 @@
    "name": "Loudoun U10G Spirit Black"
   },
   {
-   "club": "Virginia Valor FC",
-   "id": "50048718",
-   "name": "Virginia Valor FC G2016/17 White"
-  },
-  {
    "club": "Great Falls Reston Soccer Club",
    "id": "50056681",
    "name": "GFR U10G Blue"
@@ -136,9 +131,9 @@
    "name": "GSC Girls 16/17 Premier I"
   },
   {
-   "club": "Smithfield Soccer Club",
-   "id": "50030055",
-   "name": "Smithfield TASL G2016/17 Blaze"
+   "club": "Springfield SYC Soccer",
+   "id": "50030053",
+   "name": "SYC U10G Pre-GA2"
   },
   {
    "club": "Virginia Soccer Association",
@@ -146,9 +141,9 @@
    "name": "VSA U10G HEAPS"
   },
   {
-   "club": "Springfield SYC Soccer",
-   "id": "50030053",
-   "name": "SYC U10G Pre-GA2"
+   "club": "Smithfield Soccer Club",
+   "id": "50030055",
+   "name": "Smithfield TASL G2016/17 Blaze"
   },
   {
    "club": "McLean YS",
@@ -181,24 +176,14 @@
    "name": "VA Reign FC ADSL 2016-2017 Girls Gold Quinlan"
   },
   {
-   "club": "Western Branch Soccer Club",
-   "id": "50056015",
-   "name": "WBSC U10 Stars"
-  },
-  {
-   "club": "Virginia Revolution SC",
-   "id": "50048721",
-   "name": "U10G Black"
-  },
-  {
    "club": "Richmond United",
    "id": "50030033",
    "name": "RU RED U10G ELITE 2"
   },
   {
-   "club": "Chesapeake United SC",
-   "id": "50030047",
-   "name": "CUSC PL G2016/17 ELITE (VA)"
+   "club": "Western Branch Soccer Club",
+   "id": "50056015",
+   "name": "WBSC U10 Stars"
   },
   {
    "club": "Loudoun Soccer Club",
@@ -206,9 +191,14 @@
    "name": "Loudoun U10G Freedom"
   },
   {
-   "club": "Prince William Soccer Inc",
-   "id": "50048705",
-   "name": "PW Courage Swoosh G2016/17"
+   "club": "Virginia Revolution SC",
+   "id": "50048721",
+   "name": "U10G Black"
+  },
+  {
+   "club": "Fredericksburg FC",
+   "id": "50060257",
+   "name": "Fredericksburg FC - G10 PSG"
   },
   {
    "club": "Arlington Soccer Association",
@@ -216,14 +206,14 @@
    "name": "Arlington SA 2016/17G Blue (U10)"
   },
   {
-   "club": "FC Richmond",
-   "id": "50030038",
-   "name": "FC Richmond U10 Mystx Futures Sky"
+   "club": "Chesapeake United SC",
+   "id": "50030047",
+   "name": "CUSC PL G2016/17 ELITE (VA)"
   },
   {
-   "club": "Freedom FC",
-   "id": "50030046",
-   "name": "Freedom FC 2016-17 Girls"
+   "club": "Prince William Soccer Inc",
+   "id": "50048705",
+   "name": "PW Courage Swoosh G2016/17"
   },
   {
    "club": "Chesapeake SC",
@@ -234,6 +224,16 @@
    "club": "FC Richmond",
    "id": "50030039",
    "name": "FC Richmond U9 Mystx Futures Navy"
+  },
+  {
+   "club": "Freedom FC",
+   "id": "50030046",
+   "name": "Freedom FC 2016-17 Girls"
+  },
+  {
+   "club": "FC Richmond",
+   "id": "50030038",
+   "name": "FC Richmond U10 Mystx Futures Sky"
   },
   {
    "club": "Virginia Reign",
@@ -261,6 +261,11 @@
    "name": "VAR U10G Blue Angels"
   },
   {
+   "club": "Arlington Soccer Association",
+   "id": "50056680",
+   "name": "Arlington SA 2016/17G Black (U10)"
+  },
+  {
    "club": "VA Rush Soccer Club",
    "id": "50030049",
    "name": "VA Rush PL G2016/17 Rush (VA)"
@@ -271,29 +276,19 @@
    "name": "VYS NCSL G2016/17 White"
   },
   {
-   "club": "Arlington Soccer Association",
-   "id": "50056680",
-   "name": "Arlington SA 2016/17G Black (U10)"
-  },
-  {
-   "club": "Richmond United",
-   "id": "50048699",
-   "name": "RU RED U10G PREMIER COL 1"
-  },
-  {
    "club": "Beach FC",
    "id": "50056017",
    "name": "Beach FC G2016/17 McConnell Phoenix"
   },
   {
-   "club": "Richmond United",
-   "id": "50048703",
-   "name": "RU ORANGE U10G PREMIER NIKE"
-  },
-  {
    "club": "Braddock Road Youth Club",
    "id": "50030027",
    "name": "BRYC Academy G2016/17 White"
+  },
+  {
+   "club": "Richmond United",
+   "id": "50048699",
+   "name": "RU RED U10G PREMIER COL 1"
   },
   {
    "club": "Loudoun Soccer Club",
@@ -302,8 +297,18 @@
   },
   {
    "club": "Richmond United",
+   "id": "50048703",
+   "name": "RU ORANGE U10G PREMIER NIKE"
+  },
+  {
+   "club": "Richmond United",
    "id": "50048702",
    "name": "RU ORANGE U10G PREMIER SWOOSH"
+  },
+  {
+   "club": "Stafford Soccer",
+   "id": "50048720",
+   "name": "Stafford Revolution U10G Blue"
   },
   {
    "club": "Beach FC",
@@ -321,19 +326,9 @@
    "name": "Beach FC G2016/17 Nolan VB Waves"
   },
   {
-   "club": "Stafford Soccer",
-   "id": "50048720",
-   "name": "Stafford Revolution U10G Blue"
-  },
-  {
    "club": "Chesapeake United SC",
    "id": "40068325",
    "name": "CUSC 2016/2017G Sparks"
-  },
-  {
-   "club": "Dynamo Soccer Club",
-   "id": "50030045",
-   "name": "NXT Soccer Club U10G"
   },
   {
    "club": "Alexandria SA",
@@ -346,14 +341,19 @@
    "name": "VYS NCSL G2016/17 Black"
   },
   {
-   "club": "Loudoun Soccer Club",
-   "id": "50056682",
-   "name": "Loudoun U10G Wave"
+   "club": "VIP United FC",
+   "id": "50030050",
+   "name": "VIP PL G2016/17 Red (VA)"
   },
   {
    "club": "Herndon Youth Soccer",
    "id": "50048697",
    "name": "Herndon NCSL G2016/17"
+  },
+  {
+   "club": "Loudoun Soccer Club",
+   "id": "50056682",
+   "name": "Loudoun U10G Wave"
   },
   {
    "club": "Beach FC",
@@ -371,9 +371,9 @@
    "name": "McLean Youth Soccer U10 Girls Gold"
   },
   {
-   "club": "Gunston SC",
-   "id": "50030029",
-   "name": "GSC Girls 16/17 Red"
+   "club": "Dynamo Soccer Club",
+   "id": "50030045",
+   "name": "NXT Soccer Club U10G"
   },
   {
    "club": "Loudoun Soccer Club",
@@ -381,9 +381,9 @@
    "name": "Loudoun East U10G Dash"
   },
   {
-   "club": "VIP United FC",
-   "id": "50030050",
-   "name": "VIP PL G2016/17 Red (VA)"
+   "club": "Gunston SC",
+   "id": "50030029",
+   "name": "GSC Girls 16/17 Red"
   },
   {
    "club": "NVSC",
@@ -391,9 +391,9 @@
    "name": "NVSC 2016/17G Blue"
   },
   {
-   "club": "Richmond United",
-   "id": "50030032",
-   "name": "RU RED U10G PREMIER RC 1"
+   "club": "Players Soccer Academy",
+   "id": "50056678",
+   "name": "Villarreal VA PSA TigersG2016/17"
   },
   {
    "club": "Alexandria SA",
@@ -401,24 +401,19 @@
    "name": "2016-17 Girls Black"
   },
   {
-   "club": "Players Soccer Academy",
-   "id": "50056678",
-   "name": "Villarreal VA PSA TigersG2016/17"
-  },
-  {
    "club": "Fairfax Police Youth Club",
    "id": "50048723",
    "name": "FPYC Thunder 16/17"
   },
   {
+   "club": "Richmond United",
+   "id": "50030032",
+   "name": "RU RED U10G PREMIER RC 1"
+  },
+  {
    "club": "Virginia Soccer Association",
    "id": "50056684",
    "name": "VSA U10G HATCH"
-  },
-  {
-   "club": "Richmond United",
-   "id": "50048717",
-   "name": "RU RED U10G PREMIER COL 2"
   },
   {
    "club": "Blue Ridge United",
@@ -431,14 +426,24 @@
    "name": "LMVSC G2016/17 Red"
   },
   {
+   "club": "Braddock Road Youth Club",
+   "id": "50048726",
+   "name": "BRYC Academy G2016/17 Teal"
+  },
+  {
    "club": "Suffolk FC",
    "id": "40068370",
    "name": "U10G Suffolk FC Valkyries"
   },
   {
-   "club": "Braddock Road Youth Club",
-   "id": "50048726",
-   "name": "BRYC Academy G2016/17 Teal"
+   "club": "Richmond United",
+   "id": "50048717",
+   "name": "RU RED U10G PREMIER COL 2"
+  },
+  {
+   "club": "Northern Piedmont Sports Club",
+   "id": "50056677",
+   "name": "NPSC United 2016 Girls Black"
   },
   {
    "club": "Virginia Revolution SC",
@@ -761,16 +766,6 @@
    "name": "SYC U10G Blue"
   },
   {
-   "club": "Fredericksburg FC",
-   "id": "40129769",
-   "name": "Fredericksburg FC - G10 PSG"
-  },
-  {
-   "club": "Northern Piedmont Sports Club",
-   "id": "50056677",
-   "name": "NPSC United 2016 Girls Black"
-  },
-  {
    "club": "Virginia Independent Soccer Team Association",
    "id": "40133920",
    "name": "VISTA Warriors FC U10G"
@@ -811,6 +806,11 @@
    "name": "ASA-R Jaguars"
   },
   {
+   "club": "Smithfield Soccer Club",
+   "id": "50056013",
+   "name": "Smithfield TASL G2015/16 Shock"
+  },
+  {
    "club": "Stafford Soccer",
    "id": "40211145",
    "name": "Stafford Revolution U10G White"
@@ -819,6 +819,16 @@
    "club": "Loudoun Soccer Club",
    "id": "40211281",
    "name": "Loudoun Soccer 10G Fox"
+  },
+  {
+   "club": "The Fighting Bennies",
+   "id": "40218601",
+   "name": "The Fighting Bennies"
+  },
+  {
+   "club": "Embrey Mill Soccer Club",
+   "id": "40222378",
+   "name": "Embrey Mill Fusion G2016/17"
   }
  ]
 }

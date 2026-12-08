@@ -1,7 +1,7 @@
 {
  "age": "GU15",
  "age_slug": "u15",
- "fetched_at": "2026-12-02T03:18:12.206984+00:00",
+ "fetched_at": "2026-12-08T19:00:01.278603+00:00",
  "state": "AZ",
  "state_slug": "arizona",
  "teams": [
@@ -81,14 +81,14 @@
    "name": "ECNL RL G2011/12"
   },
   {
-   "club": "Phoenix Rising FC",
-   "id": "50000647",
-   "name": "Scottsdale N1 G2011/12 AZ"
-  },
-  {
    "club": "Vail SC",
    "id": "50000645",
    "name": "VSC 2012 Girls Green"
+  },
+  {
+   "club": "Phoenix Rising FC",
+   "id": "50000647",
+   "name": "Scottsdale N1 G2011/12 AZ"
   },
   {
    "club": "Yavapai Soccer",
@@ -116,6 +116,11 @@
    "name": "Aspire 11/12"
   },
   {
+   "club": "Excel Soccer Academy",
+   "id": "50000631",
+   "name": "U15G DPL"
+  },
+  {
    "club": "North Valley FC Arizona",
    "id": "50000637",
    "name": "NVFCA GU15"
@@ -124,11 +129,6 @@
    "club": "CCV STARS",
    "id": "50000639",
    "name": "CCV Stars U15 Girls Laveen"
-  },
-  {
-   "club": "Excel Soccer Academy",
-   "id": "50000631",
-   "name": "U15G DPL"
   },
   {
    "club": "Phoenix Premier FC",
@@ -151,14 +151,14 @@
    "name": "CCV Stars U15 Girls Peoria N2"
   },
   {
-   "club": "Phoenix Rush",
-   "id": "50000641",
-   "name": "Phoenix Rush N1 G2011/12 (AZ)"
-  },
-  {
    "club": "Paris Saint-Germain Academy Phoenix",
    "id": "50000642",
    "name": "PSG 12 Blue Ladies"
+  },
+  {
+   "club": "Phoenix Rush",
+   "id": "50000641",
+   "name": "Phoenix Rush N1 G2011/12 (AZ)"
   },
   {
    "club": "Ascent United Soccer Club",
@@ -166,14 +166,14 @@
    "name": "Ascent United U15G Black"
   },
   {
-   "club": "CCV STARS",
-   "id": "50000653",
-   "name": "CCV Stars U15 Girls East Mesa"
-  },
-  {
    "club": "Southern Arizona Soccer Club",
    "id": "50031034",
    "name": "SASC U15G Cardinals Linares"
+  },
+  {
+   "club": "CCV STARS",
+   "id": "50000653",
+   "name": "CCV Stars U15 Girls East Mesa"
   },
   {
    "club": "Canyon Del Oro Soccer Club",
@@ -191,9 +191,9 @@
    "name": "Pima U15 G N1"
   },
   {
-   "club": "Phoenix Rising FC",
-   "id": "50000643",
-   "name": "North G2011 Predator"
+   "club": "East Valley/NSFC",
+   "id": "40041918",
+   "name": "East Valley NSFC 11/12 Girls ZKlein"
   },
   {
    "club": "RSL-AZ West Valley",
@@ -201,9 +201,9 @@
    "name": "RSL WV U15 GIRLS N1L"
   },
   {
-   "club": "CCV STARS",
-   "id": "50000636",
-   "name": "CCV Stars U15 Girls Peoria Orange"
+   "club": "Arizona Surf Soccer Club",
+   "id": "50025364",
+   "name": "East Valley Surf U15G Peacock"
   },
   {
    "club": "Arizona Surf Soccer Club",
@@ -211,9 +211,14 @@
    "name": "East Valley U15 G"
   },
   {
-   "club": "Arizona Surf Soccer Club",
-   "id": "50025364",
-   "name": "East Valley Surf U15G Peacock"
+   "club": "Ascent United Soccer Club",
+   "id": "50020317",
+   "name": "Ascent United U15G Gold"
+  },
+  {
+   "club": "Phoenix Rising FC",
+   "id": "50000643",
+   "name": "North G2011 Predator"
   },
   {
    "club": "Phoenix Rush",
@@ -221,19 +226,14 @@
    "name": "U15 Rush Nero Girls"
   },
   {
-   "club": "East Valley/NSFC",
-   "id": "40041918",
-   "name": "East Valley NSFC 11/12 Girls ZKlein"
-  },
-  {
    "club": "NOS Santos SC",
    "id": "50000633",
    "name": "U15 Girls White"
   },
   {
-   "club": "Ascent United Soccer Club",
-   "id": "50020317",
-   "name": "Ascent United U15G Gold"
+   "club": "CCV STARS",
+   "id": "50000636",
+   "name": "CCV Stars U15 Girls Peoria Orange"
   },
   {
    "club": "Arizona Arsenal Soccer Club",
@@ -276,14 +276,9 @@
    "name": "CDO U15G Lopez"
   },
   {
-   "club": "RSL-AZ West Valley",
-   "id": "50031036",
-   "name": "RSL WV U15 GIRLS BLUE"
-  },
-  {
-   "club": "Renegades Soccer Club",
-   "id": "50000650",
-   "name": "PC Legacy 12G"
+   "club": "Grande Football Club",
+   "id": "40041745",
+   "name": "Grande FC MAR 2012 Smarik GirlsU15"
   },
   {
    "club": "NOS Santos SC",
@@ -291,9 +286,9 @@
    "name": "U15 Girls Yellow"
   },
   {
-   "club": "Grande Football Club",
-   "id": "40041745",
-   "name": "Grande FC MAR 2012 Smarik GirlsU15"
+   "club": "Renegades Soccer Club",
+   "id": "50000650",
+   "name": "PC Legacy 12G"
   },
   {
    "club": "Phoenix Premier FC",
@@ -344,6 +339,11 @@
    "club": "Arizona Arsenal Soccer Club",
    "id": "50031039",
    "name": "AZ Arsenal ECNL G2011/12"
+  },
+  {
+   "club": "RSL-AZ West Valley",
+   "id": "50031036",
+   "name": "RSL WV U15 GIRLS BLUE"
   },
   {
    "club": "East Valley FC",

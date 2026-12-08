@@ -1,7 +1,7 @@
 {
  "age": "GU11",
  "age_slug": "u11",
- "fetched_at": "2026-12-02T03:08:32.165107+00:00",
+ "fetched_at": "2026-12-08T18:50:21.179845+00:00",
  "state": "VA",
  "state_slug": "virginia",
  "teams": [
@@ -106,6 +106,11 @@
    "name": "Inspire 15/16"
   },
   {
+   "club": "Smithfield Soccer Club",
+   "id": "40068211",
+   "name": "Smithfield TASL G2015/16 Shock"
+  },
+  {
    "club": "Vienna Youth Soccer",
    "id": "50018912",
    "name": "VYS Pre-ECNL RL G2015/16 Phoenix Spirit"
@@ -126,11 +131,6 @@
    "name": "Beach FC G2015/16 Pre-ECNL 2"
   },
   {
-   "club": "VA Rush Soccer Club",
-   "id": "40068433",
-   "name": "VAR U11G Hurricanes"
-  },
-  {
    "club": "Augusta United",
    "id": "50018923",
    "name": "Augusta United VCSL G 2015-16"
@@ -144,11 +144,6 @@
    "club": "Virginia Soccer Association",
    "id": "50048811",
    "name": "VSA U11G PREMIER RED"
-  },
-  {
-   "club": "Richmond United",
-   "id": "50018925",
-   "name": "Richmond United Pre-ECNL G2015/16 Orange"
   },
   {
    "club": "Virginia Reign",
@@ -166,9 +161,14 @@
    "name": "RU RED U11G ELITE 1"
   },
   {
-   "club": "VA Rush Soccer Club",
-   "id": "40111936",
-   "name": "VAR U11G Dolphins"
+   "club": "Richmond United",
+   "id": "50018925",
+   "name": "Richmond United Pre-ECNL G2015/16 Orange"
+  },
+  {
+   "club": "Beach FC",
+   "id": "50056038",
+   "name": "Beach FC G2015/16 Schmitt Reign"
   },
   {
    "club": "Blue Ridge United",
@@ -181,19 +181,9 @@
    "name": "VSA Pre-ECNL G2015/16 VDA West II"
   },
   {
-   "club": "Beach FC",
-   "id": "50056038",
-   "name": "Beach FC G2015/16 Schmitt Reign"
-  },
-  {
    "club": "Arlington Soccer Association",
    "id": "50056705",
    "name": "Arlington SA 2015/16G Red (U11)"
-  },
-  {
-   "club": "GFR Falls Church Lionesses",
-   "id": "50030099",
-   "name": "GFR Falls Church Lionesses"
   },
   {
    "club": "Gunston SC",
@@ -201,9 +191,9 @@
    "name": "GSC Girls 15/16 Premier"
   },
   {
-   "club": "Fredericksburg FC",
-   "id": "50030116",
-   "name": "Fredericksburg FC - G11 Spirit"
+   "club": "New River United",
+   "id": "50048804",
+   "name": "New River United Elite Girls U11"
   },
   {
    "club": "Alexandria SA",
@@ -211,9 +201,9 @@
    "name": "2015-16 Girls White"
   },
   {
-   "club": "New River United",
-   "id": "50048804",
-   "name": "New River United Elite Girls U11"
+   "club": "Fredericksburg FC",
+   "id": "50030116",
+   "name": "Fredericksburg FC - G11 Spirit"
   },
   {
    "club": "Soccer Organization Charlottesville Area",
@@ -231,14 +221,14 @@
    "name": "Embrey Mill Fusion G2015/16"
   },
   {
-   "club": "McLean YS",
-   "id": "50030092",
-   "name": "McLean Youth Soccer U11 Girls White"
-  },
-  {
    "club": "Gunston SC",
    "id": "50030095",
    "name": "GSC Girls 15/16 Red"
+  },
+  {
+   "club": "Forest Youth Athletic Association",
+   "id": "50048814",
+   "name": "Forest 2015/16G Black"
   },
   {
    "club": "Richmond United",
@@ -247,23 +237,8 @@
   },
   {
    "club": "VA Rush Soccer Club",
-   "id": "50018919",
-   "name": "VA Rush PL G2015/16 Pre-GA II (VA)"
-  },
-  {
-   "club": "Arlington Soccer Association",
-   "id": "50048796",
-   "name": "Arlington SA 2015/16G Black (U11)"
-  },
-  {
-   "club": "Braddock Road Youth Club",
-   "id": "50030093",
-   "name": "BRYC Academy G2015/16 White"
-  },
-  {
-   "club": "Virginia Reign",
-   "id": "50030115",
-   "name": "Va Reign FC ADSL 2015-2016 Girls Gold"
+   "id": "50060265",
+   "name": "VAR U11G Hurricanes"
   },
   {
    "club": "Beach FC",
@@ -271,13 +246,58 @@
    "name": "Beach FC G2015/16 Spath Tsunamis"
   },
   {
-   "club": "Chesapeake United SC",
-   "id": "40068347",
-   "name": "2015/2016G Wolf Pack"
+   "club": "VA Rush Soccer Club",
+   "id": "50060267",
+   "name": "VAR U11G Dolphins"
+  },
+  {
+   "club": "VA Rush Soccer Club",
+   "id": "50018919",
+   "name": "VA Rush PL G2015/16 Pre-GA II (VA)"
+  },
+  {
+   "club": "McLean YS",
+   "id": "50030092",
+   "name": "McLean Youth Soccer U11 Girls White"
+  },
+  {
+   "club": "Beach FC",
+   "id": "50056036",
+   "name": "Beach FC G2015/16 Benish Cheetahs"
+  },
+  {
+   "club": "Western Branch Soccer Club",
+   "id": "50060264",
+   "name": "WBSC Cobras 2016G"
+  },
+  {
+   "club": "Braddock Road Youth Club",
+   "id": "50030093",
+   "name": "BRYC Academy G2015/16 White"
+  },
+  {
+   "club": "Arlington Soccer Association",
+   "id": "50048796",
+   "name": "Arlington SA 2015/16G Black (U11)"
+  },
+  {
+   "club": "Virginia Reign",
+   "id": "50030115",
+   "name": "Va Reign FC ADSL 2015-2016 Girls Gold"
+  },
+  {
+   "club": "GFR Falls Church Lionesses",
+   "id": "50030099",
+   "name": "GFR Falls Church Lionesses"
+  },
+  {
+   "club": "Virginia Valor FC",
+   "id": "50018905",
+   "name": "Virginia Valor FC Pre-ECNL G2015/16 Courage"
   },
   {
    "club": "Chesapeake United SC",
-   "id": "40040297",
+   "id": "50060263",
    "name": "CUSC PL G2015/16 ELITE (VA)"
   },
   {
@@ -286,19 +306,9 @@
    "name": "GFR U11G White"
   },
   {
-   "club": "Virginia Valor FC",
-   "id": "50018905",
-   "name": "Virginia Valor FC Pre-ECNL G2015/16 Courage"
-  },
-  {
    "club": "McLean YS",
    "id": "50048793",
    "name": "McLean Youth Soccer U11 Girls Gold"
-  },
-  {
-   "club": "Beach FC",
-   "id": "50056036",
-   "name": "Beach FC G2015/16 Benish Cheetahs"
   },
   {
    "club": "New River United",
@@ -306,29 +316,9 @@
    "name": "New River United Girls Premier 2015/16"
   },
   {
-   "club": "VA Rush Soccer Club",
-   "id": "40111934",
-   "name": "VAR U11G Blue Diamonds"
-  },
-  {
-   "club": "Forest Youth Athletic Association",
-   "id": "50048814",
-   "name": "Forest 2015/16G Black"
-  },
-  {
    "club": "The St. James Football Club",
    "id": "40080841",
    "name": "TSJFC Inspire U11 G South"
-  },
-  {
-   "club": "Arlington Soccer Association",
-   "id": "50048795",
-   "name": "Arlington SA 2015/16G Blue (U11)"
-  },
-  {
-   "club": "Chesapeake SC",
-   "id": "50030106",
-   "name": "CSC PL G2015/16 Galaxy Gold (VA)"
   },
   {
    "club": "Beach FC",
@@ -336,9 +326,14 @@
    "name": "Beach FC G2015/16 Cupka Pink Panthers"
   },
   {
-   "club": "Stafford Soccer",
-   "id": "50056706",
-   "name": "Stafford Revolution U11G White"
+   "club": "Arlington Soccer Association",
+   "id": "50048795",
+   "name": "Arlington SA 2015/16G Blue (U11)"
+  },
+  {
+   "club": "Virginia Valor FC",
+   "id": "50056704",
+   "name": "Virginia Valor FC G2015/16 White"
   },
   {
    "club": "VA Rush Soccer Club",
@@ -346,9 +341,19 @@
    "name": "VAR U11G Sharks"
   },
   {
-   "club": "Churchland Soccer League",
-   "id": "40068392",
-   "name": "Churchland Strikers 2015/2016/2017G"
+   "club": "Chesapeake SC",
+   "id": "50030106",
+   "name": "CSC PL G2015/16 Galaxy Gold (VA)"
+  },
+  {
+   "club": "Stafford Soccer",
+   "id": "50056706",
+   "name": "Stafford Revolution U11G White"
+  },
+  {
+   "club": "Chesapeake United SC",
+   "id": "40068347",
+   "name": "2015/2016G Wolf Pack"
   },
   {
    "club": "Virginia Revolution SC",
@@ -366,24 +371,9 @@
    "name": "FC Richmond U11 Mystx Elite Pre-Aspire"
   },
   {
-   "club": "Beach FC",
-   "id": "40068280",
-   "name": "Beach FC G2015/16 Temoche SGGS Saints"
-  },
-  {
-   "club": "Chesapeake SC",
-   "id": "50056035",
-   "name": "CSC TASL G2015/2016 Galaxy Blue (VA)"
-  },
-  {
    "club": "Lee-Mt. Vernon Sports Club",
    "id": "50018931",
    "name": "LMVSC Pre-ECNL G2015/16"
-  },
-  {
-   "club": "Prince William Soccer Inc",
-   "id": "50018926",
-   "name": "Prince William Courage Pre-ECNL II G2015/16"
   },
   {
    "club": "Salem Sabres Football Club",
@@ -391,39 +381,24 @@
    "name": "Sabres 2015_2018 Girls"
   },
   {
-   "club": "Richmond United",
-   "id": "50048819",
-   "name": "RU RED U11G PREMIER UP"
-  },
-  {
-   "club": "Burke Athletic Club",
-   "id": "50048815",
-   "name": "2015/16G Thorns"
-  },
-  {
-   "club": "Virginia Soccer Association",
-   "id": "50048812",
-   "name": "VSA U11G PREMIER ROYAL"
-  },
-  {
-   "club": "Sterling Soccer Club",
-   "id": "50048818",
-   "name": "Sterling U11 Reign Elite Academy"
-  },
-  {
-   "club": "VIP United FC",
-   "id": "50024649",
-   "name": "VIP PL G2015/16 Red (VA)"
-  },
-  {
    "club": "Suffolk FC",
    "id": "40068367",
    "name": "U11G Suffolk FC Honey Badgers"
   },
   {
-   "club": "Springfield SYC Soccer",
-   "id": "50048791",
-   "name": "SYC U11G Blue"
+   "club": "Prince William Soccer Inc",
+   "id": "50018926",
+   "name": "Prince William Courage Pre-ECNL II G2015/16"
+  },
+  {
+   "club": "Richmond United",
+   "id": "50048819",
+   "name": "RU RED U11G PREMIER UP"
+  },
+  {
+   "club": "VA Rush Soccer Club",
+   "id": "40111934",
+   "name": "VAR U11G Blue Diamonds"
   },
   {
    "club": "Virginia Reign",
@@ -431,9 +406,39 @@
    "name": "Va Reign FC Girls TASL 2015-2016 White"
   },
   {
+   "club": "Sterling Soccer Club",
+   "id": "50048818",
+   "name": "Sterling U11 Reign Elite Academy"
+  },
+  {
+   "club": "Virginia Soccer Association",
+   "id": "50048812",
+   "name": "VSA U11G PREMIER ROYAL"
+  },
+  {
+   "club": "Burke Athletic Club",
+   "id": "50048815",
+   "name": "2015/16G Thorns"
+  },
+  {
+   "club": "Churchland Soccer League",
+   "id": "40068392",
+   "name": "Churchland Strikers 2015/2016/2017G"
+  },
+  {
+   "club": "Chesapeake SC",
+   "id": "50056035",
+   "name": "CSC TASL G2015/2016 Galaxy Blue (VA)"
+  },
+  {
    "club": "VIP United FC",
-   "id": "40068354",
-   "name": "VIP TASL G2015/16 White (VA)"
+   "id": "50024649",
+   "name": "VIP PL G2015/16 Red (VA)"
+  },
+  {
+   "club": "Springfield SYC Soccer",
+   "id": "50048791",
+   "name": "SYC U11G Blue"
   },
   {
    "club": "Virginia Independent Soccer Team Association",
@@ -441,14 +446,14 @@
    "name": "VISTA Fury U11G"
   },
   {
+   "club": "Beach FC",
+   "id": "40068280",
+   "name": "Beach FC G2015/16 Temoche SGGS Saints"
+  },
+  {
    "club": "Prince William Soccer Inc",
    "id": "50048801",
    "name": "PW Courage NCSL Red G2015/16"
-  },
-  {
-   "club": "Sterling Soccer Club",
-   "id": "50048792",
-   "name": "Sterling U11 Reign Academy 1"
   },
   {
    "club": "Braddock Road Youth Club",
@@ -459,6 +464,11 @@
    "club": "Virginia United FC",
    "id": "50018917",
    "name": "VA United Pre-ECNL G2015/16"
+  },
+  {
+   "club": "Sterling Soccer Club",
+   "id": "50048792",
+   "name": "Sterling U11 Reign Academy 1"
   },
   {
    "club": "Braddock Road Youth Club",
@@ -479,6 +489,16 @@
    "club": "Shenandoah Valley United Inc",
    "id": "50048805",
    "name": "SVU 2015-16 Girls Navy"
+  },
+  {
+   "club": "VIP United FC",
+   "id": "40068354",
+   "name": "VIP TASL G2015/16 White (VA)"
+  },
+  {
+   "club": "VA Rush Soccer Club",
+   "id": "50060266",
+   "name": "VAR U11G Blue Dragons"
   },
   {
    "club": "Beach FC",
@@ -504,11 +524,6 @@
    "club": "McLean YS",
    "id": "50048794",
    "name": "McLean Youth Soccer U11 Girls Silver"
-  },
-  {
-   "club": "VA Rush Soccer Club",
-   "id": "40111935",
-   "name": "VAR U11G Blue Dragons"
   },
   {
    "club": "Blue Ridge United",
@@ -776,11 +791,6 @@
    "name": "Pre-ECNL G2015/16"
   },
   {
-   "club": "Virginia Valor FC",
-   "id": "50056704",
-   "name": "Virginia Valor FC G2015/16 White"
-  },
-  {
    "club": "Charlottesville Alliance Sports Club",
    "id": "50048816",
    "name": "Charlottesville Alliance U11 ADSL G2015/16 Navy (VA)"
@@ -859,6 +869,11 @@
    "club": "Loudoun Soccer Club",
    "id": "40211285",
    "name": "Loudoun Soccer U11G Russo"
+  },
+  {
+   "club": "VA Rush Soccer Club",
+   "id": "40223672",
+   "name": "Blue wave"
   }
  ]
 }
