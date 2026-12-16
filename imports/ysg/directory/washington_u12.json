@@ -1,7 +1,7 @@
 {
  "age": "GU12",
  "age_slug": "u12",
- "fetched_at": "2026-12-08T20:16:47.184123+00:00",
+ "fetched_at": "2026-12-16T03:55:57.164399+00:00",
  "state": "WA",
  "state_slug": "washington",
  "teams": [
@@ -31,6 +31,11 @@
    "name": "Surf GU12 Pre-GA"
   },
   {
+   "club": "Crossfire Select",
+   "id": "40205056",
+   "name": "Crossfire Select GU12 A"
+  },
+  {
    "club": "Green Dragons SRSC",
    "id": "50056168",
    "name": "Green Dragons - SRSC"
@@ -49,11 +54,6 @@
    "club": "Twin City Union FC",
    "id": "40047688",
    "name": "Twin City Union Girls 2014/15"
-  },
-  {
-   "club": "Crossfire Select",
-   "id": "40205056",
-   "name": "Crossfire Select GU12 A"
   },
   {
    "club": "BVB IA WA - Eastside",
@@ -111,6 +111,11 @@
    "name": "NSC GU12A Hill - Thunder"
   },
   {
+   "club": "Crossfire Premier",
+   "id": "50049499",
+   "name": "XF Pre-ECNL G2014/15 1"
+  },
+  {
    "club": "Washington East Surf Soccer Club",
    "id": "40047894",
    "name": "CANYON RANGE G14-15 BLACK"
@@ -124,11 +129,6 @@
    "club": "Sozo FC",
    "id": "40047707",
    "name": "Sozo FC G2014-2015 Royal Bryce Sargent"
-  },
-  {
-   "club": "Crossfire Premier",
-   "id": "50049499",
-   "name": "XF Pre-ECNL G2014/15 1"
   },
   {
    "club": "TC United",
@@ -151,19 +151,14 @@
    "name": "HSA Select GU12 Bonaci"
   },
   {
-   "club": "Vashon Island Soccer Club",
-   "id": "40205089",
-   "name": "VISC G14/15 Claus"
+   "club": "Seattle United",
+   "id": "40091575",
+   "name": "G14 Pre-ECNL"
   },
   {
    "club": "NPSA",
    "id": "50049484",
    "name": "WW SURF INSPIRE 14/15"
-  },
-  {
-   "club": "Seattle United",
-   "id": "40091575",
-   "name": "G14 Pre-ECNL"
   },
   {
    "club": "Sozo FC",
@@ -174,6 +169,11 @@
    "club": "Spokane Shadow",
    "id": "50049468",
    "name": "Spokane Shadow G14/15 Navy"
+  },
+  {
+   "club": "Vashon Island Soccer Club",
+   "id": "40205089",
+   "name": "VISC G14/15 Claus"
   },
   {
    "club": "Central Washington Sounders",
@@ -212,18 +212,13 @@
   },
   {
    "club": "Seattle United",
-   "id": "40095890",
-   "name": "Pre ECNL G2014/15 Copa"
-  },
-  {
-   "club": "Seattle United",
    "id": "50049497",
    "name": "Seattle United G14 Tango"
   },
   {
-   "club": "Spokane Shadow",
-   "id": "50049470",
-   "name": "Spokane Shadow G14/15 Pre Aspire"
+   "club": "Seattle United",
+   "id": "40095890",
+   "name": "Pre ECNL G2014/15 Copa"
   },
   {
    "club": "Emerald City FC",
@@ -234,6 +229,11 @@
    "club": "Cascade Premier Soccer Club",
    "id": "50030471",
    "name": "Cascade Premier G14/15"
+  },
+  {
+   "club": "Spokane Shadow",
+   "id": "50049470",
+   "name": "Spokane Shadow G14/15 Pre Aspire"
   },
   {
    "club": "Seattle Celtic",
@@ -261,19 +261,14 @@
    "name": "FME SC GU12 Blue"
   },
   {
-   "club": "Washington East Surf Soccer Club",
-   "id": "50049475",
-   "name": "G14-15 PREMIER"
-  },
-  {
-   "club": "Seattle United",
-   "id": "40095892",
-   "name": "Pre-ECNL G2014/15"
-  },
-  {
    "club": "Mukilteo Youth SC",
    "id": "50056164",
    "name": "MYSC G14/15 Freise"
+  },
+  {
+   "club": "Washington East Surf Soccer Club",
+   "id": "50049475",
+   "name": "G14-15 PREMIER"
   },
   {
    "club": "Warriors Sports Academy",
@@ -281,19 +276,29 @@
    "name": "Warriors G14/15 Attack"
   },
   {
+   "club": "Seattle United",
+   "id": "40095892",
+   "name": "Pre-ECNL G2014/15"
+  },
+  {
    "club": "Harbor FC",
    "id": "40073877",
    "name": "Inspire 14/15"
   },
   {
-   "club": "Washington East Surf Soccer Club",
-   "id": "50030470",
-   "name": "Surf GU12 Pre-Aspire"
+   "club": "Mercer Island FC",
+   "id": "40205024",
+   "name": "MIFC GU12 Maroon"
   },
   {
    "club": "Washington East Surf Soccer Club",
    "id": "50049476",
    "name": "G14-15 WHITE"
+  },
+  {
+   "club": "Washington East Surf Soccer Club",
+   "id": "50030470",
+   "name": "Surf GU12 Pre-Aspire"
   },
   {
    "club": "Gala FC",
@@ -304,11 +309,6 @@
    "club": "Sky River",
    "id": "40204977",
    "name": "Sky River G14/15 Hurst"
-  },
-  {
-   "club": "Mercer Island FC",
-   "id": "40205024",
-   "name": "MIFC GU12 Maroon"
   },
   {
    "club": "West Sound Soccer Academy",
@@ -346,14 +346,19 @@
    "name": "Washington Premier Pre-ECNL G2014/15"
   },
   {
+   "club": "Northshore Select Club",
+   "id": "50054756",
+   "name": "NSC GU12C"
+  },
+  {
    "club": "Issaquah FC",
    "id": "50049491",
    "name": "IFC GU12 Select/Pineyro"
   },
   {
-   "club": "Northshore Select Club",
-   "id": "50054756",
-   "name": "NSC GU12C"
+   "club": "HSA Select",
+   "id": "40205142",
+   "name": "HSA Select GU12 Barros"
   },
   {
    "club": "Sno-King Youth Club",
@@ -371,14 +376,14 @@
    "name": "Northlake Soccer Club Cyclones G14/15"
   },
   {
-   "club": "HSA Select",
-   "id": "40205142",
-   "name": "HSA Select GU12 Barros"
-  },
-  {
    "club": "Crossfire Premier",
    "id": "40095898",
    "name": "XF Pre-ECNL G2014/15 2"
+  },
+  {
+   "club": "Northwest United FC",
+   "id": "40095906",
+   "name": "Northwest United Pre-ECNL G2014/15"
   },
   {
    "club": "Nido Aguila Seattle",
@@ -391,16 +396,6 @@
    "name": "Norpoint FC -Pintea GU12"
   },
   {
-   "club": "Storm King FC",
-   "id": "40205037",
-   "name": "Storm King FC Hurricane"
-  },
-  {
-   "club": "Northwest United FC",
-   "id": "40095906",
-   "name": "Northwest United Pre-ECNL G2014/15"
-  },
-  {
    "club": "Club America Nido Aguila",
    "id": "40047567",
    "name": "Quincy G14/15"
@@ -411,14 +406,24 @@
    "name": "3RSC G14-15 Copa - Briggs"
   },
   {
+   "club": "Seattle Celtic",
+   "id": "50049487",
+   "name": "Inspire 14/15 II"
+  },
+  {
    "club": "Sparta Tacoma",
    "id": "40073878",
    "name": "Inspire 14/15"
   },
   {
-   "club": "Seattle Celtic",
-   "id": "50049487",
-   "name": "Inspire 14/15 II"
+   "club": "Storm King FC",
+   "id": "40205037",
+   "name": "Storm King FC Hurricane"
+  },
+  {
+   "club": "Seattle United",
+   "id": "40204910",
+   "name": "Seattle United NW G14 Blue"
   },
   {
    "club": "Three Rivers Soccer Club",
@@ -429,11 +434,6 @@
    "club": "Seattle Reign Academy",
    "id": "40073857",
    "name": "Inspire 14/15 Gold"
-  },
-  {
-   "club": "Seattle United",
-   "id": "40204910",
-   "name": "Seattle United NW G14 Blue"
   },
   {
    "club": "Albion SC Washington",
@@ -451,14 +451,14 @@
    "name": "SCYSC G14-16-DARLAND"
   },
   {
-   "club": "Eastside FC (WA)",
-   "id": "40095904",
-   "name": "Eastside FC Pre-ECNL G2014/15 II"
-  },
-  {
    "club": "FC Edmonds",
    "id": "40047733",
    "name": "FC Edmonds G2014/15 - Mayhem (WA)"
+  },
+  {
+   "club": "Eastside FC (WA)",
+   "id": "40095904",
+   "name": "Eastside FC Pre-ECNL G2014/15 II"
   },
   {
    "club": "Highline Premier FC",
@@ -491,11 +491,6 @@
    "name": "G14-15 Pumas Ellensburg Redwine"
   },
   {
-   "club": "Crossfire Select",
-   "id": "40204978",
-   "name": "Crossfire Select GU12 C"
-  },
-  {
    "club": "Northshore Select Club",
    "id": "50049494",
    "name": "NSC GU12B"
@@ -504,6 +499,11 @@
    "club": "Fife-Milton-Edgewood Soccer Club",
    "id": "40205179",
    "name": "FME SC GU12 White"
+  },
+  {
+   "club": "Crossfire Select",
+   "id": "40204978",
+   "name": "Crossfire Select GU12 C"
   },
   {
    "club": "Snohomish United",
@@ -556,14 +556,14 @@
    "name": "NK Kraken G14-15"
   },
   {
-   "club": "90+ Project SC",
-   "id": "50049471",
-   "name": "90+ G14-15 Vander Hulst"
-  },
-  {
    "club": "Seattle Celtic",
    "id": "40047784",
    "name": "Seattle Celtic G14 Black"
+  },
+  {
+   "club": "90+ Project SC",
+   "id": "50049471",
+   "name": "90+ G14-15 Vander Hulst"
   },
   {
    "club": "Everett Youth Soccer Club",
@@ -601,14 +601,14 @@
    "name": "Stanwood Spartan FC Spartan FC GU12"
   },
   {
-   "club": "Orcas Island FC",
-   "id": "40205149",
-   "name": "Orcas Island FC San Juan Islanders GU12"
-  },
-  {
    "club": "NPSA",
    "id": "40047656",
    "name": "WW SURF G14-16 PREMIER BELLEVUE A"
+  },
+  {
+   "club": "Orcas Island FC",
+   "id": "40205149",
+   "name": "Orcas Island FC San Juan Islanders GU12"
   },
   {
    "club": "Sno-King Youth Club",

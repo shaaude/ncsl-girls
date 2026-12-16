@@ -1,7 +1,7 @@
 {
  "age": "GU13",
  "age_slug": "u13",
- "fetched_at": "2026-12-08T18:59:41.131387+00:00",
+ "fetched_at": "2026-12-16T02:39:06.751584+00:00",
  "state": "AZ",
  "state_slug": "arizona",
  "teams": [
@@ -31,6 +31,11 @@
    "name": "GA 13/14"
   },
   {
+   "club": "FC Tucson Youth Soccer",
+   "id": "50060745",
+   "name": "13/14 GA"
+  },
+  {
    "club": "NOS Santos SC",
    "id": "50000455",
    "name": "U13 Girls Blue"
@@ -41,14 +46,14 @@
    "name": "AZ Arsenal ECNL RL G2013/14"
   },
   {
-   "club": "FC Tucson Youth Soccer",
-   "id": "40070970",
-   "name": "13/14 GA"
-  },
-  {
    "club": "RSL-AZ Southern AZ",
    "id": "50030951",
    "name": "U13 DPL"
+  },
+  {
+   "club": "Phoenix Rising FC",
+   "id": "50000467",
+   "name": "ECNL RL G2013/14"
   },
   {
    "club": "NOS Santos SC",
@@ -61,21 +66,6 @@
    "name": "Southeast 13/14 Girls Black"
   },
   {
-   "club": "Phoenix Rising FC",
-   "id": "50000467",
-   "name": "ECNL RL G2013/14"
-  },
-  {
-   "club": "CCV STARS",
-   "id": "50000456",
-   "name": "CCV Stars U13 Girls Peoria N2"
-  },
-  {
-   "club": "Amore Soccer",
-   "id": "50020278",
-   "name": "Amore U13 Girls"
-  },
-  {
    "club": "Phoenix Premier FC",
    "id": "50000461",
    "name": "Aspire 13/14"
@@ -86,19 +76,34 @@
    "name": "VSC U13 Girls Green"
   },
   {
-   "club": "SC del Sol",
-   "id": "50000462",
-   "name": "Aspire 13/14"
-  },
-  {
    "club": "Arizona Arsenal Soccer Club",
    "id": "40093129",
    "name": "Arizona Arsenal ECNL RL G2013/14"
   },
   {
+   "club": "Amore Soccer",
+   "id": "50020278",
+   "name": "Amore U13 Girls"
+  },
+  {
+   "club": "CCV STARS",
+   "id": "50000456",
+   "name": "CCV Stars U13 Girls Peoria N2"
+  },
+  {
    "club": "Utah Royals FC - AZ",
    "id": "50000466",
-   "name": "Utah Royals FC-AZ ECNL-RL G2013/14"
+   "name": "Utah Royals FC-AZ ECNL RL G2013/14"
+  },
+  {
+   "club": "SC del Sol",
+   "id": "50000462",
+   "name": "Aspire 13/14"
+  },
+  {
+   "club": "Arizona Soccer Club",
+   "id": "50060747",
+   "name": "ECNL RL G2013/14"
   },
   {
    "club": "FC Batavia",
@@ -111,9 +116,9 @@
    "name": "Dynamos SC U13G SC"
   },
   {
-   "club": "RSL-AZ North",
-   "id": "50030952",
-   "name": "U13G Hansen Royals DPL"
+   "club": "State 48 FC",
+   "id": "50000441",
+   "name": "Avondale 13/14G Black"
   },
   {
    "club": "Arizona Arsenal Soccer Club",
@@ -121,14 +126,9 @@
    "name": "U13G DPL"
   },
   {
-   "club": "State 48 FC",
-   "id": "50000441",
-   "name": "Avondale 13/14G Black"
-  },
-  {
-   "club": "Arizona Soccer Club",
-   "id": "40092378",
-   "name": "ECNL RL G2013/14"
+   "club": "RSL-AZ North",
+   "id": "50030952",
+   "name": "U13G Hansen Royals DPL"
   },
   {
    "club": "RSL-AZ South",
@@ -136,19 +136,24 @@
    "name": "U13G Sabato Royals"
   },
   {
-   "club": "Phoenix Rising FC",
-   "id": "50000453",
-   "name": "Scottsdale N1 G2013/14 AZ"
-  },
-  {
    "club": "Southern Arizona Soccer Club",
    "id": "50000436",
    "name": "SASC U13G Cardinals Sahuarita"
   },
   {
+   "club": "Phoenix Rising FC",
+   "id": "50000453",
+   "name": "Scottsdale N1 G2013/14 AZ"
+  },
+  {
    "club": "Arizona Surf Soccer Club",
    "id": "50054364",
    "name": "East Valley Surf 14/13G N1"
+  },
+  {
+   "club": "CCV STARS",
+   "id": "50020280",
+   "name": "CCV Stars U13 Girls Laveen"
   },
   {
    "club": "Phoenix Rising FC",
@@ -161,19 +166,14 @@
    "name": "U13G DPL"
   },
   {
-   "club": "CCV STARS",
-   "id": "50000454",
-   "name": "CCV Stars U13 Girls Surprise N1"
-  },
-  {
-   "club": "CCV STARS",
-   "id": "50020280",
-   "name": "CCV Stars U13 Girls Laveen"
-  },
-  {
    "club": "Paris Saint-Germain Academy Phoenix",
    "id": "50000460",
    "name": "PSG 14 Blue Ladies"
+  },
+  {
+   "club": "CCV STARS",
+   "id": "50000454",
+   "name": "CCV Stars U13 Girls Surprise N1"
   },
   {
    "club": "Arizona Arsenal Soccer Club",
@@ -181,14 +181,14 @@
    "name": "AZ Arsenal 2013/14 Girls Flagstaff"
   },
   {
-   "club": "Phoenix Rush",
-   "id": "50000450",
-   "name": "U13 Rush Girls"
-  },
-  {
    "club": "Arizona Surf Soccer Club",
    "id": "50000437",
    "name": "Pima U13G DPL"
+  },
+  {
+   "club": "Phoenix Rush",
+   "id": "50000450",
+   "name": "U13 Rush Girls"
   },
   {
    "club": "Arizona Arsenal Soccer Club",
@@ -201,6 +201,11 @@
    "name": "East Valley NSFC 13/14 Girls Garwood"
   },
   {
+   "club": "Arizona Surf Soccer Club",
+   "id": "50000447",
+   "name": "West Valley U13 G"
+  },
+  {
    "club": "Arizona Arsenal Soccer Club",
    "id": "50030954",
    "name": "AZ Arsenal 2013/14 Girls Select"
@@ -211,19 +216,14 @@
    "name": "PSG 14 Red Ladies"
   },
   {
-   "club": "Madison FC",
-   "id": "50025343",
-   "name": "Madison FC U13 Gold Girls"
-  },
-  {
    "club": "FC Tucson Youth Soccer",
    "id": "50030953",
    "name": "FC Tucson Youth N1 2013-2014 AZ"
   },
   {
-   "club": "Arizona Surf Soccer Club",
-   "id": "50000447",
-   "name": "West Valley U13 G"
+   "club": "Madison FC",
+   "id": "50025343",
+   "name": "Madison FC U13 Gold Girls"
   },
   {
    "club": "FC Batavia",
@@ -231,14 +231,14 @@
    "name": "U13 (13/14) Girls Orange"
   },
   {
-   "club": "Phoenix Rising FC",
-   "id": "50000444",
-   "name": "Scottsdale G2013 Predator"
-  },
-  {
    "club": "FC Sonora",
    "id": "50025342",
    "name": "FC Sonora 13'/14' Dragons (13U)"
+  },
+  {
+   "club": "Phoenix Rising FC",
+   "id": "50000444",
+   "name": "Scottsdale G2013 Predator"
   },
   {
    "club": "Arizona Soccer Club",
@@ -246,14 +246,14 @@
    "name": "U13G DPL"
   },
   {
+   "club": "Flagstaff SC",
+   "id": "50030956",
+   "name": "FSC United 13/14 Girls"
+  },
+  {
    "club": "NOS Santos SC",
    "id": "50000443",
    "name": "U13 Girls Yellow"
-  },
-  {
-   "club": "RSL-AZ West Valley",
-   "id": "50000452",
-   "name": "RSL WV U13 GIRLS N1L"
   },
   {
    "club": "Kingman SC",
@@ -261,9 +261,9 @@
    "name": "Kingman SC G14/15 Taylor"
   },
   {
-   "club": "Flagstaff SC",
-   "id": "50030956",
-   "name": "FSC United 13/14 Girls"
+   "club": "RSL-AZ West Valley",
+   "id": "50000452",
+   "name": "RSL WV U13 GIRLS N1L"
   },
   {
    "club": "Yavapai Soccer",
@@ -279,6 +279,11 @@
    "club": "Real Deportivo Arizona",
    "id": "50030955",
    "name": "Real Deportivo U13G Gold"
+  },
+  {
+   "club": "Arizona Arsenal Soccer Club",
+   "id": "50060746",
+   "name": "AZ Arsenal 2013/14 Girls Verde Valley"
   },
   {
    "club": "Renegades Soccer Club",
@@ -309,11 +314,6 @@
    "club": "North Scottsdale Soccer Club",
    "id": "40070357",
    "name": "Scottsdale Sandsharks SC U13G NAZ2"
-  },
-  {
-   "club": "Arizona Arsenal Soccer Club",
-   "id": "40111243",
-   "name": "AZ Arsenal 2013/14 Girls Verde Valley"
   },
   {
    "club": "Arizona Arsenal Soccer Club",

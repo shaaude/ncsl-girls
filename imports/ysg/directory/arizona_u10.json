@@ -1,7 +1,7 @@
 {
  "age": "GU10",
  "age_slug": "u10",
- "fetched_at": "2026-12-08T18:59:11.150067+00:00",
+ "fetched_at": "2026-12-16T02:38:36.728056+00:00",
  "state": "AZ",
  "state_slug": "arizona",
  "teams": [
@@ -16,24 +16,24 @@
    "name": "CCV Stars U10 Girls Peoria Orange"
   },
   {
-   "club": "Arizona Arsenal Soccer Club",
-   "id": "50000158",
-   "name": "AZ Arsenal 2016/17 Girls Teal VD"
-  },
-  {
-   "club": "Kingman SC",
-   "id": "40114641",
-   "name": "G10U: Baker Investment Group"
-  },
-  {
    "club": "SC del Sol",
    "id": "50030846",
    "name": "17G Blue"
   },
   {
+   "club": "Arizona Arsenal Soccer Club",
+   "id": "50000158",
+   "name": "AZ Arsenal 2016/17 Girls Teal VD"
+  },
+  {
    "club": "RSL-AZ South",
    "id": "50000161",
    "name": "U10G Novais Royals"
+  },
+  {
+   "club": "Kingman SC",
+   "id": "40114641",
+   "name": "G10U: Baker Investment Group"
   },
   {
    "club": "RSL-AZ Southern AZ",
@@ -46,9 +46,9 @@
    "name": "CCV Stars U10 Girls Peoria Navy"
   },
   {
-   "club": "RSL-AZ South",
-   "id": "50030840",
-   "name": "U10G Ernando Royals"
+   "club": "South Bank SC",
+   "id": "50060738",
+   "name": "SOUTH BANK SC ALIANZA COBRAS FC"
   },
   {
    "club": "CCV STARS",
@@ -56,19 +56,14 @@
    "name": "CCV Stars U10 Girls Surprise"
   },
   {
+   "club": "RSL-AZ South",
+   "id": "50030840",
+   "name": "U10G Ernando Royals"
+  },
+  {
    "club": "RSL-AZ North",
    "id": "50030831",
    "name": "U10G AMarques Royals"
-  },
-  {
-   "club": "Next Level Soccer (AZ)",
-   "id": "50020192",
-   "name": "Southeast 16/17 Girls Black"
-  },
-  {
-   "club": "Kingman SC",
-   "id": "40114680",
-   "name": "G10U: Silver Sage Properties"
   },
   {
    "club": "Phoenix Rising FC",
@@ -77,13 +72,33 @@
   },
   {
    "club": "Kingman SC",
-   "id": "40114643",
-   "name": "G10U: Jennings and Larson Family Dentistry"
+   "id": "40114680",
+   "name": "G10U: Silver Sage Properties"
+  },
+  {
+   "club": "Next Level Soccer (AZ)",
+   "id": "50020192",
+   "name": "Southeast 16/17 Girls Black"
   },
   {
    "club": "AZFC",
    "id": "50000162",
    "name": "Select 16/17G Red"
+  },
+  {
+   "club": "FC Tucson Youth Soccer",
+   "id": "50030837",
+   "name": "U10G (2017) Mota Silver"
+  },
+  {
+   "club": "Vail SC",
+   "id": "50000153",
+   "name": "VSC U-10 Girls"
+  },
+  {
+   "club": "Kingman SC",
+   "id": "40114643",
+   "name": "G10U: Jennings and Larson Family Dentistry"
   },
   {
    "club": "Kingman SC",
@@ -92,23 +107,13 @@
   },
   {
    "club": "FC Tucson Youth Soccer",
-   "id": "50030837",
-   "name": "U10G (2017) Mota Silver"
-  },
-  {
-   "club": "FC Tucson Youth Soccer",
    "id": "50025303",
    "name": "U10G (2017) Mota Gold"
   },
   {
-   "club": "Vail SC",
-   "id": "50000153",
-   "name": "VSC U-10 Girls"
-  },
-  {
-   "club": "Madison FC",
-   "id": "50025305",
-   "name": "Madison FC U10 Gold Girls"
+   "club": "FBSL",
+   "id": "50025304",
+   "name": "Hustle Hard U10"
   },
   {
    "club": "Sun Warriors AZFC",
@@ -116,14 +121,19 @@
    "name": "Sun Warriors 16/17 Girls"
   },
   {
+   "club": "Madison FC",
+   "id": "50025305",
+   "name": "Madison FC U10 Gold Girls"
+  },
+  {
+   "club": "FC Batavia",
+   "id": "50030842",
+   "name": "U10 (16/17) Girls Navy"
+  },
+  {
    "club": "Arizona Arsenal Soccer Club",
    "id": "50000157",
    "name": "AZ Arsenal 2016/17 Girls Teal BJ"
-  },
-  {
-   "club": "FBSL",
-   "id": "50025304",
-   "name": "Hustle Hard U10"
   },
   {
    "club": "CCV STARS",
@@ -136,19 +146,9 @@
    "name": "Excel Soccer Academy U10G"
   },
   {
-   "club": "Phoenix Valley",
-   "id": "50020188",
-   "name": "Phoenix Valley Soccer Club Girls 4th Grade"
-  },
-  {
    "club": "Next Level Soccer (AZ)",
    "id": "50000164",
    "name": "Southeast 16/17 Girls Red"
-  },
-  {
-   "club": "FC Batavia",
-   "id": "50030842",
-   "name": "U10 (16/17) Girls Navy"
   },
   {
    "club": "RSL-AZ Southern AZ",
@@ -166,9 +166,24 @@
    "name": "G10U: Jon Sons Pool"
   },
   {
+   "club": "Phoenix Valley",
+   "id": "50020188",
+   "name": "Phoenix Valley Soccer Club Girls 4th Grade"
+  },
+  {
    "club": "Phoenix Rising FC",
    "id": "50030838",
    "name": "North G2016 Predator"
+  },
+  {
+   "club": "NOS Santos SC",
+   "id": "50000156",
+   "name": "U10 Girls White"
+  },
+  {
+   "club": "Yavapai Soccer",
+   "id": "50000166",
+   "name": "Select 2016-17G"
   },
   {
    "club": "Kingman SC",
@@ -181,9 +196,9 @@
    "name": "Southeast-Central G2016 Predator"
   },
   {
-   "club": "Yavapai Soccer",
-   "id": "50000166",
-   "name": "Select 2016-17G"
+   "club": "FC Tucson Youth Soccer",
+   "id": "50030836",
+   "name": "U10G (2017) OV Yaney"
   },
   {
    "club": "FC Sonora",
@@ -191,9 +206,9 @@
    "name": "Rayadas AZ U10 Girls"
   },
   {
-   "club": "FC Tucson Youth Soccer",
-   "id": "50030836",
-   "name": "U10G (2017) OV Yaney"
+   "club": "NOS Santos SC",
+   "id": "50000160",
+   "name": "U10 Girls Blue"
   },
   {
    "club": "Dynamos SC",
@@ -201,14 +216,34 @@
    "name": "Dynamos SC U10G SC"
   },
   {
-   "club": "Amore Soccer",
-   "id": "50000165",
-   "name": "Amore U10 Girls"
+   "club": "Phoenix Rising FC",
+   "id": "50020187",
+   "name": "West G2016 Predator"
   },
   {
    "club": "Paladin Soccer Club",
    "id": "50000159",
    "name": "PSC 2016/17G (U10)"
+  },
+  {
+   "club": "Arizona Soccer Club",
+   "id": "50030839",
+   "name": "2016/17G Navy"
+  },
+  {
+   "club": "Kingman SC",
+   "id": "40114676",
+   "name": "G10U: Ben Franklin Plumbing"
+  },
+  {
+   "club": "Amore Soccer",
+   "id": "50000165",
+   "name": "Amore U10 Girls"
+  },
+  {
+   "club": "North Scottsdale Soccer Club",
+   "id": "50060740",
+   "name": "Scottsdale U10 Sandsharks Select Girls"
   },
   {
    "club": "State 48 FC",
@@ -217,18 +252,8 @@
   },
   {
    "club": "Kingman SC",
-   "id": "40114676",
-   "name": "G10U: Ben Franklin Plumbing"
-  },
-  {
-   "club": "Kingman SC",
    "id": "40114644",
    "name": "G10U: Mohave Homes"
-  },
-  {
-   "club": "Phoenix Rising FC",
-   "id": "50020187",
-   "name": "West G2016 Predator"
   },
   {
    "club": "CCV STARS",
@@ -236,29 +261,9 @@
    "name": "CCV Stars U10 Girls Maricopa Orange"
   },
   {
-   "club": "Arizona Soccer Club",
-   "id": "50030839",
-   "name": "2016/17G Navy"
-  },
-  {
    "club": "Flagstaff SC",
    "id": "50049984",
    "name": "FSC United 16/17 Girls"
-  },
-  {
-   "club": "RSL-AZ North",
-   "id": "50030832",
-   "name": "U10G Brustad Royals"
-  },
-  {
-   "club": "Arizona Arsenal Soccer Club",
-   "id": "50058236",
-   "name": "AZ Arsenal 2016/17 Girls Teal EW"
-  },
-  {
-   "club": "Phoenix Rising FC",
-   "id": "50030833",
-   "name": "North G2016 Copa"
   },
   {
    "club": "Southern Arizona Soccer Club",
@@ -266,24 +271,39 @@
    "name": "SASC 10u Cardinals Sahuarita"
   },
   {
+   "club": "Phoenix Rising FC",
+   "id": "50030849",
+   "name": "Scottsdale G2016 Samba"
+  },
+  {
    "club": "Arizona Surf Soccer Club",
    "id": "50025302",
    "name": "Pima U10G"
   },
   {
+   "club": "Phoenix Rising FC",
+   "id": "50030833",
+   "name": "North G2016 Copa"
+  },
+  {
+   "club": "Arizona Arsenal Soccer Club",
+   "id": "50058236",
+   "name": "AZ Arsenal 2016/17 Girls Teal EW"
+  },
+  {
+   "club": "RSL-AZ North",
+   "id": "50030832",
+   "name": "U10G Brustad Royals"
+  },
+  {
+   "club": "RSL-AZ South",
+   "id": "50060739",
+   "name": "U10G Klein Royals"
+  },
+  {
    "club": "CCV STARS",
    "id": "50058235",
    "name": "CCV Stars U10 Girls Verrado"
-  },
-  {
-   "club": "NOS Santos SC",
-   "id": "50000156",
-   "name": "U10 Girls White"
-  },
-  {
-   "club": "NOS Santos SC",
-   "id": "50000160",
-   "name": "U10 Girls Blue"
   },
   {
    "club": "North Scottsdale Soccer Club",
@@ -351,29 +371,9 @@
    "name": "CCV Stars U10 Girls East Mesa"
   },
   {
-   "club": "Phoenix Rising FC",
-   "id": "50030849",
-   "name": "Scottsdale G2016 Samba"
-  },
-  {
    "club": "Vail SC",
    "id": "40163562",
    "name": "VSC U10 Girls SV"
-  },
-  {
-   "club": "South Bank SC",
-   "id": "40167159",
-   "name": "SOUTH BANK SC ALIANZA COBRAS FC"
-  },
-  {
-   "club": "RSL-AZ South",
-   "id": "40167207",
-   "name": "U10G Klein Royals"
-  },
-  {
-   "club": "North Scottsdale Soccer Club",
-   "id": "40219350",
-   "name": "Scottsdale U10 Sandsharks Select Girls"
   },
   {
    "club": "Kingman SC",
@@ -384,6 +384,26 @@
    "club": "East Valley/NSFC",
    "id": "40219435",
    "name": "EV-NSFC 16/17 Girls Ouimet"
+  },
+  {
+   "club": "Havasu Lions FC",
+   "id": "40221186",
+   "name": "U10 Girls All Stars Forrester"
+  },
+  {
+   "club": "Havasu Lions FC",
+   "id": "40221187",
+   "name": "U10 Girls All Stars Moses/Garrett"
+  },
+  {
+   "club": "RSL-AZ South",
+   "id": "40229754",
+   "name": "EXCEL26FallU9U10G1Redding"
+  },
+  {
+   "club": "American Youth Soccer Organization 1079 (AYSO 1079)",
+   "id": "40229926",
+   "name": "16/17G Select Hall"
   }
  ]
 }

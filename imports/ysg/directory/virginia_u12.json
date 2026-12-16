@@ -1,7 +1,7 @@
 {
  "age": "GU12",
  "age_slug": "u12",
- "fetched_at": "2026-12-08T18:50:21.184916+00:00",
+ "fetched_at": "2026-12-16T02:29:46.748883+00:00",
  "state": "VA",
  "state_slug": "virginia",
  "teams": [
@@ -111,6 +111,11 @@
    "name": "Inspire 14/15"
   },
   {
+   "club": "Virginia Soccer Association - Travel",
+   "id": "40104109",
+   "name": "VSA U12G Premier Red"
+  },
+  {
    "club": "New River United",
    "id": "50030152",
    "name": "New River United Girls Elite 2014/15"
@@ -126,24 +131,19 @@
    "name": "VYS Pre-ECNL RL G2014/15 Phoenix"
   },
   {
-   "club": "Virginia Soccer Association - Travel",
-   "id": "40104109",
-   "name": "VSA U12G Premier Red"
-  },
-  {
    "club": "VA Rush Soccer Club",
    "id": "50018997",
    "name": "VA Rush PL G2014/15 Pre-GA I (VA)"
   },
   {
-   "club": "Arlington Soccer Association",
-   "id": "50030156",
-   "name": "Arlington SA 2014/15G Pre-Academy 2 (U12)"
-  },
-  {
    "club": "Gunston Soccer Club - Travel",
    "id": "40104039",
    "name": "GSC Girls 14/15 Red"
+  },
+  {
+   "club": "Arlington Soccer Association",
+   "id": "50030156",
+   "name": "Arlington SA 2014/15G Pre-Academy 2 (U12)"
   },
   {
    "club": "Beach FC",
@@ -166,11 +166,6 @@
    "name": "SOCA VCSL G2014/15 White"
   },
   {
-   "club": "Arlington Soccer Association",
-   "id": "40104066",
-   "name": "ARL 2014/15G Red (U12)"
-  },
-  {
    "club": "Virginia Valor FC",
    "id": "50030157",
    "name": "Virginia Valor FC Pre-ECNL G2014/15 Brave"
@@ -179,6 +174,11 @@
    "club": "Virginia Independent Soccer Team Association",
    "id": "50030160",
    "name": "VISTA Liberty FC U12G"
+  },
+  {
+   "club": "Blue Ridge United",
+   "id": "40104664",
+   "name": "BRU U12G Blue"
   },
   {
    "club": "Soccer Organization Charlottesville Area",
@@ -191,14 +191,9 @@
    "name": "FC Richmond U12 Mystx Elite Pre-Aspire"
   },
   {
-   "club": "Blue Ridge United",
-   "id": "40104664",
-   "name": "BRU U12G Blue"
-  },
-  {
-   "club": "Prince William Soccer Inc",
-   "id": "50019011",
-   "name": "Prince William Courage Pre-ECNL II G2014/15"
+   "club": "Arlington Soccer Association",
+   "id": "40104066",
+   "name": "ARL 2014/15G Red (U12)"
   },
   {
    "club": "Loudoun Soccer",
@@ -206,19 +201,24 @@
    "name": "LOUD U12G Gray"
   },
   {
+   "club": "Prince William Soccer Inc",
+   "id": "50019011",
+   "name": "Prince William Courage Pre-ECNL II G2014/15"
+  },
+  {
    "club": "Richmond United",
    "id": "50018986",
    "name": "RU ORANGE U12G ELITE"
   },
   {
-   "club": "The St. James Football Club",
-   "id": "50019013",
-   "name": "TSJFC Inspire U12G South"
-  },
-  {
    "club": "Loudoun Soccer Club",
    "id": "50048897",
    "name": "Loudoun U12G White"
+  },
+  {
+   "club": "The St. James Football Club",
+   "id": "50019013",
+   "name": "TSJFC Inspire U12G South"
   },
   {
    "club": "Richmond United",
@@ -246,14 +246,14 @@
    "name": "LOUD U12G White"
   },
   {
-   "club": "Vienna Youth Soccer",
-   "id": "50030145",
-   "name": "VYS G2014/15 Reign"
-  },
-  {
    "club": "Virginia Soccer Association",
    "id": "50048914",
    "name": "VSA U12G PREMIER RED"
+  },
+  {
+   "club": "Vienna Youth Soccer",
+   "id": "50030145",
+   "name": "VYS G2014/15 Reign"
   },
   {
    "club": "Prince William Soccer Inc",
@@ -281,14 +281,14 @@
    "name": "Beach FC G2014/15 Pre-ECNL 2"
   },
   {
-   "club": "Richmond United",
-   "id": "50018983",
-   "name": "Richmond United Pre-ECNL G2014/15 Red"
-  },
-  {
    "club": "Fredericksburg FC - Travel",
    "id": "40104668",
    "name": "FFC G12 Monaco"
+  },
+  {
+   "club": "Richmond United",
+   "id": "50018983",
+   "name": "Richmond United Pre-ECNL G2014/15 Red"
   },
   {
    "club": "Virginia Valor FC",
@@ -316,14 +316,14 @@
    "name": "GFR U12G White"
   },
   {
-   "club": "Virginia Revolution SC",
-   "id": "50048899",
-   "name": "U12G Pre-GA2"
-  },
-  {
    "club": "Arlington Soccer Association",
    "id": "50056727",
    "name": "Arlington SA 2014/15G Black (U12)"
+  },
+  {
+   "club": "Virginia Revolution SC",
+   "id": "50048899",
+   "name": "U12G Pre-GA2"
   },
   {
    "club": "Loudoun Soccer Club",
@@ -356,14 +356,14 @@
    "name": "NPCFF 2014/15G"
   },
   {
-   "club": "Arlington Soccer Association",
-   "id": "40104068",
-   "name": "ARL 2014/15G Blue (U12)"
-  },
-  {
    "club": "Virginia Valor FC",
    "id": "40104125",
    "name": "VALR G2014/15 White"
+  },
+  {
+   "club": "Arlington Soccer Association",
+   "id": "40104068",
+   "name": "ARL 2014/15G Blue (U12)"
   },
   {
    "club": "Loudoun Soccer",
@@ -381,19 +381,14 @@
    "name": "Beach FC G2014/15 Carrasco Bull Sharks"
   },
   {
-   "club": "Orange Soccer Association",
-   "id": "50019005",
-   "name": "OFSC Premier 2014/15 Girls"
-  },
-  {
    "club": "Loudoun Soccer Club",
    "id": "50019017",
    "name": "Inspire 14/15"
   },
   {
-   "club": "McLean YS",
-   "id": "50030143",
-   "name": "McLean Youth Soccer U12 Girls White"
+   "club": "Orange Soccer Association",
+   "id": "50019005",
+   "name": "OFSC Premier 2014/15 Girls"
   },
   {
    "club": "Prince William Courage - Travel",
@@ -421,6 +416,11 @@
    "name": "Smithfield TASL G2014/15 Firestorm"
   },
   {
+   "club": "McLean YS",
+   "id": "50030143",
+   "name": "McLean Youth Soccer U12 Girls White"
+  },
+  {
    "club": "McLean Youth Soccer - Travel",
    "id": "40104056",
    "name": "MCLN U12 Girls Silver"
@@ -441,24 +441,24 @@
    "name": "ARL 2014/15G Black (U12)"
   },
   {
-   "club": "Richmond United",
-   "id": "50048896",
-   "name": "RU RED U12G ELITE 1"
-  },
-  {
    "club": "Fairfax Police Youth Club - Travel",
    "id": "40104369",
    "name": "FPYC Alphas 14/15"
   },
   {
-   "club": "Alexandria SA",
-   "id": "50048910",
-   "name": "2014-15 Girls Red"
+   "club": "Richmond United",
+   "id": "50048896",
+   "name": "RU RED U12G ELITE 1"
   },
   {
    "club": "Gunston SC",
    "id": "50048901",
    "name": "GSC Girls 14/15 Red"
+  },
+  {
+   "club": "Alexandria SA",
+   "id": "50048910",
+   "name": "2014-15 Girls Red"
   },
   {
    "club": "Clarke County Soccer",
@@ -481,9 +481,9 @@
    "name": "VSA U12G Premier White"
   },
   {
-   "club": "Braddock Road Youth Club",
-   "id": "50048892",
-   "name": "BRYC Academy G2014/15 Blue"
+   "club": "Blue Ridge United",
+   "id": "50056731",
+   "name": "Blue Ridge United U12G Blue"
   },
   {
    "club": "Lee-Mt. Vernon Sports Club",
@@ -491,14 +491,14 @@
    "name": "LMVSC Pre-ECNL G2014/15"
   },
   {
-   "club": "Blue Ridge United",
-   "id": "50056731",
-   "name": "Blue Ridge United U12G Blue"
-  },
-  {
    "club": "Beach FC",
    "id": "40068263",
    "name": "Beach FC G2014/15 Levensalor Wolfhounds"
+  },
+  {
+   "club": "Braddock Road Youth Club",
+   "id": "50048892",
+   "name": "BRYC Academy G2014/15 Blue"
   },
   {
    "club": "Virginia Revolution SC",
@@ -526,14 +526,14 @@
    "name": "GFR U12G Green"
   },
   {
-   "club": "McLean YS",
-   "id": "50058991",
-   "name": "McLean Youth Soccer U12 Girls Gold"
-  },
-  {
    "club": "Chesapeake SC",
    "id": "50030150",
    "name": "CSC PL G2014/2015 Galaxy Gold (VA)"
+  },
+  {
+   "club": "McLean YS",
+   "id": "50058991",
+   "name": "McLean Youth Soccer U12 Girls Gold"
   },
   {
    "club": "VA Rush Soccer Club",
@@ -561,14 +561,14 @@
    "name": "SVU 2014-15 GIRLS NAVY new"
   },
   {
-   "club": "Golden Ball Soccer Academy",
-   "id": "50030149",
-   "name": "Golden Ball Soccer Academy PL Girls 2014-2016 Gold VA (U11 Girls)"
-  },
-  {
    "club": "Beach FC",
    "id": "50056055",
    "name": "Beach FC G2014/15 Lightfoot Riptides"
+  },
+  {
+   "club": "Golden Ball Soccer Academy",
+   "id": "50030149",
+   "name": "Golden Ball Soccer Academy PL Girls 2014-2016 Gold VA (U11 Girls)"
   },
   {
    "club": "Prince William Courage - Travel",
@@ -581,14 +581,14 @@
    "name": "Va Reign FC 2014-2015 Girls White TASL"
   },
   {
-   "club": "Northern Piedmont Sports Club - Travel",
-   "id": "40104681",
-   "name": "NPSC United 2014 Girls"
-  },
-  {
    "club": "Western Branch Soccer Club",
    "id": "40068374",
    "name": "WBSC Valkyries 2015G"
+  },
+  {
+   "club": "Northern Piedmont Sports Club - Travel",
+   "id": "40104681",
+   "name": "NPSC United 2014 Girls"
   },
   {
    "club": "Virginia Valor FC",
@@ -621,14 +621,14 @@
    "name": "MCLN U12 Girls Gold"
   },
   {
-   "club": "Stafford Soccer",
-   "id": "50056728",
-   "name": "Stafford Revolution U12G White"
-  },
-  {
    "club": "Chesapeake SC",
    "id": "50056053",
    "name": "CSC TASL G2014/2015 Galaxy Blue (VA)"
+  },
+  {
+   "club": "Stafford Soccer",
+   "id": "50056728",
+   "name": "Stafford Revolution U12G White"
   },
   {
    "club": "Herndon Youth Soccer",
@@ -756,14 +756,14 @@
    "name": "NETS VCSL G 2014-2016"
   },
   {
-   "club": "Virginia United FC",
-   "id": "50048907",
-   "name": "VA United Premier G2014/15/16"
-  },
-  {
    "club": "VA Rush Soccer Club",
    "id": "40068451",
    "name": "VAR U12G Stingrays"
+  },
+  {
+   "club": "Virginia United FC",
+   "id": "50048907",
+   "name": "VA United Premier G2014/15/16"
   },
   {
    "club": "Beach FC",

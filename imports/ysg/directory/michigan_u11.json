@@ -1,7 +1,7 @@
 {
  "age": "GU11",
  "age_slug": "u11",
- "fetched_at": "2026-12-08T19:32:31.299591+00:00",
+ "fetched_at": "2026-12-16T03:11:46.798212+00:00",
  "state": "MI",
  "state_slug": "michigan",
  "teams": [
@@ -51,6 +51,11 @@
    "name": "Portage SC 15/16G Green"
   },
   {
+   "club": "Michigan Hawks",
+   "id": "50011221",
+   "name": "Magic Pre-ECNL G2015/16"
+  },
+  {
    "club": "Bay Area SA",
    "id": "50011215",
    "name": "BASA 15 Girls"
@@ -66,19 +71,9 @@
    "name": "Pre-ECNL G2015/16"
   },
   {
-   "club": "Michigan Hawks",
-   "id": "50011221",
-   "name": "Magic Pre-ECNL G2015/16"
-  },
-  {
    "club": "Plymouth City",
    "id": "40067630",
    "name": "Stars U11"
-  },
-  {
-   "club": "Cap City Athletic 1847",
-   "id": "50040360",
-   "name": "Cap City Athletic 1847 Pre ECNL G 2015/16"
   },
   {
    "club": "Saline FC",
@@ -86,9 +81,9 @@
    "name": "Saline FC 2015/16 Girls Black"
   },
   {
-   "club": "Michigan Hawks",
-   "id": "50011222",
-   "name": "Michigan Hawks PRE ECNL G2015/16"
+   "club": "Cap City Athletic 1847",
+   "id": "50040360",
+   "name": "Cap City Athletic 1847 Pre ECNL G 2015/16"
   },
   {
    "club": "Legends FC",
@@ -101,24 +96,24 @@
    "name": "Portage SC Pre-ECNL G2015/16 Green"
   },
   {
-   "club": "Michigan Stars Elite SC",
-   "id": "50011213",
-   "name": "Inspire 15/16"
-  },
-  {
    "club": "Michigan Jaguars",
    "id": "50028264",
    "name": "MI Jaguars Inspire 15/16 White"
   },
   {
-   "club": "Nationals",
-   "id": "50011220",
-   "name": "SC Oakland Pre-ECNL G2016/17 BLUE"
+   "club": "Michigan Hawks",
+   "id": "50011222",
+   "name": "Michigan Hawks PRE ECNL G2015/16"
   },
   {
    "club": "Legends FC",
    "id": "50021736",
    "name": "Legends FC Pre-ECNL G2015/16"
+  },
+  {
+   "club": "Michigan Stars Elite SC",
+   "id": "50011213",
+   "name": "Inspire 15/16"
   },
   {
    "club": "Midwest United FC SCOR",
@@ -129,6 +124,11 @@
    "club": "Great Lakes Alliance",
    "id": "50011235",
    "name": "Anchor Bay Jr Tars U11 Red"
+  },
+  {
+   "club": "Nationals",
+   "id": "50011220",
+   "name": "SC Oakland Pre-ECNL G2016/17 BLUE"
   },
   {
    "club": "Ovid-Elsie",
@@ -146,6 +146,11 @@
    "name": "HJR SC U11 Girls"
   },
   {
+   "club": "Portage Soccer Club",
+   "id": "40095455",
+   "name": "Portage SC Pre-ECNL RL G2015/16 Green"
+  },
+  {
    "club": "AC Grand Rapids Academy",
    "id": "50058070",
    "name": "ACGR Coast U11G Black"
@@ -156,9 +161,9 @@
    "name": "ACGR U11G Black"
   },
   {
-   "club": "Portage Soccer Club",
-   "id": "40095455",
-   "name": "Portage SC Pre-ECNL RL G2015/16 Green"
+   "club": "Detroit City FC",
+   "id": "50011228",
+   "name": "Detroit City FC West Pre-ECNL G2015/16"
   },
   {
    "club": "Charlotte Orioles",
@@ -171,9 +176,14 @@
    "name": "Lady Chiefs U11"
   },
   {
-   "club": "Detroit City FC",
-   "id": "50011228",
-   "name": "Detroit City FC West Pre-ECNL G2015/16"
+   "club": "Nationals",
+   "id": "50040370",
+   "name": "Nationals SC Macomb Pre-ECNL G2015/16 Blue"
+  },
+  {
+   "club": "Liverpool FC-IA Michigan",
+   "id": "50011223",
+   "name": "NO G 15/16 PreECNL GMA"
   },
   {
    "club": "North Macomb Community Youth Soccer",
@@ -186,24 +196,14 @@
    "name": "Williamston Girls U11 - White"
   },
   {
-   "club": "Liverpool FC-IA Michigan",
-   "id": "50011223",
-   "name": "NO G 15/16 PreECNL GMA"
-  },
-  {
-   "club": "Dewitt Soccer Club",
-   "id": "40066973",
-   "name": "DeWitt SC u11 Girls Gold"
-  },
-  {
    "club": "East Futbol Club",
    "id": "50040369",
    "name": "East FC U11G Azul"
   },
   {
-   "club": "Nationals",
-   "id": "50040370",
-   "name": "Nationals SC Macomb Pre-ECNL G2015/16 Blue"
+   "club": "Dewitt Soccer Club",
+   "id": "40066973",
+   "name": "DeWitt SC u11 Girls Gold"
   },
   {
    "club": "Novi Parks SC",
@@ -221,11 +221,6 @@
    "name": "Nationals Michigan North G2015/16 Black"
   },
   {
-   "club": "Midwest United FC SCOR",
-   "id": "40073799",
-   "name": "Inspire 15/16"
-  },
-  {
    "club": "Lenawee United FC",
    "id": "40067500",
    "name": "Lenawee United FC Girls U11 Select Black"
@@ -234,6 +229,11 @@
    "club": "Michigan Jaguars",
    "id": "50011231",
    "name": "Michigan Jaguars Lansing U11 Girls Pre-DPL"
+  },
+  {
+   "club": "Midwest United FC SCOR",
+   "id": "40073799",
+   "name": "Inspire 15/16"
   },
   {
    "club": "Midwest United",
@@ -254,6 +254,11 @@
    "club": "Michigan Jaguars",
    "id": "50040358",
    "name": "Rochester-Romeo U11 Girls Green - DA"
+  },
+  {
+   "club": "Nationals",
+   "id": "50011217",
+   "name": "Nationals SC Capital Area Pre-ECNL G2015/16"
   },
   {
    "club": "Pato's Magic Soccer",
@@ -286,11 +291,6 @@
    "name": "MI Burn G2015/16 White"
   },
   {
-   "club": "Nationals",
-   "id": "50011217",
-   "name": "Nationals SC Capital Area Pre-ECNL G2015/16"
-  },
-  {
    "club": "Pato's Magic Soccer",
    "id": "40067741",
    "name": "Magic White U11GWh"
@@ -301,11 +301,6 @@
    "name": "TKO Premier SC RA 15/16G Blue"
   },
   {
-   "club": "Liverpool FC-IA Michigan",
-   "id": "50040354",
-   "name": "Hartland 2015/16 G Red"
-  },
-  {
    "club": "Nationals",
    "id": "40095429",
    "name": "SC - Oakland PreECNL G2015/16 Black"
@@ -314,6 +309,11 @@
    "club": "Nationals",
    "id": "50040371",
    "name": "Nationals SC Macomb Pre-ECNL G2015/16 Gray"
+  },
+  {
+   "club": "Liverpool FC-IA Michigan",
+   "id": "50040354",
+   "name": "Hartland 2015/16 G Red"
   },
   {
    "club": "WAZA FC",
@@ -331,24 +331,29 @@
    "name": "Hartland 2015/16 G White"
   },
   {
-   "club": "Great Lakes Alliance",
-   "id": "40067810",
-   "name": "Anchor Bay Jr Tars U11G Navy"
-  },
-  {
-   "club": "TKO Premier SC",
-   "id": "50011229",
-   "name": "TKO Premier SC Pre-ECNL G2015/16"
-  },
-  {
    "club": "Royal Oak FC",
    "id": "40095456",
    "name": "Pre ECNL RL GMA G2015/16 Green"
   },
   {
+   "club": "Great Lakes Alliance",
+   "id": "40067810",
+   "name": "Anchor Bay Jr Tars U11G Navy"
+  },
+  {
    "club": "Alma PAL Strikers",
    "id": "50011210",
    "name": "Alma PAL Strikers Girls 11U"
+  },
+  {
+   "club": "Nationals",
+   "id": "50011219",
+   "name": "Nationals SC Oakland Pre-ECNL G2015/16 Gray"
+  },
+  {
+   "club": "TKO Premier SC",
+   "id": "50011229",
+   "name": "TKO Premier SC Pre-ECNL G2015/16"
   },
   {
    "club": "WAZA FC",
@@ -386,14 +391,14 @@
    "name": "PASS FC U11G Navy"
   },
   {
-   "club": "Freeland SC",
-   "id": "40074205",
-   "name": "Force U11 G Green"
-  },
-  {
    "club": "Michigan Burn",
    "id": "40095435",
    "name": "Pre ECNL G2015/16"
+  },
+  {
+   "club": "Freeland SC",
+   "id": "40074205",
+   "name": "Force U11 G Green"
   },
   {
    "club": "Midwest United",
@@ -416,24 +421,9 @@
    "name": "River Oaks AYSO 15/16G"
   },
   {
-   "club": "Nationals",
-   "id": "50011219",
-   "name": "Nationals SC Oakland Pre-ECNL G2015/16 Gray"
-  },
-  {
    "club": "Southwest Michigan Soccer Club Inc",
    "id": "40077436",
    "name": "SWM SC 15/16G DA"
-  },
-  {
-   "club": "Michigan Development Academy",
-   "id": "40077364",
-   "name": "MDA U11G GOLD"
-  },
-  {
-   "club": "Detroit City FC South Oakland",
-   "id": "50040355",
-   "name": "DCFC South Oakland U11 Girls Rouge DA"
   },
   {
    "club": "St. Clair Shores Select Soccer Club",
@@ -441,19 +431,29 @@
    "name": "Reign FC U11 Girls"
   },
   {
+   "club": "Detroit City FC South Oakland",
+   "id": "50040355",
+   "name": "DCFC South Oakland U11 Girls Rouge DA"
+  },
+  {
+   "club": "Michigan Development Academy",
+   "id": "40077364",
+   "name": "MDA U11G GOLD"
+  },
+  {
    "club": "Detroit City FC",
    "id": "40074190",
    "name": "Detroit City FC North 16G Rouge"
   },
   {
-   "club": "DBSS",
-   "id": "50040334",
-   "name": "DBSS 15/16G"
-  },
-  {
    "club": "Detroit City FC",
    "id": "40067923",
    "name": "DCFC City U11G Rouge"
+  },
+  {
+   "club": "DBSS",
+   "id": "50040334",
+   "name": "DBSS 15/16G"
   },
   {
    "club": "Detroit City FC",
@@ -491,6 +491,11 @@
    "name": "North Oakland 15 /16 G Academy"
   },
   {
+   "club": "Nationals",
+   "id": "40095431",
+   "name": "SC Genesee Pre-ECNL G2015/16 Blue"
+  },
+  {
    "club": "Pinckney Pirates Soccer Club",
    "id": "50040339",
    "name": "Pirates U11"
@@ -499,6 +504,11 @@
    "club": "Fowlerville",
    "id": "40066902",
    "name": "Fowlerville Gladiators Girls u11"
+  },
+  {
+   "club": "Liverpool FC-IA Michigan",
+   "id": "50011224",
+   "name": "C Pre ECNL G2015/16 Red"
   },
   {
    "club": "Eastside FC",
@@ -516,9 +526,9 @@
    "name": "United U11 Girls Green"
   },
   {
-   "club": "Liverpool FC-IA Michigan",
-   "id": "50011224",
-   "name": "C Pre ECNL G2015/16 Red"
+   "club": "Detroit City FC",
+   "id": "40050409",
+   "name": "DCFC Huron Valley 2015 Girls Rouge (U11)"
   },
   {
    "club": "St Clair Shores Reign FC Soccer Club",
@@ -526,19 +536,9 @@
    "name": "Reign FC U11 Girls"
   },
   {
-   "club": "Detroit City FC",
-   "id": "40050409",
-   "name": "DCFC Huron Valley 2015 Girls Rouge (U11)"
-  },
-  {
    "club": "Oxford SC",
    "id": "50040342",
    "name": "OSC 11u Gold"
-  },
-  {
-   "club": "Nationals",
-   "id": "40095431",
-   "name": "SC Genesee Pre-ECNL G2015/16 Blue"
   },
   {
    "club": "Nationals",
@@ -551,14 +551,19 @@
    "name": "Dansville U11 Girls"
   },
   {
+   "club": "Laingsburg Soccer Club",
+   "id": "40067182",
+   "name": "Laingsburg u11 Girls"
+  },
+  {
    "club": "TKO Premier SC",
    "id": "50040365",
    "name": "TKO Premier SC DA 2015/16G White"
   },
   {
-   "club": "Laingsburg Soccer Club",
-   "id": "40067182",
-   "name": "Laingsburg u11 Girls"
+   "club": "Blackhawks Sports Club",
+   "id": "50040346",
+   "name": "Blackhawks U11 Girls Silver"
   },
   {
    "club": "Michigan Jaguars",
@@ -566,9 +571,9 @@
    "name": "WB U11 Girls Green"
   },
   {
-   "club": "Blackhawks Sports Club",
-   "id": "50040346",
-   "name": "Blackhawks U11 Girls Silver"
+   "club": "Michigan Rangers FC",
+   "id": "50011226",
+   "name": "Pre-ECNL GU11"
   },
   {
    "club": "Traverse Bay Area YS",
@@ -586,11 +591,6 @@
    "name": "Bloomfield Select U11 5th Girls Purple"
   },
   {
-   "club": "Michigan Rangers FC",
-   "id": "50011226",
-   "name": "Pre-ECNL GU11"
-  },
-  {
    "club": "Royal Oak FC",
    "id": "50040348",
    "name": "Royal Oak FC U11 Girls Black"
@@ -606,19 +606,24 @@
    "name": "ENVY FC U11G"
   },
   {
-   "club": "Cap City Athletic 1847",
-   "id": "50021727",
-   "name": "Cap City 2015/16 Girls Grey DA1"
-  },
-  {
    "club": "Novi Parks SC",
    "id": "40067535",
    "name": "U11 Girls Lightning Blue"
   },
   {
+   "club": "Cap City Athletic 1847",
+   "id": "50021727",
+   "name": "Cap City 2015/16 Girls Grey DA1"
+  },
+  {
    "club": "Blackhawks Sports Club",
    "id": "50040345",
    "name": "Blackhawks U11 Girls Gold"
+  },
+  {
+   "club": "Liverpool FC-IA Michigan",
+   "id": "50011225",
+   "name": "C Pre ECNL G2015/16 Wht"
   },
   {
    "club": "Nationals",
@@ -629,11 +634,6 @@
    "club": "Michigan Stars Elite SC",
    "id": "40067917",
    "name": "MI Stars Oakland 2016/15G Blue"
-  },
-  {
-   "club": "Liverpool FC-IA Michigan",
-   "id": "50011225",
-   "name": "C Pre ECNL G2015/16 Wht"
   },
   {
    "club": "Michigan Stars Elite SC",
@@ -676,14 +676,14 @@
    "name": "Holly Alliance U11 Girls"
   },
   {
-   "club": "Petoskey YS",
-   "id": "50040366",
-   "name": "Whitecaps Navy U11"
-  },
-  {
    "club": "Royal Oak FC",
    "id": "50021733",
    "name": "Royal Oak FC U11 Girls White"
+  },
+  {
+   "club": "Petoskey YS",
+   "id": "50040366",
+   "name": "Whitecaps Navy U11"
   },
   {
    "club": "Michigan Development Academy",
@@ -1099,6 +1099,11 @@
    "club": "United Soccer Athletes",
    "id": "40177622",
    "name": "USA U11 Girls Blue"
+  },
+  {
+   "club": "Liverpool FC-IA Michigan",
+   "id": "50060893",
+   "name": "North Oakland 15/16 Girls PreECNL RL"
   }
  ]
 }

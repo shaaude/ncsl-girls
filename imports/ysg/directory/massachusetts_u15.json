@@ -1,14 +1,34 @@
 {
  "age": "GU15",
  "age_slug": "u15",
- "fetched_at": "2026-12-08T19:31:21.201722+00:00",
+ "fetched_at": "2026-12-16T03:10:36.915606+00:00",
  "state": "MA",
  "state_slug": "massachusetts",
  "teams": [
   {
+   "club": "Scorpions SC",
+   "id": "50010240",
+   "name": "ECNL G2011/12"
+  },
+  {
+   "club": "NEFC",
+   "id": "50010234",
+   "name": "GA 11/12 Red"
+  },
+  {
+   "club": "FC Stars",
+   "id": "50051476",
+   "name": "FC Stars White ECNL G2011/12"
+  },
+  {
    "club": "FC Stars",
    "id": "50010225",
    "name": "FC Stars White ECNL RL G2011/12"
+  },
+  {
+   "club": "Select",
+   "id": "50010232",
+   "name": "U15G NAL Navy"
   },
   {
    "club": "FC Stars",
@@ -16,14 +36,19 @@
    "name": "FC Stars New Hampshire ECNL RL G2011/12"
   },
   {
-   "club": "NEFC",
-   "id": "50010217",
-   "name": "NEFC Central U15G DPL"
+   "club": "New England Force",
+   "id": "50010228",
+   "name": "Aspire 11/12"
   },
   {
    "club": "Scorpions SC",
    "id": "50010223",
    "name": "South ECNL RL G2011/12"
+  },
+  {
+   "club": "NEFC",
+   "id": "50010217",
+   "name": "NEFC Central U15G DPL"
   },
   {
    "club": "New England Surf",
@@ -32,23 +57,13 @@
   },
   {
    "club": "FC Stars",
-   "id": "50058492",
-   "name": "FC Stars Acton GU15 Blue"
+   "id": "50010244",
+   "name": "FC Stars Blue ECNL RL G2011/12"
   },
   {
-   "club": "New England Surf",
-   "id": "50058491",
-   "name": "New England Surf GU15 State Royal"
-  },
-  {
-   "club": "New England Force",
-   "id": "50010228",
-   "name": "Aspire 11/12"
-  },
-  {
-   "club": "NEFC",
-   "id": "50058494",
-   "name": "NEFC N1 Girls 2011/2012 South (MA)"
+   "club": "Scorpions SC",
+   "id": "50010239",
+   "name": "ECNL RL G2011/12"
   },
   {
    "club": "FC Stars",
@@ -61,24 +76,34 @@
    "name": "Natick 7/8 A2"
   },
   {
+   "club": "New England Surf",
+   "id": "50058491",
+   "name": "New England Surf GU15 State Royal"
+  },
+  {
    "club": "New England Force",
    "id": "50010218",
    "name": "South Shore U15G DPL"
   },
   {
    "club": "FC Stars",
-   "id": "50010244",
-   "name": "FC Stars Blue ECNL RL G2011/12"
-  },
-  {
-   "club": "Select",
-   "id": "50010229",
-   "name": "North Shore U15G Pink"
+   "id": "50058492",
+   "name": "FC Stars Acton GU15 Blue"
   },
   {
    "club": "Scorpions SC",
    "id": "50058495",
    "name": "Girls U15 N1"
+  },
+  {
+   "club": "NEFC",
+   "id": "50058494",
+   "name": "NEFC N1 Girls 2011/2012 South (MA)"
+  },
+  {
+   "club": "Select",
+   "id": "50010229",
+   "name": "North Shore U15G Pink"
   },
   {
    "club": "FC Stars",
@@ -161,19 +186,9 @@
    "name": "FC Stars NAL GU15"
   },
   {
-   "club": "Select",
-   "id": "50010232",
-   "name": "U15G NAL Navy"
-  },
-  {
    "club": "NEFC",
    "id": "50010233",
    "name": "GA 11/12 Navy"
-  },
-  {
-   "club": "NEFC",
-   "id": "50010234",
-   "name": "GA 11/12 Red"
   },
   {
    "club": "Western United Pioneers FC",
@@ -194,16 +209,6 @@
    "club": "NEFC",
    "id": "50010238",
    "name": "Aspire 11/12"
-  },
-  {
-   "club": "Scorpions SC",
-   "id": "50010239",
-   "name": "ECNL RL G2011/12"
-  },
-  {
-   "club": "Scorpions SC",
-   "id": "50010240",
-   "name": "ECNL G2011/12"
   },
   {
    "club": "New England Surf",
@@ -247,11 +252,6 @@
   },
   {
    "club": "FC Stars",
-   "id": "50051476",
-   "name": "FC Stars White ECNL G2011/12"
-  },
-  {
-   "club": "FC Stars",
    "id": "50051477",
    "name": "FC Stars Blue ECNL G2011/12"
   },
@@ -284,6 +284,11 @@
    "club": "NEFC",
    "id": "40219601",
    "name": "NEFC North Shore Girls U15 Red"
+  },
+  {
+   "club": "FC Stars",
+   "id": "40226791",
+   "name": "FC Stars New Hampshire GU15 Blue"
   }
  ]
 }

@@ -1,10 +1,20 @@
 {
  "age": "GU17",
  "age_slug": "u17",
- "fetched_at": "2026-12-08T19:07:41.647124+00:00",
+ "fetched_at": "2026-12-16T02:47:06.751715+00:00",
  "state": "CT",
  "state_slug": "connecticut",
  "teams": [
+  {
+   "club": "FSA FC",
+   "id": "50005961",
+   "name": "FSA FC ECNL G2009/10"
+  },
+  {
+   "club": "FSA FC",
+   "id": "50005962",
+   "name": "ECNL RL G2009/10"
+  },
   {
    "club": "FC North",
    "id": "50005958",
@@ -27,7 +37,7 @@
   },
   {
    "club": "CT Rush",
-   "id": "40080354",
+   "id": "50060510",
    "name": "Vale Rush United ECNL RL G2009/10"
   },
   {
@@ -41,19 +51,9 @@
    "name": "Ajax Premier G2010"
   },
   {
-   "club": "FSA FC",
-   "id": "50005961",
-   "name": "ECNL G2009/10"
-  },
-  {
-   "club": "FSA FC",
-   "id": "50005962",
-   "name": "ECNL RL G2009/10"
-  },
-  {
    "club": "Connecticut FC",
    "id": "50035614",
-   "name": "United ECNL G2009/10"
+   "name": "Connecticut FC United ECNL G2009/10"
   },
   {
    "club": "Connecticut FC",
@@ -63,7 +63,7 @@
   {
    "club": "Connecticut FC",
    "id": "50058021",
-   "name": "Legacy ECNL RL G2009/10"
+   "name": "Connecticut FC Legacy ECNL RL G2009/10"
   },
   {
    "club": "Vale Rush United",
@@ -94,6 +94,11 @@
    "club": "CT Rush",
    "id": "40223598",
    "name": "CT Rush Vale East GU17"
+  },
+  {
+   "club": "Chelsea Piers SC",
+   "id": "40231989",
+   "name": "Milan"
   }
  ]
 }

@@ -1,13 +1,23 @@
 {
  "age": "GU13",
  "age_slug": "u13",
- "fetched_at": "2026-12-08T20:16:57.177921+00:00",
+ "fetched_at": "2026-12-16T03:56:07.164111+00:00",
  "state": "WA",
  "state_slug": "washington",
  "teams": [
   {
+   "club": "Washington Premier FC",
+   "id": "50019599",
+   "name": "Washington Premier ECNL G2013/14"
+  },
+  {
    "club": "Seattle Reign Academy",
    "id": "40070994",
+   "name": "GA 13/14"
+  },
+  {
+   "club": "Columbia Premier Soccer Club",
+   "id": "50030484",
    "name": "GA 13/14"
   },
   {
@@ -16,9 +26,9 @@
    "name": "G13-14 Pumas Ellensburg O\u2019Brion"
   },
   {
-   "club": "Columbia Premier Soccer Club",
-   "id": "50030484",
-   "name": "GA 13/14"
+   "club": "Eastside FC (WA)",
+   "id": "50019603",
+   "name": "Eastside FC ECNL G2013/14"
   },
   {
    "club": "Seattle Celtic",
@@ -26,14 +36,19 @@
    "name": "GA 13/14"
   },
   {
-   "club": "Washington Premier FC",
-   "id": "50019599",
-   "name": "Washington Premier ECNL G2013/14"
+   "club": "Crossfire Premier",
+   "id": "50019602",
+   "name": "XF ECNL G2013/14"
   },
   {
-   "club": "Eastside FC (WA)",
-   "id": "50019603",
-   "name": "Eastside FC ECNL G2013/14"
+   "club": "PacNW",
+   "id": "50019601",
+   "name": "SC ECNL G2013/14"
+  },
+  {
+   "club": "Seattle United",
+   "id": "50019600",
+   "name": "Seattle United ECNL G2013/14"
   },
   {
    "club": "Crossfire Premier",
@@ -56,9 +71,9 @@
    "name": "G2013/14 Larsen"
   },
   {
-   "club": "PacNW",
-   "id": "50019601",
-   "name": "SC ECNL G2013/14"
+   "club": "Sozo FC",
+   "id": "40019860",
+   "name": "Sozo FC Gold GU13"
   },
   {
    "club": "TC United",
@@ -66,24 +81,9 @@
    "name": "TC G2013-14 White (U13)"
   },
   {
-   "club": "Sozo FC",
-   "id": "40019860",
-   "name": "Sozo FC Gold GU13"
-  },
-  {
    "club": "Washington East Surf Soccer Club",
    "id": "50030485",
    "name": "GA 13/14"
-  },
-  {
-   "club": "Crossfire Premier",
-   "id": "50019602",
-   "name": "XF ECNL G2013/14"
-  },
-  {
-   "club": "Crossfire Select",
-   "id": "40204997",
-   "name": "Crossfire Select GU13 A"
   },
   {
    "club": "North Whidbey SC",
@@ -96,9 +96,19 @@
    "name": "South Whidbey Riptide GU13"
   },
   {
+   "club": "Crossfire Select",
+   "id": "40204997",
+   "name": "Crossfire Select GU13 A"
+  },
+  {
    "club": "Club America Nido Aguila",
    "id": "40047805",
    "name": "Tri-Cities G13/14"
+  },
+  {
+   "club": "Spokane Shadow",
+   "id": "50058212",
+   "name": "GA 13/14"
   },
   {
    "club": "Seattle Celtic",
@@ -116,29 +126,14 @@
    "name": "N1 G2013/14 Elite (WA)"
   },
   {
-   "club": "Three Rivers Soccer Club",
-   "id": "40092845",
-   "name": "3RSC ECNL RL G2013/14"
-  },
-  {
-   "club": "Spokane Shadow",
-   "id": "50058212",
-   "name": "GA 13/14"
-  },
-  {
-   "club": "Seattle United",
-   "id": "50019600",
-   "name": "Seattle United ECNL G2013/14"
-  },
-  {
    "club": "Lake Chelan FC",
    "id": "40047690",
    "name": "Lake Chelan FC G2013/14"
   },
   {
-   "club": "Kitsap Alliance FC",
-   "id": "50049536",
-   "name": "N1 G2013/14 Blue (WA)"
+   "club": "Three Rivers Soccer Club",
+   "id": "40092845",
+   "name": "3RSC ECNL RL G2013/14"
   },
   {
    "club": "Seattle United",
@@ -146,9 +141,9 @@
    "name": "ECNL RL G2013/14"
   },
   {
-   "club": "Seattle Celtic",
-   "id": "50019594",
-   "name": "Aspire 13/14"
+   "club": "Kitsap Alliance FC",
+   "id": "50049536",
+   "name": "N1 G2013/14 Blue (WA)"
   },
   {
    "club": "Washington Premier FC",
@@ -156,9 +151,14 @@
    "name": "Washington Premier ECNL RL G2013/14"
   },
   {
-   "club": "Albion SC Washington",
-   "id": "50019598",
+   "club": "Seattle Celtic",
+   "id": "50019594",
    "name": "Aspire 13/14"
+  },
+  {
+   "club": "NPSA",
+   "id": "40070579",
+   "name": "WW SURF GA 13/14"
   },
   {
    "club": "HSA Select",
@@ -166,9 +166,19 @@
    "name": "HSA Select GU13 Shelland"
   },
   {
+   "club": "Albion SC Washington",
+   "id": "50019598",
+   "name": "Aspire 13/14"
+  },
+  {
    "club": "Washington East Surf Soccer Club",
    "id": "50019592",
    "name": "ASPIRE 13/14 CB"
+  },
+  {
+   "club": "Norpoint FC",
+   "id": "40205284",
+   "name": "U13G (Blanco)"
   },
   {
    "club": "Columbia Premier Soccer Club",
@@ -181,19 +191,14 @@
    "name": "SK United G13-14-15 (GU13)"
   },
   {
-   "club": "NPSA",
-   "id": "40070579",
-   "name": "WW SURF GA 13/14"
-  },
-  {
    "club": "Albion SC Washington",
    "id": "50030483",
    "name": "Albion SC WA G13-14 Premier (U13)"
   },
   {
-   "club": "Norpoint FC",
-   "id": "40205284",
-   "name": "U13G (Blanco)"
+   "club": "Albion SC Washington",
+   "id": "40021274",
+   "name": "Albion SC WA N1 G13/14 Elite (WA)"
   },
   {
    "club": "Snohomish United",
@@ -201,9 +206,9 @@
    "name": "SN G13-14 Dear"
   },
   {
-   "club": "Albion SC Washington",
-   "id": "40021274",
-   "name": "Albion SC WA N1 G13/14 Elite (WA)"
+   "club": "Pacific FC Washington",
+   "id": "40121825",
+   "name": "Pacific FC 14G Lightning"
   },
   {
    "club": "Harbor FC",
@@ -214,16 +219,6 @@
    "club": "Stanwood Spartan FC",
    "id": "40205199",
    "name": "Stanwood Spartan FC Spartan FC GU13"
-  },
-  {
-   "club": "PacNW",
-   "id": "40092847",
-   "name": "SC ECNL RL G2013/14"
-  },
-  {
-   "club": "Pacific FC Washington",
-   "id": "40121825",
-   "name": "Pacific FC 14G Lightning"
   },
   {
    "club": "Washington Rush",
@@ -241,6 +236,11 @@
    "name": "TC United N1 G2013-14 Navy (WA)"
   },
   {
+   "club": "PacNW",
+   "id": "40092847",
+   "name": "SC ECNL RL G2013/14"
+  },
+  {
    "club": "Chuckanut Tide FC",
    "id": "50030479",
    "name": "Chuckanut Tide G13-14 Green"
@@ -249,6 +249,11 @@
    "club": "Seattle Reign Academy",
    "id": "50019595",
    "name": "Aspire 13/14"
+  },
+  {
+   "club": "Whatcom FC Rangers",
+   "id": "50030486",
+   "name": "Whatcom FC Rangers ECNL RL G2013/14"
   },
   {
    "club": "Sparta Tacoma",
@@ -261,9 +266,9 @@
    "name": "Pacific FC N1 G2013/14 Cyclones (OR)"
   },
   {
-   "club": "Whatcom FC Rangers",
-   "id": "50030486",
-   "name": "Whatcom FC Rangers ECNL RL G2013/14"
+   "club": "Blackhills FC",
+   "id": "40019855",
+   "name": "Blackhills FC GU13 Black"
   },
   {
    "club": "Washington East Surf Soccer Club",
@@ -271,29 +276,19 @@
    "name": "RIVER VALLEY G13-14 BLACK"
   },
   {
-   "club": "Crossfire Select",
-   "id": "40204979",
-   "name": "Crossfire Select GU13 B"
-  },
-  {
    "club": "West Sound Soccer Academy",
    "id": "40047696",
    "name": "WSSA G2013-2014"
   },
   {
+   "club": "Crossfire Select",
+   "id": "40204979",
+   "name": "Crossfire Select GU13 B"
+  },
+  {
    "club": "Seattle United",
    "id": "40204924",
    "name": "Seattle United SH G13 Blue"
-  },
-  {
-   "club": "Northshore Select Club",
-   "id": "50049552",
-   "name": "NSC GU13B"
-  },
-  {
-   "club": "Cascade Foothills Soccer Club",
-   "id": "40205208",
-   "name": "CFSC GU13 Myers"
   },
   {
    "club": "Central Washington Sounders",
@@ -306,14 +301,19 @@
    "name": "FC Edmonds G2013/14 - Havoc (WA)"
   },
   {
+   "club": "Cascade Foothills Soccer Club",
+   "id": "40205208",
+   "name": "CFSC GU13 Myers"
+  },
+  {
    "club": "Washington East Surf Soccer Club",
    "id": "50049543",
    "name": "G13-14 PREMIER"
   },
   {
-   "club": "Blackhills FC",
-   "id": "40019855",
-   "name": "Blackhills FC GU13 Black"
+   "club": "Central Washington Sounders",
+   "id": "40092880",
+   "name": "ECNL RL G2013/14"
   },
   {
    "club": "Seattle United",
@@ -321,9 +321,9 @@
    "name": "Seattle United South G13 Blue"
   },
   {
-   "club": "Snohomish United",
-   "id": "50019606",
-   "name": "ECNL RL G2013/14"
+   "club": "Northshore Select Club",
+   "id": "50049552",
+   "name": "NSC GU13B"
   },
   {
    "club": "Wenatchee FA",
@@ -341,14 +341,14 @@
    "name": "G2013-14 - Jensen"
   },
   {
+   "club": "Snohomish United",
+   "id": "50019606",
+   "name": "ECNL RL G2013/14"
+  },
+  {
    "club": "Lake Washington Premier Football Club",
    "id": "50049546",
    "name": "LWPFC White Viperfish G13/14"
-  },
-  {
-   "club": "Central Washington Sounders",
-   "id": "40092880",
-   "name": "ECNL RL G2013/14"
   },
   {
    "club": "North Kitsap Soccer Club",
@@ -359,11 +359,6 @@
    "club": "Spokane Shadow",
    "id": "50019596",
    "name": "Aspire 13/14"
-  },
-  {
-   "club": "Cascade FC",
-   "id": "40019891",
-   "name": "Cascade FC N1 G2013/14 Green"
   },
   {
    "club": "Seattle United",
@@ -386,19 +381,14 @@
    "name": "Aspire 13/14"
   },
   {
+   "club": "Cascade FC",
+   "id": "40019891",
+   "name": "Cascade FC N1 G2013/14 Green"
+  },
+  {
    "club": "NCW United FC",
    "id": "40047665",
    "name": "G13-14 Balauro"
-  },
-  {
-   "club": "Washington Premier FC",
-   "id": "40205123",
-   "name": "WPFC WU South G13 (Nelson)--U13"
-  },
-  {
-   "club": "Issaquah FC",
-   "id": "40205233",
-   "name": "IFC GU13 Select/Jarpa"
   },
   {
    "club": "Eastside FC (WA)",
@@ -406,9 +396,24 @@
    "name": "Eastside FC ECNL RL G2013/14"
   },
   {
+   "club": "Tracyton SC",
+   "id": "50054760",
+   "name": "Tracyton SC GU13 Orange"
+  },
+  {
+   "club": "Washington Premier FC",
+   "id": "40205123",
+   "name": "WPFC WU South G13 (Nelson)--U13"
+  },
+  {
    "club": "Mukilteo Youth SC",
    "id": "50030481",
    "name": "Mukilteo FC G13/14 Navy - ReignStorm"
+  },
+  {
+   "club": "Issaquah FC",
+   "id": "40205233",
+   "name": "IFC GU13 Select/Jarpa"
   },
   {
    "club": "Dragons FC",
@@ -421,24 +426,14 @@
    "name": "Columbia Premier SC 13G Black 2"
   },
   {
-   "club": "Tracyton SC",
-   "id": "50054760",
-   "name": "Tracyton SC GU13 Orange"
-  },
-  {
    "club": "NPSA",
    "id": "40047658",
    "name": "WW SURF G13-15 PREMIER NORTH A"
   },
   {
-   "club": "Granite Falls YSC",
-   "id": "50049544",
-   "name": "Granite FC G13/14"
-  },
-  {
-   "club": "PacNW",
-   "id": "40019833",
-   "name": "PacNW SC N1 G2013/14 Maroon (WA)"
+   "club": "Washington Premier FC",
+   "id": "40019870",
+   "name": "Washington Premier G13/14 Black"
   },
   {
    "club": "Spokane Shadow",
@@ -446,9 +441,14 @@
    "name": "Spokane Shadow G13/14 Navy"
   },
   {
-   "club": "Washington Premier FC",
-   "id": "40019870",
-   "name": "Washington Premier G13/14 Black"
+   "club": "PacNW",
+   "id": "40019833",
+   "name": "PacNW SC N1 G2013/14 Maroon (WA)"
+  },
+  {
+   "club": "Granite Falls YSC",
+   "id": "50049544",
+   "name": "Granite FC G13/14"
   },
   {
    "club": "Mukilteo Youth SC",
@@ -471,19 +471,19 @@
    "name": "ECFC F13/14 Green (GU13G)"
   },
   {
-   "club": "Emerald City FC",
-   "id": "40047818",
-   "name": "ECFC F13/14 White (GU13W)"
-  },
-  {
    "club": "Spokane Shadow",
    "id": "40047868",
    "name": "Basin Sounders G2013/14 Deras 26-27"
   },
   {
-   "club": "Northshore Select Club",
-   "id": "40205038",
-   "name": "NSC GU13C"
+   "club": "Emerald City FC",
+   "id": "40047818",
+   "name": "ECFC F13/14 White (GU13W)"
+  },
+  {
+   "club": "Washington East Surf Soccer Club",
+   "id": "50049542",
+   "name": "G13-14 WHITE"
   },
   {
    "club": "Stanwood Camano Youth Soccer Club",
@@ -491,9 +491,9 @@
    "name": "SCYSC G13-15-GREATHOUSE"
   },
   {
-   "club": "Washington East Surf Soccer Club",
-   "id": "50049542",
-   "name": "G13-14 WHITE"
+   "club": "Northshore Select Club",
+   "id": "40205038",
+   "name": "NSC GU13C"
   },
   {
    "club": "90+ Project SC",
@@ -521,14 +521,14 @@
    "name": "ASPIRE 13/14"
   },
   {
-   "club": "Northwest United FC",
-   "id": "40092885",
-   "name": "Northwest United ECNL RL G2013/14"
-  },
-  {
    "club": "University Place Soccer Club",
    "id": "40205057",
    "name": "UPSC Valkyries Select"
+  },
+  {
+   "club": "Northwest United FC",
+   "id": "40092885",
+   "name": "Northwest United ECNL RL G2013/14"
   },
   {
    "club": "NPSA",

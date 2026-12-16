@@ -1,7 +1,7 @@
 {
  "age": "GU14",
  "age_slug": "u14",
- "fetched_at": "2026-12-08T18:50:41.255313+00:00",
+ "fetched_at": "2026-12-16T02:30:06.738802+00:00",
  "state": "VA",
  "state_slug": "virginia",
  "teams": [
@@ -16,14 +16,14 @@
    "name": "GA 12/13 (U14)"
   },
   {
-   "club": "Arlington Soccer Association",
-   "id": "50030233",
-   "name": "Arlington Soccer Association ECNL G2012/13"
-  },
-  {
    "club": "Virginia Revolution SC",
    "id": "50019184",
    "name": "GA 12/13"
+  },
+  {
+   "club": "Arlington Soccer Association",
+   "id": "50030233",
+   "name": "Arlington Soccer Association ECNL G2012/13"
   },
   {
    "club": "Richmond United",
@@ -51,24 +51,24 @@
    "name": "Beach FC ECNL G2012/13"
   },
   {
-   "club": "McLean YS",
-   "id": "50019180",
-   "name": "GA 12/13"
-  },
-  {
    "club": "Alexandria SA",
    "id": "50019182",
    "name": "GA 12/13"
   },
   {
-   "club": "Virginia Reign",
-   "id": "50030232",
-   "name": "ECNL RL Girls 2012/2013 Elite"
+   "club": "McLean YS",
+   "id": "50019180",
+   "name": "GA 12/13"
   },
   {
    "club": "Richmond United",
    "id": "50019191",
    "name": "Richmond United ECNL RL G2012/13 Blue"
+  },
+  {
+   "club": "Virginia Reign",
+   "id": "50030232",
+   "name": "ECNL RL Girls 2012/2013 Elite"
   },
   {
    "club": "Great Falls Reston SC - Travel",
@@ -91,6 +91,11 @@
    "name": "ECNL RL G2012/13"
   },
   {
+   "club": "Loudoun Soccer Club",
+   "id": "50019181",
+   "name": "GA 12/13 (U14)"
+  },
+  {
    "club": "Arlington Soccer Association",
    "id": "50019193",
    "name": "Arlington Soccer Association ECNL RL G2012/13"
@@ -111,11 +116,6 @@
    "name": "ECNL RL G2012/13 Blue"
   },
   {
-   "club": "Loudoun Soccer Club",
-   "id": "50019181",
-   "name": "GA 12/13 (U14)"
-  },
-  {
    "club": "Vienna Youth Soccer",
    "id": "50030218",
    "name": "VYS ECNL RL G2012/13 Phoenix"
@@ -126,23 +126,28 @@
    "name": "VSA ECNL RL G2012/13"
   },
   {
-   "club": "Richmond United",
-   "id": "50019157",
-   "name": "Richmond United ECNL RL G2012/13 Orange"
-  },
-  {
    "club": "Virginia Reign",
    "id": "40093326",
    "name": "VA Reign FC ECNL RL G2012/13"
   },
   {
-   "club": "FC Richmond",
-   "id": "50019168",
-   "name": "Aspire 12/13"
+   "club": "Richmond United",
+   "id": "50019157",
+   "name": "Richmond United ECNL RL G2012/13 Orange"
   },
   {
    "club": "Springfield SYC Soccer",
    "id": "50019185",
+   "name": "Aspire 12/13"
+  },
+  {
+   "club": "Virginia Revolution SC",
+   "id": "50030231",
+   "name": "Aspire 12/13"
+  },
+  {
+   "club": "FC Richmond",
+   "id": "50019168",
    "name": "Aspire 12/13"
   },
   {
@@ -156,19 +161,14 @@
    "name": "ECNL RL G2012/13"
   },
   {
-   "club": "Sterling Youth Soccer Assoc - Travel",
-   "id": "40104890",
-   "name": "STER REIGN U14 Academy II"
-  },
-  {
    "club": "Braddock Road Youth Club",
    "id": "50019192",
    "name": "BRYC Academy ECNL RL G2012/13"
   },
   {
-   "club": "Northern Piedmont Sports Club - Travel",
-   "id": "40104118",
-   "name": "NPSC United 2012 Girls"
+   "club": "Sterling Youth Soccer Assoc - Travel",
+   "id": "40104890",
+   "name": "STER REIGN U14 Academy II"
   },
   {
    "club": "Annandale Boys & Girls",
@@ -176,9 +176,9 @@
    "name": "ABGC U14 Girls Red"
   },
   {
-   "club": "Virginia Revolution SC",
-   "id": "50030231",
-   "name": "Aspire 12/13"
+   "club": "Northern Piedmont Sports Club - Travel",
+   "id": "40104118",
+   "name": "NPSC United 2012 Girls"
   },
   {
    "club": "Old Dominion Football Club - Travel",
@@ -211,14 +211,14 @@
    "name": "PW Courage NCSL Red G2012/13"
   },
   {
-   "club": "Prince William Soccer Inc",
-   "id": "50019158",
-   "name": "Prince William Courage RL G2012/13"
-  },
-  {
    "club": "Richmond United",
    "id": "50019189",
    "name": "Richmond United ECNL RL G2012/13 Red"
+  },
+  {
+   "club": "Prince William Soccer Inc",
+   "id": "50019158",
+   "name": "Prince William Courage RL G2012/13"
   },
   {
    "club": "Beach FC",
@@ -251,14 +251,14 @@
    "name": "VISTA Warriors U14G"
   },
   {
+   "club": "Stafford Soccer",
+   "id": "40093376",
+   "name": "Stafford Revolution ECNL RL G2012/13"
+  },
+  {
    "club": "Beach FC",
    "id": "50056077",
    "name": "Beach FC G2012/13 Longoria Dragons"
-  },
-  {
-   "club": "Fury FC (Powhatan SA)",
-   "id": "50019166",
-   "name": "Fury FC N1 G2012/13 (VA)"
   },
   {
    "club": "Chesapeake United SC",
@@ -266,9 +266,9 @@
    "name": "CUSC N1 G2012/13 ELITE (VA)"
   },
   {
-   "club": "Stafford Soccer",
-   "id": "40093376",
-   "name": "Stafford Revolution ECNL RL G2012/13"
+   "club": "Fury FC (Powhatan SA)",
+   "id": "50019166",
+   "name": "Fury FC N1 G2012/13 (VA)"
   },
   {
    "club": "Soccer Organization Charlottesville Area",
@@ -336,19 +336,24 @@
    "name": "Herndon N1 G2012/13 (VA)"
   },
   {
-   "club": "Sterling Soccer Club",
-   "id": "50049058",
-   "name": "Sterling U14 Reign Academy 2"
-  },
-  {
    "club": "Springfield SYC Soccer",
    "id": "50049044",
    "name": "SYC U14G Blue"
   },
   {
+   "club": "Sterling Soccer Club",
+   "id": "50049058",
+   "name": "Sterling U14 Reign Academy 2"
+  },
+  {
    "club": "Villarreal Virginia Academy",
    "id": "40103979",
    "name": "Villarreal VA Azul G2012/13"
+  },
+  {
+   "club": "Beach FC",
+   "id": "50019156",
+   "name": "(VA) ECNL RL G2012/13"
   },
   {
    "club": "Old Dominion Soccer Club (ODSC)",
@@ -359,11 +364,6 @@
    "club": "Northern Piedmont Sports Club",
    "id": "50030222",
    "name": "NPSC United 2012 Girls Black"
-  },
-  {
-   "club": "Beach FC",
-   "id": "50019156",
-   "name": "(VA) ECNL RL G2012/13"
   },
   {
    "club": "Richmond United",
@@ -401,14 +401,14 @@
    "name": "ARL 2012/13G Blue (U14)"
   },
   {
-   "club": "Blue Ridge United",
-   "id": "40104063",
-   "name": "BRU U14G Blue"
-  },
-  {
    "club": "Northern Virginia Alliance",
    "id": "50030229",
    "name": "Aspire 12/13"
+  },
+  {
+   "club": "Blue Ridge United",
+   "id": "40104063",
+   "name": "BRU U14G Blue"
   },
   {
    "club": "Arlington Soccer Association",
@@ -416,14 +416,14 @@
    "name": "Arlington SA 2012/13G Blue (U14)"
   },
   {
-   "club": "Suffolk FC",
-   "id": "40068369",
-   "name": "U14G Suffolk FC Scorpions"
-  },
-  {
    "club": "Loudoun Soccer Club",
    "id": "50019177",
    "name": "Aspire 12/13"
+  },
+  {
+   "club": "Suffolk FC",
+   "id": "40068369",
+   "name": "U14G Suffolk FC Scorpions"
   },
   {
    "club": "Gunston SC",
@@ -451,11 +451,6 @@
    "name": "ALEX 2012-13 Girls White"
   },
   {
-   "club": "Virginia United FC",
-   "id": "50030220",
-   "name": "VA United ECNL-RL G2012/13"
-  },
-  {
    "club": "Braddock Road Youth Club",
    "id": "50030217",
    "name": "BRYC Academy G2012/13 NCSL"
@@ -474,6 +469,11 @@
    "club": "VA Indpt Soccer Team Assoc - Travel",
    "id": "40104510",
    "name": "VISTA HL92 Soccer Academy U14G Pink"
+  },
+  {
+   "club": "Virginia United FC",
+   "id": "50030220",
+   "name": "VA United ECNL-RL G2012/13"
   },
   {
    "club": "Christiansburg SC",
@@ -516,14 +516,14 @@
    "name": "Villarreal VA PSA Diamonds G2012/13"
   },
   {
-   "club": "Soccer Organization Charlottesville Area",
-   "id": "50049051",
-   "name": "SOCA VCSL G2012/13 White"
-  },
-  {
    "club": "Braddock Road Youth Club - Travel",
    "id": "40103962",
    "name": "BRYC Academy G2012/13 Blue"
+  },
+  {
+   "club": "Soccer Organization Charlottesville Area",
+   "id": "50049051",
+   "name": "SOCA VCSL G2012/13 White"
   },
   {
    "club": "Lee-Mt. Vernon Sports Club",
@@ -531,14 +531,14 @@
    "name": "LMVSC ECNL RL G2012/13"
   },
   {
-   "club": "Great Falls Reston Soccer Club",
-   "id": "50049043",
-   "name": "GFR U14G White"
-  },
-  {
    "club": "Virginia Valor FC",
    "id": "50019188",
    "name": "Virginia Valor FC ECNL RL G2012/13"
+  },
+  {
+   "club": "Great Falls Reston Soccer Club",
+   "id": "50049043",
+   "name": "GFR U14G White"
   },
   {
    "club": "Charlottesville Alliance Sports Club",
@@ -561,14 +561,14 @@
    "name": "VA Rush PL G2013/14 Rush (VA)"
   },
   {
-   "club": "Virginia Reign",
-   "id": "50049052",
-   "name": "Va Reign FC TASL 2012-2013 Black"
-  },
-  {
    "club": "Fairfax Police Youth Club - Travel",
    "id": "40104621",
    "name": "FPYC Lightning 12/13"
+  },
+  {
+   "club": "Virginia Reign",
+   "id": "50049052",
+   "name": "Va Reign FC TASL 2012-2013 Black"
   },
   {
    "club": "Orange Soccer Association",
@@ -601,14 +601,14 @@
    "name": "Baystars FC TASL G2012/13 Stingrays"
   },
   {
-   "club": "Richmond United",
-   "id": "50019170",
-   "name": "RU ORANGE PL G2012/13 PREMIER (VA)"
-  },
-  {
    "club": "Virginia Valor FC",
    "id": "40104088",
    "name": "VALR G2012/13 Gold"
+  },
+  {
+   "club": "Richmond United",
+   "id": "50019170",
+   "name": "RU ORANGE PL G2012/13 PREMIER (VA)"
   },
   {
    "club": "Dynamo Soccer Club",

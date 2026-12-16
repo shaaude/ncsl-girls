@@ -1,7 +1,7 @@
 {
  "age": "GU9",
  "age_slug": "u9",
- "fetched_at": "2026-12-08T19:10:01.852820+00:00",
+ "fetched_at": "2026-12-16T02:49:26.796700+00:00",
  "state": "FL",
  "state_slug": "florida",
  "teams": [
@@ -51,6 +51,11 @@
    "name": "SWFL WFPL G2017/18 PRE RL"
   },
   {
+   "club": "FC Sarasota Inc",
+   "id": "50050912",
+   "name": "FCS WFPL G2017/18 Premier U9"
+  },
+  {
    "club": "Miami Stars Soccer",
    "id": "40056373",
    "name": "HOMESTEAD LIONS U9 GIRLS (A)"
@@ -59,11 +64,6 @@
    "club": "FC Tampa Rangers",
    "id": "50050915",
    "name": "WFPL G2017/18 Lady Rangers"
-  },
-  {
-   "club": "FC Sarasota Inc",
-   "id": "50050912",
-   "name": "FCS WFPL G2017/18 Premier U9"
   },
   {
    "club": "United Soccer Alliance",
@@ -76,19 +76,14 @@
    "name": "South Orlando United 2017/2018 G Black"
   },
   {
-   "club": "Cape Coral Soccer",
-   "id": "50007850",
-   "name": "CCSA Cyclones 26/27 (2017/U09G) Black"
-  },
-  {
    "club": "Florida Kraze Krush",
    "id": "50036694",
    "name": "CFPL G2017/18 White"
   },
   {
-   "club": "Strikers Miami FC",
-   "id": "50007868",
-   "name": "Strikers Miami FC SEFPL G2017/18"
+   "club": "Cape Coral Soccer",
+   "id": "50007850",
+   "name": "CCSA Cyclones 26/27 (2017/U09G) Black"
   },
   {
    "club": "Fort Lauderdale Select FC",
@@ -96,9 +91,9 @@
    "name": "Fort Lauderdale FC 17/18 Girls Blue"
   },
   {
-   "club": "Palm Beach Kicks",
-   "id": "50027103",
-   "name": "PBG G17/18 FGL DEV 2"
+   "club": "Strikers Miami FC",
+   "id": "50007868",
+   "name": "Strikers Miami FC SEFPL G2017/18"
   },
   {
    "club": "Sporting SA",
@@ -106,14 +101,9 @@
    "name": "JAX NFPL G2017/18 ECNL DEV 2"
   },
   {
-   "club": "Tampa Dynamo FC",
-   "id": "50050907",
-   "name": "WFPL G2017/18 Red U9"
-  },
-  {
-   "club": "Weston Select Soccer Club",
-   "id": "50036684",
-   "name": "SEFPL G 2017/18 Morgan"
+   "club": "Palm Beach Kicks",
+   "id": "50027103",
+   "name": "PBG G17/18 FGL DEV 2"
   },
   {
    "club": "Rise FC",
@@ -121,9 +111,9 @@
    "name": "Rise FC U9 Girls"
   },
   {
-   "club": "Florida Celtic",
-   "id": "50027101",
-   "name": "WFPL G2017/18 Academy"
+   "club": "Weston Select Soccer Club",
+   "id": "50036684",
+   "name": "SEFPL G 2017/18 Morgan"
   },
   {
    "club": "Florida Premier FC",
@@ -131,9 +121,9 @@
    "name": "HPFC WFPL G2017/18 REGIONAL"
   },
   {
-   "club": "Pinecrest Premier Soccer",
-   "id": "50007854",
-   "name": "17/18 Girls White"
+   "club": "Tampa Dynamo FC",
+   "id": "50050907",
+   "name": "WFPL G2017/18 Red U9"
   },
   {
    "club": "North Manatee Soccer",
@@ -141,49 +131,14 @@
    "name": "Mutiny SC WFPL G17/18 Red U9"
   },
   {
-   "club": "North Port Fusion FC",
-   "id": "50050917",
-   "name": "Fusion G2017/18"
+   "club": "Pinecrest Premier Soccer",
+   "id": "50007854",
+   "name": "17/18 Girls White"
   },
   {
-   "club": "Ormond Beach Soccer Club",
-   "id": "50036695",
-   "name": "OBSC CFPL G2017/18 Red"
-  },
-  {
-   "club": "Florida Premier FC",
-   "id": "50036692",
-   "name": "LPFC LAKELAND WFPL G2017/18 ELITE"
-  },
-  {
-   "club": "LASE INC",
-   "id": "50007855",
-   "name": "LASE LIONESS U9"
-  },
-  {
-   "club": "Clay County SC United Soccer Alliance",
-   "id": "50036705",
-   "name": "U9 USA PRE DPL GIRLS"
-  },
-  {
-   "club": "Athletic Club Florida",
-   "id": "50055108",
-   "name": "AC Florida SEFPL G2017/18"
-  },
-  {
-   "club": "Jacksonville FC",
-   "id": "50036699",
-   "name": "JFC NFPL G2017/18 Storm Blue"
-  },
-  {
-   "club": "Jupiter United Soccer",
-   "id": "50027102",
-   "name": "Jupiter United U9 Girls"
-  },
-  {
-   "club": "FC Tampa Rangers",
-   "id": "50050916",
-   "name": "WFPL G2017/18 Lady Rangers Dev 1"
+   "club": "Florida Celtic",
+   "id": "50027101",
+   "name": "WFPL G2017/18 Academy"
   },
   {
    "club": "Kings Hammer Swan City Soccer Club",
@@ -191,9 +146,44 @@
    "name": "KH Elite Swan City GU9 Blue"
   },
   {
+   "club": "North Port Fusion FC",
+   "id": "50050917",
+   "name": "Fusion G2017/18"
+  },
+  {
+   "club": "Athletic Club Florida",
+   "id": "50055108",
+   "name": "AC Florida SEFPL G2017/18"
+  },
+  {
+   "club": "Ormond Beach Soccer Club",
+   "id": "50036695",
+   "name": "OBSC CFPL G2017/18 Red"
+  },
+  {
+   "club": "LASE INC",
+   "id": "50007855",
+   "name": "LASE LIONESS U9"
+  },
+  {
+   "club": "FC Tampa Rangers",
+   "id": "50050916",
+   "name": "WFPL G2017/18 Lady Rangers Dev 1"
+  },
+  {
+   "club": "Clay County SC United Soccer Alliance",
+   "id": "50036705",
+   "name": "U9 USA PRE DPL GIRLS"
+  },
+  {
    "club": "Florida Premier FC",
-   "id": "50007865",
-   "name": "FPFC WFPL G2017/18 WC ELITE"
+   "id": "50036692",
+   "name": "LPFC LAKELAND WFPL G2017/18 ELITE"
+  },
+  {
+   "club": "Jacksonville FC",
+   "id": "50036699",
+   "name": "JFC NFPL G2017/18 Storm Blue"
   },
   {
    "club": "Tampa Bay United",
@@ -201,39 +191,9 @@
    "name": "TBU WFPL G2017/18 North Red JA"
   },
   {
-   "club": "Cape Coral Soccer",
-   "id": "50007870",
-   "name": "CCSA Cyclones 26/27 (2017/U09G) Blue"
-  },
-  {
-   "club": "Space Coast United",
-   "id": "50023601",
-   "name": "SCU CFPL G2017/18 Red"
-  },
-  {
-   "club": "Davie United SC",
-   "id": "50036679",
-   "name": "SEFPL G2017/18 Blue"
-  },
-  {
-   "club": "Ancient City SC",
-   "id": "50036703",
-   "name": "ACSC NFPL G2017/18 Red"
-  },
-  {
-   "club": "Florida Premier FC",
-   "id": "50007859",
-   "name": "FHPFC Fishhawk WFPL G2017/18/19 Blue"
-  },
-  {
-   "club": "IdeaSport Soccer Academy",
-   "id": "50023602",
-   "name": "IdeaSport U9 G Elite"
-  },
-  {
-   "club": "DME Academy Sarasota",
-   "id": "50050911",
-   "name": "DME WFPL U9G Black"
+   "club": "Springs Soccer Club",
+   "id": "50036682",
+   "name": "SSC SEFPL 2018G ELITE"
   },
   {
    "club": "South Miami United FC",
@@ -241,9 +201,49 @@
    "name": "U9G 2017/18 White"
   },
   {
-   "club": "Springs Soccer Club",
-   "id": "50036682",
-   "name": "SSC SEFPL 2018G ELITE"
+   "club": "Cape Coral Soccer",
+   "id": "50007870",
+   "name": "CCSA Cyclones 26/27 (2017/U09G) Blue"
+  },
+  {
+   "club": "Davie United SC",
+   "id": "50036679",
+   "name": "SEFPL G2017/18 Blue"
+  },
+  {
+   "club": "Space Coast United",
+   "id": "50023601",
+   "name": "SCU CFPL G2017/18 Red"
+  },
+  {
+   "club": "Florida Premier FC",
+   "id": "50007865",
+   "name": "FPFC WFPL G2017/18 WC ELITE"
+  },
+  {
+   "club": "IdeaSport Soccer Academy",
+   "id": "50023602",
+   "name": "IdeaSport U9 G Elite"
+  },
+  {
+   "club": "Jupiter United Soccer",
+   "id": "50027102",
+   "name": "Jupiter United U9 Girls"
+  },
+  {
+   "club": "Florida Premier FC",
+   "id": "50007859",
+   "name": "FHPFC Fishhawk WFPL G2017/18/19 Blue"
+  },
+  {
+   "club": "Ancient City SC",
+   "id": "50036703",
+   "name": "ACSC NFPL G2017/18 Red"
+  },
+  {
+   "club": "DME Academy Sarasota",
+   "id": "50050911",
+   "name": "DME WFPL U9G Black"
   },
   {
    "club": "Parkland Soccer Club",
@@ -251,9 +251,24 @@
    "name": "SEFPL G2017/18 FPE"
   },
   {
+   "club": "FC Sarasota Inc",
+   "id": "50050913",
+   "name": "FCS WFPL G2017/18 Select U9"
+  },
+  {
+   "club": "Athletic Club Florida",
+   "id": "40056400",
+   "name": "AC Florida Miami Academy GU9"
+  },
+  {
    "club": "Seminole United",
    "id": "50007858",
    "name": "U9 Pre-ECNL 17/18"
+  },
+  {
+   "club": "Florida Premier FC",
+   "id": "50036687",
+   "name": "SWFL WFPL G2017/18 BLACK"
   },
   {
    "club": "SABR - Team Boca",
@@ -261,19 +276,14 @@
    "name": "SEFPL G2017/18 Navy"
   },
   {
-   "club": "FC Sarasota Inc",
-   "id": "50050913",
-   "name": "FCS WFPL G2017/18 Select U9"
-  },
-  {
-   "club": "Fort Lauderdale Select FC",
-   "id": "40056338",
-   "name": "Fort Lauderdale FC 17/18 Girls White"
-  },
-  {
    "club": "Springs Soccer Club",
    "id": "40056265",
    "name": "Springs SC 2018G Phantom"
+  },
+  {
+   "club": "Tampa Bay United",
+   "id": "50027100",
+   "name": "TBU WFPL G2017/18 East Lake JA"
   },
   {
    "club": "Wellington SC",
@@ -286,9 +296,9 @@
    "name": "Florida Fire West Pines United U9 Girls"
   },
   {
-   "club": "Palm Beach Kicks",
-   "id": "50027104",
-   "name": "PBG G17/18 FGL DEV 3 SWOOSH"
+   "club": "Parkland Soccer Club",
+   "id": "50036707",
+   "name": "G2017/18 Elite"
   },
   {
    "club": "Florida Premier FC",
@@ -296,19 +306,19 @@
    "name": "FPFC WFPL G2018/19 TRY ELITE"
   },
   {
+   "club": "West Florida Flames",
+   "id": "50007869",
+   "name": "U9G_17/18 YA Navy Brandon"
+  },
+  {
    "club": "Kings Hammer Swan City Soccer Club",
    "id": "50024755",
    "name": "KHA Swan City GU9 Blue"
   },
   {
-   "club": "Florida Premier FC",
-   "id": "50036687",
-   "name": "SWFL WFPL G2017/18 BLACK"
-  },
-  {
-   "club": "Jacksonville FC",
-   "id": "50007864",
-   "name": "JFC NFPL G2017/18 Elite Blue"
+   "club": "Palm Beach Kicks",
+   "id": "50027104",
+   "name": "PBG G17/18 FGL DEV 3 SWOOSH"
   },
   {
    "club": "Winter Park FC",
@@ -316,14 +326,9 @@
    "name": "U9 Girls Select"
   },
   {
-   "club": "Athletic Club Florida",
-   "id": "40056400",
-   "name": "AC Florida Miami Academy GU9"
-  },
-  {
-   "club": "Davie United SC",
-   "id": "50027096",
-   "name": "SEFPL G2017/18 Grey"
+   "club": "Jacksonville FC",
+   "id": "50007864",
+   "name": "JFC NFPL G2017/18 Elite Blue"
   },
   {
    "club": "Fort Lauderdale United FC",
@@ -331,9 +336,19 @@
    "name": "SEFPL G2017/18 Elite"
   },
   {
-   "club": "West Florida Flames",
-   "id": "50007869",
-   "name": "U9G_17/18 YA Navy Brandon"
+   "club": "St Pete Raiders",
+   "id": "40052137",
+   "name": "SPR WFPL G2018/19 (U8) Brown"
+  },
+  {
+   "club": "Fort Lauderdale Select FC",
+   "id": "50060849",
+   "name": "Fort Lauderdale FC 17/18 Girls White"
+  },
+  {
+   "club": "Davie United SC",
+   "id": "50027096",
+   "name": "SEFPL G2017/18 Grey"
   },
   {
    "club": "Titusville Soccer Club",
@@ -341,49 +356,14 @@
    "name": "Titusville SC 2017/18 Girls Purple"
   },
   {
+   "club": "Tampa Knights",
+   "id": "40052112",
+   "name": "TKFC WFPL G2017/2018 Blue U9"
+  },
+  {
    "club": "Palm Beach Kicks",
    "id": "50058385",
    "name": "PBG G17/18 FGL DEV 3 NIKE"
-  },
-  {
-   "club": "St Pete Raiders",
-   "id": "40052137",
-   "name": "SPR WFPL G2018/19 (U8) Brown"
-  },
-  {
-   "club": "Tampa Bay United",
-   "id": "50027100",
-   "name": "TBU WFPL G2017/18 East Lake JA"
-  },
-  {
-   "club": "Parkland Soccer Club",
-   "id": "50036707",
-   "name": "G2017/18 Elite"
-  },
-  {
-   "club": "AC Delray, Inc.",
-   "id": "50027097",
-   "name": "SEFPL G2017/18 Academy"
-  },
-  {
-   "club": "Florida Premier FC",
-   "id": "50036709",
-   "name": "LCPFC LEE COUNTY U9G ELITE"
-  },
-  {
-   "club": "FC America",
-   "id": "50023603",
-   "name": "Orlando Pride Winter Park - U9G Purple"
-  },
-  {
-   "club": "Sol SC Florida",
-   "id": "50058383",
-   "name": "U09G Navy 1"
-  },
-  {
-   "club": "Florida Premier FC",
-   "id": "50036686",
-   "name": "SWFL WFPL G2017/18 BLACK II"
   },
   {
    "club": "Tampa Bay United",
@@ -391,14 +371,44 @@
    "name": "TBU WFPL G2017/18 North Blue JA"
   },
   {
+   "club": "Pinecrest Premier Soccer",
+   "id": "50060846",
+   "name": "17/18 Girls Grey"
+  },
+  {
+   "club": "Florida Premier FC",
+   "id": "50036686",
+   "name": "SWFL WFPL G2017/18 BLACK II"
+  },
+  {
+   "club": "AC Delray, Inc.",
+   "id": "50027097",
+   "name": "SEFPL G2017/18 Academy"
+  },
+  {
+   "club": "Key Biscayne SC",
+   "id": "50060850",
+   "name": "KBSC G - Premier 2017/18"
+  },
+  {
+   "club": "FC America",
+   "id": "50023603",
+   "name": "Orlando Pride Winter Park - U9G Purple"
+  },
+  {
+   "club": "Florida Premier FC",
+   "id": "50036709",
+   "name": "LCPFC LEE COUNTY U9G ELITE"
+  },
+  {
+   "club": "Sol SC Florida",
+   "id": "50058383",
+   "name": "U09G Navy 1"
+  },
+  {
    "club": "Sporting SA",
    "id": "50036698",
    "name": "JAX NFPL G2017/18 N1 DEV"
-  },
-  {
-   "club": "FC Tampa Rangers",
-   "id": "50050914",
-   "name": "WFPL G2017/18 Lady Rangers Dev 2"
   },
   {
    "club": "Jacksonville FC",
@@ -406,9 +416,14 @@
    "name": "JFC NFPL G2017/18 RL"
   },
   {
-   "club": "Tampa Knights",
-   "id": "40052112",
-   "name": "TKFC WFPL G2017/2018 Blue U9"
+   "club": "Plant City FC",
+   "id": "40052069",
+   "name": "PCFC WFPL G2017/18 Premier (U9)"
+  },
+  {
+   "club": "Miami Shores Soccer Club",
+   "id": "40056307",
+   "name": "SHORES U9G FGL (FL)"
   },
   {
    "club": "North Manatee Soccer",
@@ -416,14 +431,9 @@
    "name": "Mutiny SC USA G18/19 Rise U8"
   },
   {
-   "club": "Pinecrest Premier Soccer",
-   "id": "40056273",
-   "name": "17/18 Girls Grey"
-  },
-  {
-   "club": "Miami Shores Soccer Club",
-   "id": "40056307",
-   "name": "SHORES U9G FGL (FL)"
+   "club": "Weston FC",
+   "id": "50036678",
+   "name": "WFC SEFPL G2017/18 Elite"
   },
   {
    "club": "Boynton Beach Knights",
@@ -436,19 +446,9 @@
    "name": "FPFC WFPL G2018/19 CP ELITE"
   },
   {
-   "club": "Boynton Beach Knights",
-   "id": "40056178",
-   "name": "BBK-G2017/18 Red"
-  },
-  {
-   "club": "Weston FC",
-   "id": "50036678",
-   "name": "WFC SEFPL G2017/18 Elite"
-  },
-  {
-   "club": "Charlotte County Soccer Federation",
-   "id": "40056135",
-   "name": "CCSF G2017/18"
+   "club": "FC Tampa Rangers",
+   "id": "50050914",
+   "name": "WFPL G2017/18 Lady Rangers Dev 2"
   },
   {
    "club": "Miami Springs Soccer",
@@ -456,49 +456,14 @@
    "name": "MSVG U9 Girls"
   },
   {
-   "club": "Weston Select Soccer Club",
-   "id": "50036683",
-   "name": "SEFPL G 2017/18 Allie Long"
+   "club": "Boynton Beach Knights",
+   "id": "40056178",
+   "name": "BBK-G2017/18 Red"
   },
   {
    "club": "Greater Boca YSA",
-   "id": "40056284",
+   "id": "50060847",
    "name": "Boca United Girls 2017-18 Pre-Academy"
-  },
-  {
-   "club": "Miami Premier Soccer",
-   "id": "50036710",
-   "name": "MPS2017/18R"
-  },
-  {
-   "club": "Brevard SA",
-   "id": "50036696",
-   "name": "CFPL G2017/18"
-  },
-  {
-   "club": "North Manatee Soccer",
-   "id": "50050919",
-   "name": "Mutiny SC USA G17/18 Rise Red U9"
-  },
-  {
-   "club": "Indian River Soccer Association",
-   "id": "50059655",
-   "name": "IRSA U9 Girls BLUE"
-  },
-  {
-   "club": "Gulfside FC",
-   "id": "50050921",
-   "name": "Gulfside U9"
-  },
-  {
-   "club": "South Miami United FC",
-   "id": "50036713",
-   "name": "U9G 2017/18 Green FH"
-  },
-  {
-   "club": "Orlando City Soccer School Lake Nona",
-   "id": "40052601",
-   "name": "OPLN CFPL G2017/18 Bridge (FL)"
   },
   {
    "club": "Florida Celtic",
@@ -506,14 +471,59 @@
    "name": "WFPL G2017/18 Academy White"
   },
   {
-   "club": "Florida Premier FC",
-   "id": "50050905",
-   "name": "FHPFC Fishhawk WFPL G2017/18/19 White"
+   "club": "Miami Premier Soccer",
+   "id": "50036710",
+   "name": "MPS2017/18R"
+  },
+  {
+   "club": "Charlotte County Soccer Federation",
+   "id": "40056135",
+   "name": "CCSF G2017/18"
   },
   {
    "club": "St Pete Raiders",
    "id": "40052134",
    "name": "SPR WFPL G2017/18 (U9) Brown"
+  },
+  {
+   "club": "Gulfside FC",
+   "id": "50050921",
+   "name": "Gulfside U9"
+  },
+  {
+   "club": "North Manatee Soccer",
+   "id": "50050919",
+   "name": "Mutiny SC USA G17/18 Rise Red U9"
+  },
+  {
+   "club": "Brevard SA",
+   "id": "50036696",
+   "name": "CFPL G2017/18"
+  },
+  {
+   "club": "South Miami United FC",
+   "id": "50036713",
+   "name": "U9G 2017/18 Green FH"
+  },
+  {
+   "club": "Florida Premier FC",
+   "id": "50050905",
+   "name": "FHPFC Fishhawk WFPL G2017/18/19 White"
+  },
+  {
+   "club": "Weston Select Soccer Club",
+   "id": "50036683",
+   "name": "SEFPL G 2017/18 Allie Long"
+  },
+  {
+   "club": "Indian River Soccer Association",
+   "id": "50059655",
+   "name": "IRSA U9 Girls BLUE"
+  },
+  {
+   "club": "Orlando City Soccer School Lake Nona",
+   "id": "40052601",
+   "name": "OPLN CFPL G2017/18 Bridge (FL)"
   },
   {
    "club": "Winter Haven SC",
@@ -531,14 +541,19 @@
    "name": "Mutiny SC USA G17/18 Rise Black U9"
   },
   {
+   "club": "Seminole United",
+   "id": "50036706",
+   "name": "U9 Pre-ECNL RL 17/18"
+  },
+  {
    "club": "Florida Premier FC",
    "id": "50036688",
    "name": "HPFC WFPL G2018/19 ELITE"
   },
   {
-   "club": "Seminole United",
-   "id": "50036706",
-   "name": "U9 Pre-ECNL RL 17/18"
+   "club": "Jacksonville FC",
+   "id": "50036702",
+   "name": "JFC NFPL G2018/19 Bridge I"
   },
   {
    "club": "Jacksonville FC",
@@ -546,9 +561,19 @@
    "name": "JFC NFPL G2018/19 Bridge II"
   },
   {
-   "club": "Jacksonville FC",
-   "id": "50036702",
-   "name": "JFC NFPL G2018/19 Bridge I"
+   "club": "Florida Premier FC",
+   "id": "50050918",
+   "name": "FPFC WFPL G2018/19 TRY GOLD"
+  },
+  {
+   "club": "Miami Premier Soccer",
+   "id": "50060848",
+   "name": "MPS2017/18W"
+  },
+  {
+   "club": "Florida Premier FC",
+   "id": "50036691",
+   "name": "FPFC WFPL G2018/19 WC ELITE"
   },
   {
    "club": "Indian River Soccer Association",
@@ -566,29 +591,9 @@
    "name": "NUFC U9 Girls (FL)"
   },
   {
-   "club": "Plant City FC",
-   "id": "40052069",
-   "name": "PCFC WFPL G2017/18 Premier (U9)"
-  },
-  {
    "club": "Florida Premier FC",
    "id": "50036690",
    "name": "FPFC WFPL G2017/18 CP ELITE"
-  },
-  {
-   "club": "Florida Premier FC",
-   "id": "50050918",
-   "name": "FPFC WFPL G2018/19 TRY GOLD"
-  },
-  {
-   "club": "Florida Premier FC",
-   "id": "50036691",
-   "name": "FPFC WFPL G2018/19 WC ELITE"
-  },
-  {
-   "club": "Miami Premier Soccer",
-   "id": "40056318",
-   "name": "MPS2017/18W"
   },
   {
    "club": "South Miami United FC",
@@ -609,11 +614,6 @@
    "club": "GetSport (Test/Demo)",
    "id": "40125661",
    "name": "Ladybugs United"
-  },
-  {
-   "club": "Key Biscayne SC",
-   "id": "40128060",
-   "name": "KBSC G - Premier 2017/18"
   },
   {
    "club": "Clay County SC United Soccer Alliance",

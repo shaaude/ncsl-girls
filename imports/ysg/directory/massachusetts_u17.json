@@ -1,14 +1,29 @@
 {
  "age": "GU17",
  "age_slug": "u17",
- "fetched_at": "2026-12-08T19:31:41.233576+00:00",
+ "fetched_at": "2026-12-16T03:10:56.769844+00:00",
  "state": "MA",
  "state_slug": "massachusetts",
  "teams": [
   {
+   "club": "Scorpions SC",
+   "id": "50010327",
+   "name": "ECNL G2009/10"
+  },
+  {
+   "club": "FC Stars",
+   "id": "50058525",
+   "name": "FC Stars White ECNL G2009/10"
+  },
+  {
    "club": "NEFC",
    "id": "50010322",
    "name": "GA 09/10 Red"
+  },
+  {
+   "club": "FC Stars",
+   "id": "50010317",
+   "name": "New Hampshire ECNL RL G2009/10"
   },
   {
    "club": "NEFC",
@@ -26,9 +41,9 @@
    "name": "New England Surf GU16/17 State Royal"
   },
   {
-   "club": "FC Stars",
-   "id": "50010317",
-   "name": "New Hampshire ECNL RL G2009/10"
+   "club": "Scorpions SC",
+   "id": "50010328",
+   "name": "ECNL RL G2009/10"
   },
   {
    "club": "NEFC",
@@ -36,9 +51,19 @@
    "name": "GA 09/10 Navy"
   },
   {
+   "club": "FC Stars",
+   "id": "50010333",
+   "name": "Blue ECNL RL G2009/10"
+  },
+  {
    "club": "New England Surf",
    "id": "50010319",
    "name": "New England Surf GU17 State Sky"
+  },
+  {
+   "club": "FC Stars",
+   "id": "50010334",
+   "name": "White ECNL RL G2009/10"
   },
   {
    "club": "NEFC",
@@ -122,16 +147,6 @@
   },
   {
    "club": "Scorpions SC",
-   "id": "50010327",
-   "name": "ECNL G2009/10"
-  },
-  {
-   "club": "Scorpions SC",
-   "id": "50010328",
-   "name": "ECNL RL G2009/10"
-  },
-  {
-   "club": "Scorpions SC",
    "id": "50010329",
    "name": "South ECNL RL G2009/10"
   },
@@ -156,29 +171,14 @@
    "name": "South ECNL RL G2009/10"
   },
   {
-   "club": "FC Stars",
-   "id": "50010333",
-   "name": "Blue ECNL RL G2009/10"
-  },
-  {
-   "club": "FC Stars",
-   "id": "50010334",
-   "name": "White ECNL RL G2009/10"
-  },
-  {
    "club": "Select",
-   "id": "40090252",
+   "id": "50062114",
    "name": "ECNL G2009/10"
   },
   {
    "club": "FC Stars",
-   "id": "50058525",
-   "name": "FC Stars White ECNL G2009/10"
-  },
-  {
-   "club": "FC Stars",
-   "id": "40090264",
-   "name": "Blue ECNL G2009/10"
+   "id": "50062115",
+   "name": "FC Stars Blue ECNL G2009/10"
   },
   {
    "club": "Spirit of Liverpool USA",
@@ -187,7 +187,7 @@
   },
   {
    "club": "IFA",
-   "id": "40207439",
+   "id": "50060660",
    "name": "Greater Lowell GU17 NAL"
   },
   {
@@ -239,6 +239,11 @@
    "club": "NEFC",
    "id": "40219602",
    "name": "NEFC North Shore Girls U17 Red"
+  },
+  {
+   "club": "FC Stars",
+   "id": "40226793",
+   "name": "FC Stars East GU17 White"
   }
  ]
 }

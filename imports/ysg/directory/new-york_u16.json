@@ -1,7 +1,7 @@
 {
  "age": "GU16",
  "age_slug": "u16",
- "fetched_at": "2026-12-08T19:51:47.170591+00:00",
+ "fetched_at": "2026-12-16T03:30:57.119375+00:00",
  "state": "NY",
  "state_slug": "new-york",
  "teams": [
@@ -14,6 +14,11 @@
    "club": "WNY Flash Academy",
    "id": "50043598",
    "name": "WNY Flash ECNL G2010/11"
+  },
+  {
+   "club": "World Class FC",
+   "id": "50043595",
+   "name": "World Class FC - ECNL G2010-11"
   },
   {
    "club": "Terryville (LIJSL)",
@@ -31,19 +36,9 @@
    "name": "RVC Rascals"
   },
   {
-   "club": "World Class FC",
-   "id": "50043595",
-   "name": "ECNL G2010/11"
-  },
-  {
    "club": "Patchogue-Medford Youth Soccer League",
    "id": "40079270",
    "name": "Thunder"
-  },
-  {
-   "club": "NY Rush",
-   "id": "50043590",
-   "name": "NY Rush Binghamton 2011/12G"
   },
   {
    "club": "South Bronx Utd",
@@ -56,6 +51,11 @@
    "name": "Alliance"
   },
   {
+   "club": "Rockville Centre Soccer Club",
+   "id": "50029109",
+   "name": "RVC Warriors"
+  },
+  {
    "club": "Bellmore (LIJSL)",
    "id": "40078588",
    "name": "Thunderbolts FC 2011"
@@ -66,9 +66,9 @@
    "name": "Red Wolves 2010/11 Girls"
   },
   {
-   "club": "Rockville Centre Soccer Club",
-   "id": "50029109",
-   "name": "RVC Warriors"
+   "club": "NY Rush",
+   "id": "50043590",
+   "name": "NY Rush Binghamton 2011/12G"
   },
   {
    "club": "Manorville (LIJSL)",
@@ -81,19 +81,14 @@
    "name": "Wolves"
   },
   {
-   "club": "SUSA FC",
-   "id": "50014808",
-   "name": "ECNL RL G2010/11 Northeast"
-  },
-  {
    "club": "West Islip SC",
    "id": "40087619",
    "name": "WI United FC"
   },
   {
-   "club": "Plainedge (LIJSL)",
-   "id": "50043593",
-   "name": "Orange Crush"
+   "club": "Met Oval",
+   "id": "50056492",
+   "name": "Met Oval Brooklyn City U16 NAL"
   },
   {
    "club": "HBC Soccer Club (LIJSL)",
@@ -101,14 +96,14 @@
    "name": "HERicanes"
   },
   {
+   "club": "Plainedge (LIJSL)",
+   "id": "50043593",
+   "name": "Orange Crush"
+  },
+  {
    "club": "Levittown Soccer Club (LIJSL)",
    "id": "50043592",
    "name": "Wildcats"
-  },
-  {
-   "club": "East Meadow Soccer Club",
-   "id": "50043596",
-   "name": "ECNL G2010/11"
   },
   {
    "club": "Long Island Slammers",
@@ -116,14 +111,29 @@
    "name": "ECNL RL G2010/11"
   },
   {
-   "club": "Bellmore (LIJSL)",
-   "id": "40078581",
-   "name": "Blue Devils"
+   "club": "East Meadow Soccer Club",
+   "id": "50043596",
+   "name": "ECNL G2010/11"
+  },
+  {
+   "club": "SUSA FC",
+   "id": "50014808",
+   "name": "ECNL RL G2010/11 Northeast"
   },
   {
    "club": "Plainview Old Bethpage (LIJSL)",
    "id": "40079251",
    "name": "Cobras"
+  },
+  {
+   "club": "Bellmore (LIJSL)",
+   "id": "40078581",
+   "name": "Blue Devils"
+  },
+  {
+   "club": "East Coast Surf",
+   "id": "50061489",
+   "name": "East Coast Surf N1 2010/11 Blue"
   },
   {
    "club": "Lindenhurst Soccer Club (LIJSL)",
@@ -141,9 +151,9 @@
    "name": "Dominators"
   },
   {
-   "club": "Saratoga-Wilton",
-   "id": "50014804",
-   "name": "SWSC N1 Girls 2011 (NY)"
+   "club": "Manhattan SC",
+   "id": "50014807",
+   "name": "ECNL RL G2010/11"
   },
   {
    "club": "East Ramapo",
@@ -161,11 +171,6 @@
    "name": "TOPSC Fire 2010/2011"
   },
   {
-   "club": "Atlantic United SB/LGN SC",
-   "id": "50014805",
-   "name": "G2010/G2011 NAL (Fury)"
-  },
-  {
    "club": "Gold Coast FC",
    "id": "40037949",
    "name": "Brighton 2011/12 Girls"
@@ -181,19 +186,14 @@
    "name": "Fenix"
   },
   {
+   "club": "East Coast Surf",
+   "id": "50022012",
+   "name": "East Coast Surf N1 2010/11 White"
+  },
+  {
    "club": "Massapequa SC",
    "id": "50057616",
    "name": "Lady Man United"
-  },
-  {
-   "club": "Garden City (LIJSL)",
-   "id": "40078770",
-   "name": "Hurricanes"
-  },
-  {
-   "club": "Baymen (LIJSL)",
-   "id": "40078514",
-   "name": "Crush"
   },
   {
    "club": "Atlantic United SB/LGN SC",
@@ -201,19 +201,39 @@
    "name": "G2010/G2011 Alliance"
   },
   {
+   "club": "Saratoga-Wilton",
+   "id": "50014804",
+   "name": "SWSC N1 Girls 2011 (NY)"
+  },
+  {
+   "club": "Garden City (LIJSL)",
+   "id": "40078770",
+   "name": "Hurricanes"
+  },
+  {
+   "club": "Atlantic United SB/LGN SC",
+   "id": "50014805",
+   "name": "G2010/G2011 NAL (Fury)"
+  },
+  {
+   "club": "Baymen (LIJSL)",
+   "id": "40078514",
+   "name": "Crush"
+  },
+  {
    "club": "Islandia SC PAL",
    "id": "40078878",
    "name": "2010/11G Gotham"
   },
   {
-   "club": "Long Island SC",
-   "id": "50057615",
-   "name": "Girls 2010/2011 Academy East"
-  },
-  {
    "club": "Cold Spring Harbor Huntington (LIJSL)",
    "id": "40078672",
    "name": "Galaxy"
+  },
+  {
+   "club": "Long Island SC",
+   "id": "50057615",
+   "name": "Girls 2010/2011 Academy East"
   },
   {
    "club": "Carmel United",
@@ -236,11 +256,6 @@
    "name": "2010/2011 United"
   },
   {
-   "club": "East Coast Surf",
-   "id": "50059895",
-   "name": "East Coast Surf EDP G2010/11"
-  },
-  {
    "club": "Community SC",
    "id": "40038487",
    "name": "BLUE DRAGONS"
@@ -251,9 +266,19 @@
    "name": "GU16 Lady Dalers"
   },
   {
+   "club": "Western New York Flash",
+   "id": "50060704",
+   "name": "WNY Flash Rochester Premier G2010/11"
+  },
+  {
    "club": "Atlantic United SB/LGN SC",
    "id": "50043591",
    "name": "G2012/2011 White (Nova)"
+  },
+  {
+   "club": "East Coast Surf",
+   "id": "50059895",
+   "name": "East Coast Surf EDP G2010/11"
   },
   {
    "club": "Bellport",
@@ -292,13 +317,13 @@
   },
   {
    "club": "Western New York Flash",
-   "id": "40009815",
+   "id": "50060703",
    "name": "WNY Flash Binghamton ECNL RL G2010/11"
   },
   {
-   "club": "Western New York Flash",
-   "id": "40017224",
-   "name": "WNY Flash Rochester Premier G2010/11"
+   "club": "Buffalo Pro Soccer Academy",
+   "id": "50060918",
+   "name": "Buffalo Pro Soccer USL Academy U16G"
   },
   {
    "club": "NY Rush",
@@ -314,11 +339,6 @@
    "club": "Silver Lake Soccer Academy",
    "id": "40058084",
    "name": "Silver Lake Soccer Academy Vipers"
-  },
-  {
-   "club": "Met Oval",
-   "id": "50056492",
-   "name": "Met Oval Brooklyn City U16"
   },
   {
    "club": "Fox Soccer Academy Premier",
@@ -339,11 +359,6 @@
    "club": "Niskayuna Soccer Club",
    "id": "50029110",
    "name": "Niskayuna SC Select 2011/12 N1"
-  },
-  {
-   "club": "Manhattan SC",
-   "id": "50014807",
-   "name": "ECNL RL G2010/11"
   },
   {
    "club": "New York SC",
@@ -434,16 +449,6 @@
    "club": "WNY Flash Academy",
    "id": "40092910",
    "name": "WNY Flash ECNL RL G2010/11"
-  },
-  {
-   "club": "East Coast Surf",
-   "id": "50022012",
-   "name": "East Coast Surf N1 2010/11 White"
-  },
-  {
-   "club": "East Coast Surf",
-   "id": "40119104",
-   "name": "East Coast Surf N1 2010/11 Blue"
   },
   {
    "club": "Chappaqua",
@@ -537,7 +542,7 @@
   },
   {
    "club": "NY Rush",
-   "id": "40210579",
+   "id": "50060706",
    "name": "NY Rush GU16 Blue"
   },
   {
@@ -574,6 +579,16 @@
    "club": "ROC SC",
    "id": "40222381",
    "name": "Roc SC Black G2010/11"
+  },
+  {
+   "club": "Western New York Flash",
+   "id": "50061490",
+   "name": "WNY Flash Rochester ECNL RL G2010/11"
+  },
+  {
+   "club": "Syracuse Development Academy (SDA)",
+   "id": "40231144",
+   "name": "SDA U15/16 Girls"
   }
  ]
 }

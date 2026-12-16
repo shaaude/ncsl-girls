@@ -1,7 +1,7 @@
 {
  "age": "GU10",
  "age_slug": "u10",
- "fetched_at": "2026-12-08T19:58:07.205959+00:00",
+ "fetched_at": "2026-12-16T03:37:17.132788+00:00",
  "state": "OK",
  "state_slug": "oklahoma",
  "teams": [
@@ -9,6 +9,11 @@
    "club": "West Side Alliance SC",
    "id": "50016102",
    "name": "West Side Alliance Pre-ECNL G2016/17 Tulsa Select"
+  },
+  {
+   "club": "Tulsa Soccer Club",
+   "id": "50022289",
+   "name": "Tulsa SC 16/17G Gold"
   },
   {
    "club": "Oklahoma Celtic",
@@ -19,11 +24,6 @@
    "club": "Oologah-Talala SC",
    "id": "50016111",
    "name": "OTSC - U10 Girls"
-  },
-  {
-   "club": "Tulsa Soccer Club",
-   "id": "50022289",
-   "name": "Tulsa SC 16/17G Gold"
   },
   {
    "club": "Oklahoma Celtic",
@@ -39,11 +39,6 @@
    "club": "FC Tulsa Academy",
    "id": "50022288",
    "name": "FC Tulsa Academy 17 Girls Premier"
-  },
-  {
-   "club": "Broken Arrow Soccer Club",
-   "id": "50022286",
-   "name": "BASC Express G2016/17 Premier"
   },
   {
    "club": "Chandler SC",
@@ -66,14 +61,19 @@
    "name": "Harrah FC"
   },
   {
+   "club": "Owasso SC",
+   "id": "50016114",
+   "name": "Dolphins"
+  },
+  {
    "club": "Broken Arrow Soccer Club",
    "id": "50044370",
    "name": "BASC Express G2016/17 Classic"
   },
   {
-   "club": "Owasso SC",
-   "id": "50016114",
-   "name": "Dolphins"
+   "club": "Broken Arrow Soccer Club",
+   "id": "50022286",
+   "name": "BASC Express G2016/17 Premier"
   },
   {
    "club": "Sporting Oklahoma",
@@ -111,14 +111,19 @@
    "name": "NWO 2017G"
   },
   {
-   "club": "Tulsa Soccer Club",
-   "id": "50053040",
-   "name": "Tulsa SC 16/17G White"
-  },
-  {
    "club": "Oklahoma Energy FC",
    "id": "50016105",
    "name": "OK Energy FC Academy G17 - Castelhone"
+  },
+  {
+   "club": "West Side Alliance SC",
+   "id": "50022292",
+   "name": "WSA OKC U10 Girls White"
+  },
+  {
+   "club": "Tulsa Soccer Club",
+   "id": "50053040",
+   "name": "Tulsa SC 16/17G White"
   },
   {
    "club": "Mustang YSA",
@@ -136,16 +141,6 @@
    "name": "U10G Cheetahs"
   },
   {
-   "club": "West Side Alliance SC",
-   "id": "50022292",
-   "name": "WSA OKC U10 Girls White"
-  },
-  {
-   "club": "FC Tulsa Academy",
-   "id": "50044366",
-   "name": "FC Tulsa Academy 17 Girls Black"
-  },
-  {
    "club": "Mustang YSA",
    "id": "40113160",
    "name": "Lady Thunder"
@@ -161,14 +156,14 @@
    "name": "Wildfire"
   },
   {
+   "club": "FC Tulsa Academy",
+   "id": "50044366",
+   "name": "FC Tulsa Academy 17 Girls Black"
+  },
+  {
    "club": "Clinton SC",
    "id": "50054154",
    "name": "Clinton Mustangs"
-  },
-  {
-   "club": "Edmond SC",
-   "id": "50044365",
-   "name": "OEFC Academy- Rennick-White"
   },
   {
    "club": "Shawnee SA",
@@ -181,14 +176,19 @@
    "name": "Twisters"
   },
   {
-   "club": "Stillwater SC",
-   "id": "50044371",
-   "name": "APEX FC U10 Girls Academy"
-  },
-  {
    "club": "Chisholm Trail SA",
    "id": "40069107",
    "name": "Phoenix FC"
+  },
+  {
+   "club": "Edmond SC",
+   "id": "50044365",
+   "name": "OEFC Academy- Rennick-White"
+  },
+  {
+   "club": "Stillwater SC",
+   "id": "50044371",
+   "name": "APEX FC U10 Girls Academy"
   },
   {
    "club": "Sporting Oklahoma",
@@ -196,14 +196,19 @@
    "name": "Sporting Oklahoma U10G Red"
   },
   {
+   "club": "Ponca City SA",
+   "id": "50022293",
+   "name": "PC United U10G"
+  },
+  {
    "club": "Midwest City SC",
    "id": "40085577",
    "name": "MWC Lightning"
   },
   {
-   "club": "Ponca City SA",
-   "id": "50022293",
-   "name": "PC United U10G"
+   "club": "Claremore SC",
+   "id": "40113867",
+   "name": "Inola Southern Belles"
   },
   {
    "club": "Tulsa Greenwood SC",
@@ -212,18 +217,8 @@
   },
   {
    "club": "Claremore SC",
-   "id": "40113867",
-   "name": "Inola Southern Belles"
-  },
-  {
-   "club": "Claremore SC",
    "id": "40113864",
    "name": "CHARGERS"
-  },
-  {
-   "club": "Owasso SC",
-   "id": "40114575",
-   "name": "Turf Queens"
   },
   {
    "club": "Midwest City SC",
@@ -231,14 +226,14 @@
    "name": "MWC Chaos"
   },
   {
+   "club": "Owasso SC",
+   "id": "40114575",
+   "name": "Turf Queens"
+  },
+  {
    "club": "Oklahoma Celtic",
    "id": "50022299",
    "name": "Oklahoma Celtic G16/17 Black"
-  },
-  {
-   "club": "Owasso SC",
-   "id": "40114572",
-   "name": "Pink Flamingos"
   },
   {
    "club": "West Side Alliance SC",
@@ -246,14 +241,19 @@
    "name": "WSA OKC U10 Girls Blue"
   },
   {
-   "club": "South Lakes SC",
-   "id": "50022304",
-   "name": "Oklahoma Cosmos Academy 16/17G Premier"
+   "club": "Owasso SC",
+   "id": "40114572",
+   "name": "Pink Flamingos"
   },
   {
    "club": "Owasso SC",
    "id": "40114573",
    "name": "Swifties"
+  },
+  {
+   "club": "South Lakes SC",
+   "id": "50022304",
+   "name": "Oklahoma Cosmos Academy 16/17G Premier"
   },
   {
    "club": "Broken Arrow Soccer Club",
@@ -684,6 +684,21 @@
    "club": "FC Tulsa Academy",
    "id": "40220199",
    "name": "FC Tulsa Academy 17 Girls Elite"
+  },
+  {
+   "club": "West Side Alliance SC",
+   "id": "40236022",
+   "name": "WSA U10G Red 2018/17"
+  },
+  {
+   "club": "NE Oklahoma FC",
+   "id": "40236041",
+   "name": "NEOFC 2018 Girls"
+  },
+  {
+   "club": "Tulsa Greenwood SC",
+   "id": "40236059",
+   "name": "17/18G"
   }
  ]
 }

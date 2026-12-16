@@ -1,7 +1,7 @@
 {
  "age": "GU13",
  "age_slug": "u13",
- "fetched_at": "2026-12-08T19:58:37.193393+00:00",
+ "fetched_at": "2026-12-16T03:37:47.130103+00:00",
  "state": "OK",
  "state_slug": "oklahoma",
  "teams": [
@@ -32,13 +32,13 @@
   },
   {
    "club": "Oklahoma Energy FC",
-   "id": "50016203",
-   "name": "OK Energy FC Texas ECNL RL G2013/14"
+   "id": "50053047",
+   "name": "OK Energy FC ECNL RL G2013/14 TX"
   },
   {
    "club": "Oklahoma Energy FC",
-   "id": "50044429",
-   "name": "OK Energy FC G14 White N1"
+   "id": "50016203",
+   "name": "OK Energy FC Texas ECNL RL G2013/14"
   },
   {
    "club": "Oklahoma Energy FC",
@@ -56,9 +56,9 @@
    "name": "Oklahoma Cosmos ECNL RL G2013/14"
   },
   {
-   "club": "Tulsa Soccer Club",
-   "id": "50016193",
-   "name": "Tulsa SC N1 G2013/14"
+   "club": "Oklahoma Energy FC",
+   "id": "50044429",
+   "name": "OK Energy FC N1 G2013/14 White (OK)"
   },
   {
    "club": "West Side Alliance SC",
@@ -66,19 +66,24 @@
    "name": "West Side Alliance ECNL RL G2013/14"
   },
   {
+   "club": "Tulsa Soccer Club",
+   "id": "50016193",
+   "name": "Tulsa SC N1 G2013/14"
+  },
+  {
    "club": "Oklahoma Celtic",
    "id": "50022445",
    "name": "Oklahoma Celtic N1 G2013/2014 White (OK)"
   },
   {
-   "club": "FC Tulsa Academy",
-   "id": "50016194",
-   "name": "FC Tulsa Academy N1 G2013/14 Premier (OK)"
-  },
-  {
    "club": "Oklahoma Celtic",
    "id": "40045036",
    "name": "Oklahoma Celtic G2014/15 Pre GA"
+  },
+  {
+   "club": "FC Tulsa Academy",
+   "id": "50016194",
+   "name": "FC Tulsa Academy N1 G2013/14 Premier (OK)"
   },
   {
    "club": "NE Oklahoma FC",
@@ -91,14 +96,14 @@
    "name": "Sporting Oklahoma U13G Blue - North"
   },
   {
-   "club": "Broken Arrow Soccer Club",
-   "id": "50044439",
-   "name": "BASC Express ECNL RL G2013/14"
-  },
-  {
    "club": "West Side Alliance SC",
    "id": "50016196",
    "name": "WSA SOUTH U13G (Rahmani)"
+  },
+  {
+   "club": "Broken Arrow Soccer Club",
+   "id": "50044439",
+   "name": "BASC Express ECNL RL G2013/14"
   },
   {
    "club": "Broken Arrow Soccer Club",
@@ -106,9 +111,9 @@
    "name": "BASC Express G2013/14 Elite"
   },
   {
-   "club": "Apex FC1",
-   "id": "50044431",
-   "name": "APEX FC U13 Girls Orange"
+   "club": "Stillwater SC",
+   "id": "50016198",
+   "name": "APEX FC U13 Girls Black"
   },
   {
    "club": "Broken Arrow Soccer Club",
@@ -116,14 +121,9 @@
    "name": "ECNL RL G2013/14"
   },
   {
-   "club": "Oklahoma Energy FC",
-   "id": "50044432",
-   "name": "OK Energy FC G14 Black"
-  },
-  {
-   "club": "Stillwater SC",
-   "id": "50016198",
-   "name": "APEX FC U13 Girls Black"
+   "club": "Apex FC1",
+   "id": "50044431",
+   "name": "APEX FC U13 Girls Orange"
   },
   {
    "club": "NE Oklahoma FC",
@@ -136,19 +136,24 @@
    "name": "BASC Express G2013/14 Classic"
   },
   {
+   "club": "Oklahoma Energy FC",
+   "id": "50044432",
+   "name": "OK Energy FC G14 Black"
+  },
+  {
    "club": "Tulsa Soccer Club",
    "id": "50044435",
    "name": "Tulsa SC 13/14 OPL"
   },
   {
-   "club": "Midwest City SC",
-   "id": "50044434",
-   "name": "Vision U13G Black"
-  },
-  {
    "club": "Oklahoma Energy FC",
    "id": "50022452",
    "name": "OEFC - ESC 14G Diamondbacks"
+  },
+  {
+   "club": "Midwest City SC",
+   "id": "50044434",
+   "name": "Vision U13G Black"
   },
   {
    "club": "Enid SC",
@@ -203,7 +208,7 @@
   {
    "club": "Weatherford SC",
    "id": "50044433",
-   "name": "WSC u13 Elite Girls"
+   "name": "WSC u12 Elite Girls"
   },
   {
    "club": "Ft Gibson SC",
@@ -271,11 +276,6 @@
    "name": "WSA Pre-ECNL G14/15 Gold"
   },
   {
-   "club": "Oklahoma Energy FC",
-   "id": "50053047",
-   "name": "OK Energy FC ECNL RL G2013/14 TX"
-  },
-  {
    "club": "Tulsa Soccer Club",
    "id": "40209669",
    "name": "Tulsa SC GA G2013/14"
@@ -314,6 +314,11 @@
    "club": "Broken Arrow Soccer Club",
    "id": "40209840",
    "name": "BASC Express G2013/14 C"
+  },
+  {
+   "club": "West Side Alliance SC",
+   "id": "40236018",
+   "name": "WSA U13G South (Ramin)"
   }
  ]
 }

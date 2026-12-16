@@ -1,7 +1,7 @@
 {
  "age": "GU11",
  "age_slug": "u11",
- "fetched_at": "2026-12-08T20:11:07.185159+00:00",
+ "fetched_at": "2026-12-16T03:50:17.229615+00:00",
  "state": "TX",
  "state_slug": "texas",
  "teams": [
@@ -13,7 +13,7 @@
   {
    "club": "Albion Hurricanes FC",
    "id": "50046557",
-   "name": "AHFC PRE-ECNL BLUE STXCL EC GU11"
+   "name": "AHFC PRE-ECNL N1 G2015/16 BLUE TX"
   },
   {
    "club": "Solar SC",
@@ -36,6 +36,11 @@
    "name": "SOLAR PRE-ECNL G2015/16 WILCOX"
   },
   {
+   "club": "Lonestar ATX",
+   "id": "50061056",
+   "name": "Lonestar ATX Red CEN STXCL-WC GU11"
+  },
+  {
    "club": "HTX",
    "id": "40073737",
    "name": "Inspire 15/16"
@@ -51,19 +56,9 @@
    "name": "FC Dallas Youth Pre-ECNL G2015/16 Webb"
   },
   {
-   "club": "Lonestar ATX",
-   "id": "40044376",
-   "name": "Lonestar ATX Red CEN STXCL-WC GU11"
-  },
-  {
-   "club": "Gregory Portland Futbol Club",
-   "id": "50060085",
-   "name": "GPFC U11G"
-  },
-  {
-   "club": "DKSC",
-   "id": "50017779",
-   "name": "DKSC Pre-ECNL G2015/16 Lopez"
+   "club": "FC Dallas Youth",
+   "id": "50017803",
+   "name": "FC Dallas Youth Pre-ECNL G2015/16 Falcon"
   },
   {
    "club": "HTX",
@@ -71,9 +66,14 @@
    "name": "HTX City N STXCL EC GU11"
   },
   {
-   "club": "FC Dallas Youth",
-   "id": "50017803",
-   "name": "FC Dallas Youth Pre-ECNL G2015/16 Falcon"
+   "club": "Sting Soccer Club",
+   "id": "50058761",
+   "name": "Sting Royal G2015/16 Bold"
+  },
+  {
+   "club": "DKSC",
+   "id": "50017779",
+   "name": "DKSC Pre-ECNL G2015/16 Lopez"
   },
   {
    "club": "Sting Soccer Club",
@@ -82,18 +82,8 @@
   },
   {
    "club": "Sting Soccer Club",
-   "id": "50058761",
-   "name": "Sting Royal G2015/16 Bold"
-  },
-  {
-   "club": "Sting Soccer Club",
    "id": "50017780",
    "name": "Sting Pre-ECNL G2015/16 Lomax"
-  },
-  {
-   "club": "San Angelo SA",
-   "id": "40114732",
-   "name": "Texas Blue Heat - White 15/16G SA"
   },
   {
    "club": "Sting Soccer Club",
@@ -101,14 +91,9 @@
    "name": "Sting Pre-ECNL G2015/16 Robles"
   },
   {
-   "club": "Sting Soccer Club",
-   "id": "50024392",
-   "name": "Sting Pre-ECNL G2015/16 Prokof"
-  },
-  {
-   "club": "Challenge SC",
-   "id": "50017787",
-   "name": "Challenge Pre-ECNL G2015/16"
+   "club": "FC Westlake",
+   "id": "40044187",
+   "name": "FC Westlake Elite Blue STXCL WC GU11"
   },
   {
    "club": "HTX",
@@ -116,14 +101,19 @@
    "name": "HTX City W STXCL EC GU11"
   },
   {
-   "club": "FC Westlake",
-   "id": "40044187",
-   "name": "FC Westlake Elite Blue STXCL WC GU11"
+   "club": "Challenge SC",
+   "id": "50017787",
+   "name": "Challenge Pre-ECNL G2015/16"
   },
   {
-   "club": "SG1 Soccer",
-   "id": "50046548",
-   "name": "SG1 STXCL EC GU11"
+   "club": "Gregory Portland Futbol Club",
+   "id": "50060085",
+   "name": "GPFC U11G"
+  },
+  {
+   "club": "Sting Soccer Club",
+   "id": "50024392",
+   "name": "Sting Pre-ECNL G2015/16 Prokof"
   },
   {
    "club": "Lonestar ATX",
@@ -131,14 +121,24 @@
    "name": "Lonestar ATX Red STH A STXCL-WC GU11"
   },
   {
-   "club": "HTX",
-   "id": "40073738",
-   "name": "Inspire South 15/16"
-  },
-  {
    "club": "Ulete FC",
    "id": "50046572",
    "name": "ULETE FC U11G Andre"
+  },
+  {
+   "club": "Sting Soccer Club",
+   "id": "50061058",
+   "name": "Sting WTX G2015/16 N Munoz"
+  },
+  {
+   "club": "HTX",
+   "id": "40073739",
+   "name": "Inspire North 15/16"
+  },
+  {
+   "club": "SG1 Soccer",
+   "id": "50046548",
+   "name": "SG1 STXCL EC GU11"
   },
   {
    "club": "Kernow Storm FC",
@@ -147,23 +147,8 @@
   },
   {
    "club": "HTX",
-   "id": "40073739",
-   "name": "Inspire North 15/16"
-  },
-  {
-   "club": "Falls Town FC",
-   "id": "50029846",
-   "name": "Falls Town FC 2015/16G - White"
-  },
-  {
-   "club": "Wimberley YSC",
-   "id": "40049937",
-   "name": "15/16 Girls Red"
-  },
-  {
-   "club": "Solar SC",
-   "id": "50017740",
-   "name": "SOLAR PRE-ECNL G2015/16 CAMPOS"
+   "id": "40073738",
+   "name": "Inspire South 15/16"
   },
   {
    "club": "FC Dallas Youth",
@@ -171,24 +156,14 @@
    "name": "FC Dallas Youth Pre-ECNL G2015/16 Stark"
   },
   {
-   "club": "Albion Hurricanes FC",
-   "id": "40041142",
-   "name": "AHFC PRE-ECNL WHITE STXCL EC GU11"
+   "club": "Solar SC",
+   "id": "50017740",
+   "name": "SOLAR PRE-ECNL G2015/16 CAMPOS"
   },
   {
-   "club": "Sting Soccer Club",
-   "id": "40072008",
-   "name": "Sting WTX G2015/16 N Munoz"
-  },
-  {
-   "club": "Houston Futsal Soccer Club",
-   "id": "50046531",
-   "name": "Houston Futsal SC U11G Fixo"
-  },
-  {
-   "club": "Tyler SA",
-   "id": "50017751",
-   "name": "TYLER FC U11G"
+   "club": "Falls Town FC",
+   "id": "50029846",
+   "name": "Falls Town FC 16G - White - Frizzell"
   },
   {
    "club": "Atletico Dallas Youth",
@@ -196,14 +171,29 @@
    "name": "Inspire G15/16 Black"
   },
   {
+   "club": "Tyler SA",
+   "id": "50017751",
+   "name": "TYLER FC U11G"
+  },
+  {
+   "club": "Albion Hurricanes FC",
+   "id": "40041142",
+   "name": "AHFC PRE-ECNL WHITE STXCL EC GU11"
+  },
+  {
+   "club": "Wimberley YSC",
+   "id": "40049937",
+   "name": "15/16 Girls Red"
+  },
+  {
+   "club": "Houston Futsal Soccer Club",
+   "id": "50046531",
+   "name": "Houston Futsal SC U11G Fixo"
+  },
+  {
    "club": "Houston Futsal Soccer Club",
    "id": "40073840",
    "name": "Inspire 15/16"
-  },
-  {
-   "club": "FC Dallas Youth",
-   "id": "50017784",
-   "name": "FC Dallas Youth Pre-ECNL G2015/16 Avant West"
   },
   {
    "club": "FLAME FC",
@@ -216,14 +206,24 @@
    "name": "Sting WTX Pre-ECNL G2015/16 Munoz"
   },
   {
+   "club": "North Fort Worth Alliance SA",
+   "id": "50055621",
+   "name": "Mustangs"
+  },
+  {
+   "club": "San Angelo SA",
+   "id": "50061613",
+   "name": "Texas Blue Heat - White 15/16G SA"
+  },
+  {
    "club": "Sting Soccer Club",
    "id": "50053986",
    "name": "Sting WTX G2015/16 K Munoz"
   },
   {
-   "club": "HTX",
-   "id": "40073910",
-   "name": "Inspire II 15/16"
+   "club": "FC Dallas Youth",
+   "id": "50017784",
+   "name": "FC Dallas Youth Pre-ECNL G2015/16 Avant West"
   },
   {
    "club": "Club America Nido Dallas",
@@ -236,6 +236,11 @@
    "name": "Sting Pre-ECNL G2016/17 Bagwell"
   },
   {
+   "club": "HTX",
+   "id": "40073910",
+   "name": "Inspire II 15/16"
+  },
+  {
    "club": "Cleburne",
    "id": "40062598",
    "name": "Cleburne Cheetahs U11G"
@@ -246,14 +251,19 @@
    "name": "Dallas Surf Inspire U11G Silver"
   },
   {
-   "club": "San Angelo SA",
-   "id": "40087436",
-   "name": "Elite- Pink 15/16G SA"
+   "club": "Dallas Surf",
+   "id": "50046605",
+   "name": "Dallas Surf U11G Inspire Black"
   },
   {
-   "club": "North Fort Worth Alliance SA",
-   "id": "50055621",
-   "name": "Mustangs"
+   "club": "Club America Nido Dallas",
+   "id": "40095650",
+   "name": "Nido Dallas Pre ECNL G2015/16 A. Rivas"
+  },
+  {
+   "club": "HTX",
+   "id": "50046544",
+   "name": "HTX City SW STXCL EC GU11"
   },
   {
    "club": "Reign SC",
@@ -271,14 +281,9 @@
    "name": "Inspire 15/16"
   },
   {
-   "club": "Victoria Youth Soccer Organization",
-   "id": "40049942",
-   "name": "Fire 16G"
-  },
-  {
-   "club": "Dallas Surf",
-   "id": "50046605",
-   "name": "Dallas Surf U11G Inspire Black"
+   "club": "Sting Soccer Club",
+   "id": "40072017",
+   "name": "Sting Royal G2015/16 Brave"
   },
   {
    "club": "Atletico Dallas Youth",
@@ -286,19 +291,14 @@
    "name": "Atletico Dallas Youth TX-C G2015/16 Silver"
   },
   {
+   "club": "El Paso Premier League",
+   "id": "50017766",
+   "name": "Team Mexico 2016"
+  },
+  {
    "club": "Solar SC",
    "id": "50017778",
    "name": "SOLAR PRE-ECNL G2016/17 BATES"
-  },
-  {
-   "club": "HTX",
-   "id": "50046544",
-   "name": "HTX City SW STXCL EC GU11"
-  },
-  {
-   "club": "Sting Soccer Club",
-   "id": "40072017",
-   "name": "Sting Royal G2015/16 Brave"
   },
   {
    "club": "DKSC",
@@ -311,54 +311,14 @@
    "name": "Ascend Girls Soccer Academy 2015/16"
   },
   {
-   "club": "Club America Nido Dallas",
-   "id": "40095650",
-   "name": "Nido Dallas Pre ECNL G2015/16 A. Rivas"
-  },
-  {
-   "club": "HTX",
-   "id": "50046533",
-   "name": "HTX Woodlands Black STXCL EC GU11"
-  },
-  {
-   "club": "Kernow Storm FC",
-   "id": "40095642",
-   "name": "Pre-ECNL RL NTX G2015/16 Nelson"
-  },
-  {
    "club": "Dallas Texans",
    "id": "50017783",
    "name": "Dallas Texans Pre-ECNL G2015/16 Ramirez"
   },
   {
-   "club": "DKSC",
-   "id": "50017746",
-   "name": "DKSC 2015/16G VALDEZ"
-  },
-  {
-   "club": "Lonestar ATX",
-   "id": "50017793",
-   "name": "Red NW B STXCL-WC GU11"
-  },
-  {
-   "club": "Sting Soccer Club",
-   "id": "50017796",
-   "name": "Sting Pre-ECNL G2015/16 Girau"
-  },
-  {
-   "club": "Surge Soccer Club",
-   "id": "50046598",
-   "name": "Surge 15/16G Elite Maroon"
-  },
-  {
-   "club": "Aspire FC",
-   "id": "40055568",
-   "name": "AFC APEX U11G Sky TSG"
-  },
-  {
-   "club": "El Paso Premier League",
-   "id": "50017766",
-   "name": "Team Mexico 2016"
+   "club": "Victoria Youth Soccer Organization",
+   "id": "40049942",
+   "name": "Fire 16G"
   },
   {
    "club": "Lonestar ATX",
@@ -366,19 +326,29 @@
    "name": "Red NW A STXCL-WC GU11"
   },
   {
-   "club": "Bedford-Euless Soccer",
-   "id": "40086563",
-   "name": "BESA Nyx"
+   "club": "Kernow Storm FC",
+   "id": "40095642",
+   "name": "Pre-ECNL RL NTX G2015/16 Nelson"
+  },
+  {
+   "club": "DKSC",
+   "id": "50017746",
+   "name": "DKSC 2015/16G VALDEZ"
+  },
+  {
+   "club": "Forms Academy",
+   "id": "50055627",
+   "name": "AlphaForms Pre-ECNL G2015/16"
+  },
+  {
+   "club": "Lonestar ATX",
+   "id": "50017793",
+   "name": "Lonestar ATX Red NW B STXCL-WC GU11"
   },
   {
    "club": "Sting Soccer Club",
    "id": "50019963",
    "name": "Sting G2015/16 Holland"
-  },
-  {
-   "club": "FIERCE United",
-   "id": "40049935",
-   "name": "FIERCE 16G Elite"
   },
   {
    "club": "Sting Soccer Club",
@@ -391,24 +361,24 @@
    "name": "Greater Wichita Falls SA WF Queenz 16"
   },
   {
-   "club": "North Dallas Panthers",
-   "id": "50046583",
-   "name": "Panthers Black 15/16G"
-  },
-  {
-   "club": "Midland SA",
-   "id": "50058758",
-   "name": "Turf Queens -15/16"
+   "club": "Bedford-Euless Soccer",
+   "id": "40086563",
+   "name": "BESA Nyx"
   },
   {
    "club": "Hill Country United",
-   "id": "40044207",
+   "id": "50061054",
    "name": "HC United STXCL WC GU11 Blue"
   },
   {
-   "club": "Pines Futsal Association",
-   "id": "50054202",
-   "name": "Pines Futsal Association 2016G"
+   "club": "HTX",
+   "id": "50046533",
+   "name": "HTX Woodlands Black STXCL EC GU11"
+  },
+  {
+   "club": "San Angelo SA",
+   "id": "40087436",
+   "name": "Elite- Pink 15/16G SA"
   },
   {
    "club": "TXMAMBAS Soccer Club",
@@ -416,44 +386,14 @@
    "name": "TXMambas 2015/16G"
   },
   {
-   "club": "New Braunfels YSA",
-   "id": "50046597",
-   "name": "NB Bluebonnets 2016G"
+   "club": "Sting Soccer Club",
+   "id": "50017796",
+   "name": "Sting Pre-ECNL G2015/16 Girau"
   },
   {
-   "club": "Katy YSC",
-   "id": "40114807",
-   "name": "Katy 15G 10 - Bish"
-  },
-  {
-   "club": "Dallas Surf",
-   "id": "50055626",
-   "name": "Dallas Surf WTX- U11G"
-  },
-  {
-   "club": "San Angelo SA",
-   "id": "40087446",
-   "name": "Goal Getters 15/16G SA"
-  },
-  {
-   "club": "Lonestar SAT",
-   "id": "50017789",
-   "name": "Lonestar SAT G2015/16 Pre-ECNL Royal"
-  },
-  {
-   "club": "FC Westlake",
-   "id": "50046559",
-   "name": "FC Westlake Elite White STXCL WC GU11"
-  },
-  {
-   "club": "SG1 Soccer",
-   "id": "40040901",
-   "name": "SG1 BLACK II STXCL EC GU11"
-  },
-  {
-   "club": "Forms Academy",
-   "id": "50055627",
-   "name": "AlphaForms Pre-ECNL G2015/16"
+   "club": "Midland SA",
+   "id": "50058758",
+   "name": "Turf Queens -15/16"
   },
   {
    "club": "Atletico Dallas Youth",
@@ -461,9 +401,69 @@
    "name": "Atletico Dallas Youth TX-C G2015/16 Blue"
   },
   {
+   "club": "Aspire FC",
+   "id": "40055568",
+   "name": "AFC APEX U11G Sky TSG"
+  },
+  {
+   "club": "FIERCE United",
+   "id": "40049935",
+   "name": "FIERCE 16G Elite"
+  },
+  {
+   "club": "El Paso Surf Soccer Club",
+   "id": "50055619",
+   "name": "El Paso Surf U11G EPPL"
+  },
+  {
+   "club": "Dallas Surf",
+   "id": "50055626",
+   "name": "Dallas Surf WTX- U11G"
+  },
+  {
+   "club": "Katy YSC",
+   "id": "40114807",
+   "name": "Katy 15G 10 - Bish"
+  },
+  {
    "club": "San Antonio City SC",
    "id": "50046565",
    "name": "SA City SC 15/16 Red STXCL WC GU11"
+  },
+  {
+   "club": "FC Westlake",
+   "id": "50046559",
+   "name": "FC Westlake Elite White STXCL WC GU11"
+  },
+  {
+   "club": "Lonestar SAT",
+   "id": "50017789",
+   "name": "Lonestar SAT G2015/16 Pre-ECNL Royal"
+  },
+  {
+   "club": "SG1 Soccer",
+   "id": "40040901",
+   "name": "SG1 BLACK II STXCL EC GU11"
+  },
+  {
+   "club": "Dallas Surf",
+   "id": "40073908",
+   "name": "Inspire 15/16 White"
+  },
+  {
+   "club": "Solar SC",
+   "id": "50046580",
+   "name": "Solar 2015/16G Fiaschetti"
+  },
+  {
+   "club": "DKSC",
+   "id": "50054014",
+   "name": "DKSC 2015/16G WTX TERRAZAS"
+  },
+  {
+   "club": "LTFC",
+   "id": "50046561",
+   "name": "LTFC Premier STXCL WC GU11"
   },
   {
    "club": "Imperial Soccer Club",
@@ -476,9 +476,14 @@
    "name": "SG1 STXCL EC GU11 II"
   },
   {
-   "club": "DKSC",
-   "id": "50054014",
-   "name": "DKSC 2015/16G WTX TERRAZAS"
+   "club": "Surge Soccer Club",
+   "id": "50046598",
+   "name": "Surge 15/16G Elite Maroon"
+  },
+  {
+   "club": "North Dallas Panthers",
+   "id": "50046583",
+   "name": "Panthers Black 15/16G"
   },
   {
    "club": "Forms Academy",
@@ -486,14 +491,9 @@
    "name": "Alpha Forms Pre-ECNL G2015/16"
   },
   {
-   "club": "Solar SC",
-   "id": "50046580",
-   "name": "Solar 2015/16G Fiaschetti"
-  },
-  {
-   "club": "Georgetown Soccer Association",
-   "id": "50046592",
-   "name": "Force FC 16/15G White"
+   "club": "Matias Almeyda Futbol Club",
+   "id": "50046554",
+   "name": "MAFC Red STXCL EC GU11"
   },
   {
    "club": "Tri County SA",
@@ -511,24 +511,9 @@
    "name": "Bluebirds -15/16"
   },
   {
-   "club": "Matias Almeyda Futbol Club",
-   "id": "50046554",
-   "name": "MAFC Red STXCL EC GU11"
-  },
-  {
-   "club": "Lubbock Soccer",
-   "id": "40109228",
-   "name": "Honeybees"
-  },
-  {
-   "club": "LTFC",
-   "id": "50046561",
-   "name": "LTFC Premier STXCL WC GU11"
-  },
-  {
-   "club": "MYSA",
-   "id": "50046590",
-   "name": "The 956 United 16G Red"
+   "club": "Henderson SA",
+   "id": "50017759",
+   "name": "Usa 2016G"
   },
   {
    "club": "Heir FC",
@@ -536,9 +521,14 @@
    "name": "Inspire 15/16"
   },
   {
-   "club": "Katy YSC",
-   "id": "40087591",
-   "name": "Katy 15G 08 - Buzzaird"
+   "club": "Lubbock Soccer",
+   "id": "40109228",
+   "name": "Honeybees"
+  },
+  {
+   "club": "Georgetown Soccer Association",
+   "id": "50046592",
+   "name": "Force FC 16/15G White"
   },
   {
    "club": "Glen Rose Soccer Association",
@@ -546,24 +536,19 @@
    "name": "Glen Rose Texas Cowgirls"
   },
   {
-   "club": "Henderson SA",
-   "id": "50017759",
-   "name": "Usa 2016G"
+   "club": "MYSA",
+   "id": "50046590",
+   "name": "The 956 United 16G Red"
   },
   {
-   "club": "Brazosport Youth Soccer Assn.",
-   "id": "50046523",
-   "name": "BYSA Dragons"
+   "club": "Pines Futsal Association",
+   "id": "50054202",
+   "name": "Pines Futsal Association 2016G"
   },
   {
-   "club": "Sting Soccer Club",
-   "id": "50057214",
-   "name": "Sting WTX G2015/16 S Salas"
-  },
-  {
-   "club": "TSG",
-   "id": "40055605",
-   "name": "G3 Yellow 15/16"
+   "club": "Katy YSC",
+   "id": "40087591",
+   "name": "Katy 15G 08 - Buzzaird"
   },
   {
    "club": "East Texas United SC",
@@ -571,19 +556,9 @@
    "name": "ETX United 16G - Swiney"
   },
   {
-   "club": "HTX",
-   "id": "50046542",
-   "name": "HTX Tomball Gold STXCL EC GU11"
-  },
-  {
-   "club": "Houston Rangers",
-   "id": "50046522",
-   "name": "Houston Rangers U11 PreGA"
-  },
-  {
-   "club": "Lions FC",
-   "id": "50046563",
-   "name": "LIONS FC STXCL WC GU11"
+   "club": "Solar SC",
+   "id": "50017747",
+   "name": "Solar 16G Mabry"
   },
   {
    "club": "Sting Soccer Club",
@@ -591,29 +566,24 @@
    "name": "Sting Pre-ECNL G2015/16 Fuentes Brave"
   },
   {
+   "club": "Sting Soccer Club",
+   "id": "50057214",
+   "name": "Sting WTX G2015/16 S Salas"
+  },
+  {
+   "club": "Brazosport Youth Soccer Assn.",
+   "id": "50046523",
+   "name": "BYSA Dragons"
+  },
+  {
+   "club": "Houston Rangers",
+   "id": "50046522",
+   "name": "Houston Rangers U11 PreGA"
+  },
+  {
    "club": "Eagle Mountain SA",
    "id": "40086735",
    "name": "EMSA Thunderbirds 2015/16G"
-  },
-  {
-   "club": "El Paso Surf Soccer Club",
-   "id": "50055619",
-   "name": "El Paso Surf U11G EPPL"
-  },
-  {
-   "club": "Leander YSA",
-   "id": "50055614",
-   "name": "Leander FC Rattlers 2015/16 G Green"
-  },
-  {
-   "club": "SG1 Soccer",
-   "id": "50046547",
-   "name": "SG1 BLACK I STXCL EC GU11"
-  },
-  {
-   "club": "Solar SC",
-   "id": "50017747",
-   "name": "Solar 16G Mabry"
   },
   {
    "club": "Greater Wichita Falls Soccer Association",
@@ -626,79 +596,19 @@
    "name": "SOLAR PRE-ECNL G2015/16 JIMENEZ"
   },
   {
-   "club": "FC Westlake",
-   "id": "50046560",
-   "name": "FC Westlake North STXCL WC GU11"
+   "club": "TSG",
+   "id": "40055605",
+   "name": "G3 Yellow 15/16"
   },
   {
-   "club": "Katy YSC",
-   "id": "40114812",
-   "name": "Katy 15G 04 - Hughes"
+   "club": "SG1 Soccer",
+   "id": "50046547",
+   "name": "SG1 BLACK I STXCL EC GU11"
   },
   {
-   "club": "New Braunfels YSA",
-   "id": "50046596",
-   "name": "NB AJAX 2016 Girls White"
-  },
-  {
-   "club": "RISE Soccer Club",
-   "id": "50046550",
-   "name": "RISE SC Pre GA STXCL EC GU11"
-  },
-  {
-   "club": "Greater NW Soccer Association",
-   "id": "40086623",
-   "name": "AUS Chupacabras F26"
-  },
-  {
-   "club": "Cleburne",
-   "id": "40062611",
-   "name": "Cleburne Stars"
-  },
-  {
-   "club": "El Paso Premier League",
-   "id": "50017763",
-   "name": "Team Ignite"
-  },
-  {
-   "club": "Challenge SC",
-   "id": "40040871",
-   "name": "Challenge Aggieland White STXCL EC GU11"
-  },
-  {
-   "club": "FC Westlake",
-   "id": "40044356",
-   "name": "FC Westlake Elite Gold STXCL WC GU11"
-  },
-  {
-   "club": "Challenge SC",
-   "id": "40040830",
-   "name": "Challenge Cypress WHITE STXCL EC GU11"
-  },
-  {
-   "club": "Dallas Surf",
-   "id": "40073906",
-   "name": "Inspire 15/16 Silver"
-  },
-  {
-   "club": "Houstonians FC",
-   "id": "50046551",
-   "name": "Houstonians FC W STXCL EC GU11"
-  },
-  {
-   "club": "Albion Hurricanes FC",
-   "id": "50046555",
-   "name": "AHFC EAST BLUE STXCL EC GU11"
-  },
-  {
-   "club": "Lubbock Soccer",
-   "id": "40109230",
-   "name": "Strykers"
-  },
-  {
-   "club": "HTX",
-   "id": "50046532",
-   "name": "HTX Woodlands Gold STXCL EC GU11"
+   "club": "San Angelo SA",
+   "id": "40087446",
+   "name": "Goal Getters 15/16G SA"
   },
   {
    "club": "Stephenville SA",
@@ -706,9 +616,49 @@
    "name": "Stephenville FC 2016G"
   },
   {
-   "club": "Allen Sports Association",
-   "id": "40077185",
-   "name": "Glitter Bombs 17/16 (Baker)"
+   "club": "FC Westlake",
+   "id": "50046560",
+   "name": "FC Westlake North STXCL WC GU11"
+  },
+  {
+   "club": "Lions FC",
+   "id": "50046563",
+   "name": "LIONS FC STXCL WC GU11"
+  },
+  {
+   "club": "RISE Soccer Club",
+   "id": "50046550",
+   "name": "RISE SC Pre GA STXCL EC GU11"
+  },
+  {
+   "club": "Leander YSA",
+   "id": "50055614",
+   "name": "Leander FC Rattlers 2015/16 G Green"
+  },
+  {
+   "club": "Katy YSC",
+   "id": "40114812",
+   "name": "Katy 15G 04 - Hughes"
+  },
+  {
+   "club": "HTX",
+   "id": "50046542",
+   "name": "HTX Tomball Gold STXCL EC GU11"
+  },
+  {
+   "club": "New Braunfels YSA",
+   "id": "50046597",
+   "name": "NB Bluebonnets 2016G"
+  },
+  {
+   "club": "Greater NW Soccer Association",
+   "id": "40086623",
+   "name": "AUS Chupacabras F26"
+  },
+  {
+   "club": "Dallas Surf",
+   "id": "40073906",
+   "name": "Inspire 15/16 Silver"
   },
   {
    "club": "San Antonio City SC",
@@ -716,29 +666,14 @@
    "name": "Inspire 15/16"
   },
   {
-   "club": "Liberty Hill Youth Soccer Association",
-   "id": "40049939",
-   "name": "Liberty United 15/16G Purple"
+   "club": "Cleburne",
+   "id": "40062611",
+   "name": "Cleburne Stars"
   },
   {
-   "club": "FC Dallas Youth",
-   "id": "50046575",
-   "name": "FC Dallas Youth North White G2015/16"
-  },
-  {
-   "club": "NTX Celtic FC",
-   "id": "40049535",
-   "name": "NTX Celtic FC G2015/16 McCallum Green"
-  },
-  {
-   "club": "Katy YSC",
-   "id": "40114809",
-   "name": "Katy 15G 09 - Frank"
-  },
-  {
-   "club": "Tyler SA",
-   "id": "50017768",
-   "name": "Tyler SA 2016 Mad Dogs"
+   "club": "FC Westlake",
+   "id": "40044356",
+   "name": "FC Westlake Elite Gold STXCL WC GU11"
   },
   {
    "club": "Atletico Dallas Youth",
@@ -746,14 +681,49 @@
    "name": "Atletico Dallas Youth Inspire G15/16 Blue"
   },
   {
-   "club": "Juventus Premier Futbol Club",
-   "id": "50046588",
-   "name": "JPFC 16G Cantu"
+   "club": "El Paso Premier League",
+   "id": "50017763",
+   "name": "Team Ignite"
   },
   {
-   "club": "Spann Soccer Academy",
-   "id": "50017771",
-   "name": "FCF-E&K 15/16G"
+   "club": "Allen Sports Association",
+   "id": "40077185",
+   "name": "Glitter Bombs 17/16 (Baker)"
+  },
+  {
+   "club": "Challenge SC",
+   "id": "50061610",
+   "name": "Challenge Cypress WHITE STXCL EC GU11"
+  },
+  {
+   "club": "New Braunfels YSA",
+   "id": "50046596",
+   "name": "NB AJAX 2016 Girls White"
+  },
+  {
+   "club": "Challenge SC",
+   "id": "40040871",
+   "name": "Challenge Aggieland White STXCL EC GU11"
+  },
+  {
+   "club": "Lubbock Soccer",
+   "id": "40109230",
+   "name": "Strykers"
+  },
+  {
+   "club": "FC Dallas Youth",
+   "id": "50046575",
+   "name": "FC Dallas Youth North White G2015/16"
+  },
+  {
+   "club": "HTX",
+   "id": "50046532",
+   "name": "HTX Woodlands Gold STXCL EC GU11"
+  },
+  {
+   "club": "Albion Hurricanes FC",
+   "id": "50046555",
+   "name": "AHFC EAST BLUE STXCL EC GU11"
   },
   {
    "club": "HTX",
@@ -761,14 +731,39 @@
    "name": "HTX City S STXCL EC GU11"
   },
   {
+   "club": "Challenge SC",
+   "id": "40040818",
+   "name": "Challenge Pre-ECNL G2015/16 East"
+  },
+  {
+   "club": "Tyler SA",
+   "id": "50017768",
+   "name": "Tyler SA 2016 Mad Dogs"
+  },
+  {
+   "club": "NTX Celtic FC",
+   "id": "40049535",
+   "name": "NTX Celtic FC G2015/16 McCallum Green"
+  },
+  {
    "club": "Evolution",
    "id": "50046574",
    "name": "16G Surringer"
   },
   {
-   "club": "Atletico Dallas Youth",
-   "id": "40073818",
-   "name": "Inspire G15/16 White"
+   "club": "Houstonians FC",
+   "id": "50046551",
+   "name": "Houstonians FC W STXCL EC GU11"
+  },
+  {
+   "club": "Spann Soccer Academy",
+   "id": "50017771",
+   "name": "FCF-E&K 15/16G"
+  },
+  {
+   "club": "Katy YSC",
+   "id": "40114809",
+   "name": "Katy 15G 09 - Frank"
   },
   {
    "club": "Sting Soccer Club",
@@ -776,9 +771,39 @@
    "name": "Sting G2015/16 Oliver"
   },
   {
+   "club": "Atletico Dallas Youth",
+   "id": "40073818",
+   "name": "Inspire G15/16 White"
+  },
+  {
+   "club": "Atletico Dallas Youth",
+   "id": "50029848",
+   "name": "Atletico Dallas Youth DFW-N G2015/16 Perez"
+  },
+  {
+   "club": "Liberty Hill Youth Soccer Association",
+   "id": "50061057",
+   "name": "Liberty United 15/16G Purple"
+  },
+  {
+   "club": "Juventus Premier Futbol Club",
+   "id": "50046588",
+   "name": "JPFC 16G Cantu"
+  },
+  {
+   "club": "Bedford-Euless Soccer",
+   "id": "50055622",
+   "name": "BESA Legacy"
+  },
+  {
    "club": "Glen Rose Soccer Association",
    "id": "40062634",
    "name": "Glen Rose Raptors FC"
+  },
+  {
+   "club": "HTX",
+   "id": "50046535",
+   "name": "HTX West Gold STXCL EC GU11"
   },
   {
    "club": "Lonestar ATX",
@@ -786,14 +811,14 @@
    "name": "Red STH B STXCL-WC GU11"
   },
   {
-   "club": "Pearland Soccer Club",
-   "id": "50017745",
-   "name": "PSC G15/16 NextUp"
+   "club": "McKinney Soccer",
+   "id": "50058762",
+   "name": "MKY Candy Dragons 15/16G (Minkoff)"
   },
   {
-   "club": "Challenge SC",
-   "id": "40040818",
-   "name": "Challenge Pre-ECNL G2015/16 East"
+   "club": "Red Oak Soccer Assoc.",
+   "id": "50058765",
+   "name": "Hill/Panthers FC U11G"
   },
   {
    "club": "FC Dallas Youth",
@@ -806,9 +831,9 @@
    "name": "SA United 15/16G"
   },
   {
-   "club": "Atletico Dallas Youth",
-   "id": "50029848",
-   "name": "Atletico Dallas Youth DFW-N G2015/16 Perez"
+   "club": "SGA",
+   "id": "50046608",
+   "name": "Inspire 15/16"
   },
   {
    "club": "Tri County SA",
@@ -816,54 +841,14 @@
    "name": "Lady Defeeters 16"
   },
   {
-   "club": "Soccer Central/AC River/SA Athenians",
-   "id": "40049948",
-   "name": "SA Athenians 15/16 Girls"
-  },
-  {
-   "club": "McKinney Soccer",
-   "id": "50058762",
-   "name": "MKY Candy Dragons 15/16G (Minkoff)"
-  },
-  {
-   "club": "Brazos Valley Futbol Club",
-   "id": "50046525",
-   "name": "BVFC Champions 2016G"
-  },
-  {
-   "club": "Atletico Dallas Youth",
-   "id": "50017741",
-   "name": "Atletico Dallas Youth DFW-S G2015/16 Blaine"
-  },
-  {
-   "club": "Red Oak Soccer Assoc.",
-   "id": "50058765",
-   "name": "Hill/Panthers FC U11G"
-  },
-  {
-   "club": "Midland SA",
-   "id": "50053984",
-   "name": "Chargers -15/16"
-  },
-  {
    "club": "Ennis SA",
    "id": "40082504",
    "name": "Lady Tigers"
   },
   {
-   "club": "El Paso Locomotive FC",
-   "id": "50017764",
-   "name": "Locomotive FC EPPL G2015/16 Ramirez"
-  },
-  {
-   "club": "HTX",
-   "id": "50046535",
-   "name": "HTX West Gold STXCL EC GU11"
-  },
-  {
-   "club": "Lubbock Soccer",
-   "id": "40026239",
-   "name": "Hot Shots"
+   "club": "Pearland Soccer Club",
+   "id": "50017745",
+   "name": "PSC G15/16 NextUp"
   },
   {
    "club": "FC Dallas Youth",
@@ -871,14 +856,14 @@
    "name": "FC Dallas Youth Pre-ECNL G2015/16 McAnally"
   },
   {
-   "club": "Dallas Surf",
-   "id": "50046589",
-   "name": "Dallas Surf U11G White"
+   "club": "Soccer Central/AC River/SA Athenians",
+   "id": "40049948",
+   "name": "SA Athenians 15/16 Girls"
   },
   {
-   "club": "Bedford-Euless Soccer",
-   "id": "50055622",
-   "name": "BESA Legacy"
+   "club": "Brazos Valley Futbol Club",
+   "id": "50046525",
+   "name": "BVFC Champions 2016G"
   },
   {
    "club": "Revolution Premier SC",
@@ -886,139 +871,19 @@
    "name": "15/16G Inspire Gold"
   },
   {
-   "club": "Lonestar ATX",
-   "id": "40044269",
-   "name": "Lonestar ATX Royal NTH STXCL-WC GU11"
+   "club": "Atletico Dallas Youth",
+   "id": "50017741",
+   "name": "Atletico Dallas Youth DFW-S G2015/16 Blaine"
   },
   {
-   "club": "Grapevine Southlake SA",
-   "id": "40086683",
-   "name": "GSSA 15/16G Dragonflies"
-  },
-  {
-   "club": "Solar SC",
-   "id": "40095581",
-   "name": "SOLAR PRE-ECNL G2015/16 FIASCHETTI"
-  },
-  {
-   "club": "Challenge SC",
-   "id": "50019965",
-   "name": "Challenge Cypress Red STXCL EC GU11"
-  },
-  {
-   "club": "Quest YSC",
-   "id": "50060084",
-   "name": "Quest Union 16/17G Fall BAYSA"
-  },
-  {
-   "club": "United Pearland Soccer Club",
-   "id": "50046610",
-   "name": "Pasadena Energy - DIAMONDS U11 G"
-  },
-  {
-   "club": "Aspire FC",
-   "id": "50046527",
-   "name": "AFC U11G Black D2"
+   "club": "Midland SA",
+   "id": "50053984",
+   "name": "Chargers -15/16"
   },
   {
    "club": "Lubbock Soccer",
-   "id": "40026238",
-   "name": "Lubbock Burn"
-  },
-  {
-   "club": "Barbers Hill Youth Soccer",
-   "id": "50046603",
-   "name": "BH KEVIN KMIEC G2015 HYSA"
-  },
-  {
-   "club": "HTX",
-   "id": "50046534",
-   "name": "HTX Central Gold STXCL EC GU11"
-  },
-  {
-   "club": "GFI Academy",
-   "id": "50060083",
-   "name": "U11G GOLD CENTRAL"
-  },
-  {
-   "club": "Albion Hurricanes FC",
-   "id": "40041121",
-   "name": "AHFC WEST PREMIER I STXCL EC GU11"
-  },
-  {
-   "club": "Lonestar SAT",
-   "id": "40044325",
-   "name": "Lonestar SAT Elite STXCL WC GU10/11"
-  },
-  {
-   "club": "Challenge SC",
-   "id": "40040811",
-   "name": "Challenge STXCL EC GU11"
-  },
-  {
-   "club": "SEABREEZE YOUTH SOCCER",
-   "id": "50046521",
-   "name": "SB Arevalo 15/16G D2"
-  },
-  {
-   "club": "Challenge SC",
-   "id": "40040833",
-   "name": "Challenge Aggieland STXCL EC GU11"
-  },
-  {
-   "club": "West Texas Storm United FC",
-   "id": "50053988",
-   "name": "WTX Storm United FC - U11 Girls"
-  },
-  {
-   "club": "Albion Hurricanes FC",
-   "id": "40041122",
-   "name": "AHFC WEST PREMIER II STXCL EC GU11"
-  },
-  {
-   "club": "Lubbock Soccer",
-   "id": "40026237",
-   "name": "Purple Penguins"
-  },
-  {
-   "club": "Cleburne",
-   "id": "50058760",
-   "name": "Cleburne Mustangs"
-  },
-  {
-   "club": "Texas Nova SC",
-   "id": "50046579",
-   "name": "Ulloa's 15/16G Texas Nova SC"
-  },
-  {
-   "club": "SGA",
-   "id": "50046608",
-   "name": "Inspire 15/16"
-  },
-  {
-   "club": "Weatherford SA",
-   "id": "40084619",
-   "name": "Lady Pumas 16"
-  },
-  {
-   "club": "Lonestar ATX",
-   "id": "50019967",
-   "name": "Lonestar ATX Royal STH STXCL-WC GU11"
-  },
-  {
-   "club": "Solar SC",
-   "id": "50059295",
-   "name": "Solar Skipper U11G"
-  },
-  {
-   "club": "Impact City FC",
-   "id": "50017737",
-   "name": "ICFC U11G Black"
-  },
-  {
-   "club": "Mesquite SA",
-   "id": "50025203",
-   "name": "Mesquite SA 15/16 Dallas Deportivo F.C.-Torres"
+   "id": "40026239",
+   "name": "Hot Shots"
   },
   {
    "club": "Hurst United SA",
@@ -1026,39 +891,39 @@
    "name": "HUSA Ladybugs"
   },
   {
-   "club": "Houston Surf Soccer Club",
-   "id": "50046528",
-   "name": "U11 G Blue II"
+   "club": "Challenge SC",
+   "id": "50019965",
+   "name": "Challenge Cypress Red STXCL EC GU11"
   },
   {
-   "club": "Boerne SC",
-   "id": "50046591",
-   "name": "Boerne Soccer Club 2015/16G Red"
+   "club": "Lonestar ATX",
+   "id": "40044269",
+   "name": "Lonestar ATX Royal NTH STXCL-WC GU11"
   },
   {
-   "club": "Propel Futsal & Soccer Academy",
-   "id": "50046604",
-   "name": "Propel Legacy G2015/16 HYSA"
+   "club": "Mesquite SA",
+   "id": "50025203",
+   "name": "Mesquite SA 15/16 Dallas Deportivo F.C.-Torres"
   },
   {
-   "club": "RISE Soccer Club",
-   "id": "40073803",
-   "name": "Inspire 15/16"
+   "club": "Grapevine Southlake SA",
+   "id": "40086683",
+   "name": "GSSA 15/16G Dragonflies"
   },
   {
-   "club": "Keller Soccer Association",
-   "id": "40086783",
-   "name": "Keller Leopards"
+   "club": "El Paso Locomotive FC",
+   "id": "50017764",
+   "name": "Locomotive FC EPPL G2015/16 Ramirez"
   },
   {
-   "club": "Centex Storm Soccer Club",
-   "id": "50055613",
-   "name": "Storm 16G"
+   "club": "Quest YSC",
+   "id": "50060084",
+   "name": "Quest Union 16/17G Fall BAYSA"
   },
   {
-   "club": "RISE Soccer Club",
-   "id": "50046549",
-   "name": "RISE SC Nike Volt STXCL EC GU11"
+   "club": "Solar SC",
+   "id": "40095581",
+   "name": "SOLAR PRE-ECNL G2015/16 FIASCHETTI"
   },
   {
    "club": "NTX United FC",
@@ -1066,24 +931,134 @@
    "name": "NTX United FC U11G Dzung/Javier"
   },
   {
-   "club": "Solar SC",
-   "id": "50046599",
-   "name": "Solar G2015/16 (Ramirez)"
+   "club": "Aspire FC",
+   "id": "50046527",
+   "name": "AFC U11G Black D2"
   },
   {
-   "club": "McKinney Soccer",
-   "id": "50022984",
-   "name": "MKY Purple Dragons 15/16G (McTighe)"
+   "club": "Impact City FC",
+   "id": "50017737",
+   "name": "ICFC U11G Black"
+  },
+  {
+   "club": "United Pearland Soccer Club",
+   "id": "50046610",
+   "name": "Pasadena Energy - DIAMONDS U11 G"
   },
   {
    "club": "HTX",
-   "id": "50046537",
-   "name": "HTX South Black STXCL EC GU11"
+   "id": "50046534",
+   "name": "HTX Central Gold STXCL EC GU11"
+  },
+  {
+   "club": "Lubbock Soccer",
+   "id": "40026238",
+   "name": "Lubbock Burn"
+  },
+  {
+   "club": "West Texas Storm United FC",
+   "id": "50053988",
+   "name": "WTX Storm United FC - U11 Girls"
+  },
+  {
+   "club": "Lonestar SAT",
+   "id": "40044325",
+   "name": "Lonestar SAT Elite STXCL WC GU10/11"
+  },
+  {
+   "club": "Dallas Surf",
+   "id": "50046589",
+   "name": "Dallas Surf U11G White"
+  },
+  {
+   "club": "Keller Soccer Association",
+   "id": "40086783",
+   "name": "Keller Leopards"
+  },
+  {
+   "club": "RISE Soccer Club",
+   "id": "40073803",
+   "name": "Inspire 15/16"
+  },
+  {
+   "club": "Albion Hurricanes FC",
+   "id": "40041121",
+   "name": "AHFC WEST PREMIER I STXCL EC GU11"
+  },
+  {
+   "club": "GFI Academy",
+   "id": "50060083",
+   "name": "U11G GOLD CENTRAL"
+  },
+  {
+   "club": "Cleburne",
+   "id": "50058760",
+   "name": "Cleburne Mustangs"
+  },
+  {
+   "club": "Challenge SC",
+   "id": "40040811",
+   "name": "Challenge STXCL EC GU11"
+  },
+  {
+   "club": "Challenge SC",
+   "id": "40040833",
+   "name": "Challenge Aggieland STXCL EC GU11"
+  },
+  {
+   "club": "Texas Nova SC",
+   "id": "50046579",
+   "name": "Ulloa's 15/16G Texas Nova SC"
+  },
+  {
+   "club": "Lubbock Soccer",
+   "id": "40026237",
+   "name": "Purple Penguins"
+  },
+  {
+   "club": "Solar SC",
+   "id": "50059295",
+   "name": "Solar Skipper U11G"
   },
   {
    "club": "Lonestar ATX",
-   "id": "50017791",
-   "name": "Red NW C STXCL-WC GU11"
+   "id": "50019967",
+   "name": "Lonestar ATX Royal STH STXCL-WC GU11"
+  },
+  {
+   "club": "SEABREEZE YOUTH SOCCER",
+   "id": "50046521",
+   "name": "SB Arevalo 15/16G D2"
+  },
+  {
+   "club": "Houston Surf Soccer Club",
+   "id": "50046528",
+   "name": "U11 G Blue II"
+  },
+  {
+   "club": "Barbers Hill Youth Soccer",
+   "id": "50046603",
+   "name": "BH KEVIN KMIEC G2015 HYSA"
+  },
+  {
+   "club": "Albion Hurricanes FC",
+   "id": "40041122",
+   "name": "AHFC WEST PREMIER II STXCL EC GU11"
+  },
+  {
+   "club": "Greater NW Soccer Association",
+   "id": "50055623",
+   "name": "AUS Savages F26"
+  },
+  {
+   "club": "Boerne SC",
+   "id": "50046591",
+   "name": "Boerne Soccer Club 2015/16G Red"
+  },
+  {
+   "club": "RISE Soccer Club",
+   "id": "50046549",
+   "name": "RISE SC Nike Volt STXCL EC GU11"
   },
   {
    "club": "Allen Sports Association",
@@ -1091,14 +1066,9 @@
    "name": "Rockstars 17/16 (Janetto)"
   },
   {
-   "club": "Midlothian Premier FC",
-   "id": "50046581",
-   "name": "Midlothian Premier FC 2016 Girls"
-  },
-  {
-   "club": "HTX",
-   "id": "50046541",
-   "name": "HTX Sienna Gold STXCL EC GU11"
+   "club": "McKinney Soccer",
+   "id": "50022984",
+   "name": "MKY Purple Dragons 15/16G (McTighe)"
   },
   {
    "club": "Dallas Cosmos Soccer Club",
@@ -1106,169 +1076,9 @@
    "name": "Dallas Cosmos SC Pre-ECNL G2015/16 Black"
   },
   {
-   "club": "Hurst United SA",
-   "id": "40086509",
-   "name": "HUSA Supersonic Kitties"
-  },
-  {
    "club": "STKZ SC",
    "id": "50017757",
    "name": "STKZ SC 15'-16'G Alvarez"
-  },
-  {
-   "club": "FAIRFIELD FC",
-   "id": "50046526",
-   "name": "G2015/16 Osborne"
-  },
-  {
-   "club": "New Braunfels YSA",
-   "id": "50054684",
-   "name": "NB Huskies 2016G"
-  },
-  {
-   "club": "McKinney Soccer",
-   "id": "50022987",
-   "name": "MKY Bears 15/16G (Oliver)"
-  },
-  {
-   "club": "Dripping Springs Soccer DSYSA",
-   "id": "50056614",
-   "name": "DS Stars STXCL WC GU11"
-  },
-  {
-   "club": "LTFC",
-   "id": "50046562",
-   "name": "LTFC Premier II STXCL WC GU11"
-  },
-  {
-   "club": "FC Dallas Youth",
-   "id": "50017801",
-   "name": "FC Dallas Youth Pre-ECNL G2015/16 Evans"
-  },
-  {
-   "club": "Albion Hurricanes FC",
-   "id": "40041008",
-   "name": "AHFC CENTRAL PREMIER I STXCL EC GU11"
-  },
-  {
-   "club": "Aledo Soccer Club",
-   "id": "50054198",
-   "name": "Aledo Soccer Club - GU11 Orange"
-  },
-  {
-   "club": "Frisco Fusion",
-   "id": "50029849",
-   "name": "Frisco Fusion Navy G2015/16"
-  },
-  {
-   "club": "Odessa SA",
-   "id": "40088324",
-   "name": "U11 Diamond Divas-Vargas"
-  },
-  {
-   "club": "HTX",
-   "id": "50046540",
-   "name": "HTX City E STXCL EC GU11"
-  },
-  {
-   "club": "Dallas Surf",
-   "id": "50055611",
-   "name": "Dallas Surf U11G Central"
-  },
-  {
-   "club": "Albion Hurricanes FC",
-   "id": "40041059",
-   "name": "AHFC EAST BLACK STXCL EC GU11"
-  },
-  {
-   "club": "Kernow Storm FC",
-   "id": "50046582",
-   "name": "Kernow Storm FC API G2015/16 G11U Ramirez"
-  },
-  {
-   "club": "Eagle Mountain SA",
-   "id": "40086740",
-   "name": "EMSA Nationals 2015/16G"
-  },
-  {
-   "club": "Keller Soccer Association",
-   "id": "40086777",
-   "name": "Keller Crush FC"
-  },
-  {
-   "club": "Soccer Centro",
-   "id": "40082427",
-   "name": "SOCCER CENTRO 2015G"
-  },
-  {
-   "club": "Georgetown Soccer Association",
-   "id": "50055616",
-   "name": "GSA U11G Sirens"
-  },
-  {
-   "club": "Cleburne",
-   "id": "40111519",
-   "name": "Cleburne Sparklers"
-  },
-  {
-   "club": "Freeport Soccer Club",
-   "id": "50046609",
-   "name": "U11 Venom"
-  },
-  {
-   "club": "Barbers Hill Youth Soccer",
-   "id": "40111693",
-   "name": "BH KAYLA FLORUS G2016 HYSA"
-  },
-  {
-   "club": "Evolution",
-   "id": "50046601",
-   "name": "16G Moon"
-  },
-  {
-   "club": "Frisco Fusion",
-   "id": "40095603",
-   "name": "FRISCO FUSION Pre ECNL G2015/16 MIRSKY"
-  },
-  {
-   "club": "Colleyville Soccer Association",
-   "id": "50017775",
-   "name": "Colleyville SA Phoenix - 15/16GR - Van Blarcum, Landiak & Boros"
-  },
-  {
-   "club": "Birdville Area Youth Futbol Alliance",
-   "id": "50055625",
-   "name": "BAYFA FC COBRAS"
-  },
-  {
-   "club": "Mansfield SA",
-   "id": "40062716",
-   "name": "Cowgirls 2016"
-  },
-  {
-   "club": "Bedford-Euless Soccer",
-   "id": "40086580",
-   "name": "BESA T-Force"
-  },
-  {
-   "club": "Deer Park Soccer FC",
-   "id": "40065909",
-   "name": "DPSFC Lady Deer U11G Gold"
-  },
-  {
-   "club": "Drifters FC",
-   "id": "50022983",
-   "name": "Drifters FC 15/16G Rouvaldt"
-  },
-  {
-   "club": "Lubbock Soccer",
-   "id": "40109229",
-   "name": "Fillies"
-  },
-  {
-   "club": "Sting Corpus Christi",
-   "id": "50060086",
-   "name": "Sting CC CBYSA GU11 Pagan"
   },
   {
    "club": "Colleyville Soccer Association",
@@ -1276,24 +1086,169 @@
    "name": "Colleyville SA Pixies 15/16GR - Rowntree, Polidori, Richey"
   },
   {
-   "club": "Allen Sports Association",
-   "id": "40077186",
-   "name": "Owls FC 17/16 (Floyd)"
+   "club": "HTX",
+   "id": "50046537",
+   "name": "HTX South Black STXCL EC GU11"
+  },
+  {
+   "club": "Midlothian Premier FC",
+   "id": "50046581",
+   "name": "Midlothian Premier FC 2016 Girls"
+  },
+  {
+   "club": "Birdville Area Youth Futbol Alliance",
+   "id": "50055625",
+   "name": "BAYFA FC COBRAS"
+  },
+  {
+   "club": "Lonestar ATX",
+   "id": "50017791",
+   "name": "Lonestar ATX Red NW C STXCL-WC GU11"
+  },
+  {
+   "club": "Colleyville Soccer Association",
+   "id": "50017775",
+   "name": "Colleyville SA Phoenix - 15/16GR - Van Blarcum, Landiak & Boros"
+  },
+  {
+   "club": "FAIRFIELD FC",
+   "id": "50046526",
+   "name": "G2015/16 Osborne"
+  },
+  {
+   "club": "McKinney Soccer",
+   "id": "50022987",
+   "name": "MKY Bears 15/16G (Oliver)"
+  },
+  {
+   "club": "Centex Storm Soccer Club",
+   "id": "50055613",
+   "name": "Storm 16G"
+  },
+  {
+   "club": "Hurst United SA",
+   "id": "40086509",
+   "name": "HUSA Supersonic Kitties"
   },
   {
    "club": "Solar SC",
-   "id": "50017795",
-   "name": "SOLAR PRE-ECNL G2015/16 MADRID"
+   "id": "50046599",
+   "name": "Solar G2015/16 (Ramirez)"
+  },
+  {
+   "club": "Dripping Springs Soccer DSYSA",
+   "id": "50056614",
+   "name": "DS Stars STXCL WC GU11"
+  },
+  {
+   "club": "Keller Soccer Association",
+   "id": "40086777",
+   "name": "Keller Crush FC"
+  },
+  {
+   "club": "Eagle Mountain SA",
+   "id": "40086740",
+   "name": "EMSA Nationals 2015/16G"
+  },
+  {
+   "club": "Propel Futsal & Soccer Academy",
+   "id": "50046604",
+   "name": "Propel Legacy G2015/16 HYSA"
+  },
+  {
+   "club": "LTFC",
+   "id": "50046562",
+   "name": "LTFC Premier II STXCL WC GU11"
+  },
+  {
+   "club": "Aledo Soccer Club",
+   "id": "50054198",
+   "name": "Aledo Soccer Club - GU11 Orange"
+  },
+  {
+   "club": "HTX",
+   "id": "50046541",
+   "name": "HTX Sienna Gold STXCL EC GU11"
+  },
+  {
+   "club": "FC Dallas Youth",
+   "id": "50017801",
+   "name": "FC Dallas Youth Pre-ECNL G2015/16 Evans"
+  },
+  {
+   "club": "Dallas Surf",
+   "id": "50055611",
+   "name": "Dallas Surf U11G Central"
+  },
+  {
+   "club": "Premier Futbol Academy of San Antonio",
+   "id": "50046567",
+   "name": "Premier FA STXCL WC GU11"
   },
   {
    "club": "Albion Hurricanes FC",
-   "id": "40041090",
-   "name": "AHFC NW PREMIER I STXCL EC GU11"
+   "id": "40041008",
+   "name": "AHFC CENTRAL PREMIER I STXCL EC GU11"
   },
   {
-   "club": "Greater Randolph Area YSA",
-   "id": "40177833",
-   "name": "Tant 15/16 11U"
+   "club": "HTX",
+   "id": "50046540",
+   "name": "HTX City E STXCL EC GU11"
+  },
+  {
+   "club": "Odessa SA",
+   "id": "40088324",
+   "name": "U11 Diamond Divas-Vargas"
+  },
+  {
+   "club": "Sting Corpus Christi",
+   "id": "50046558",
+   "name": "Sting CC STXCL WC GU11 Clitnovici"
+  },
+  {
+   "club": "Kernow Storm FC",
+   "id": "50046582",
+   "name": "Kernow Storm FC API G2015/16 G11U Ramirez"
+  },
+  {
+   "club": "Albion Hurricanes FC",
+   "id": "40041059",
+   "name": "AHFC EAST BLACK STXCL EC GU11"
+  },
+  {
+   "club": "Soccer Centro",
+   "id": "40082427",
+   "name": "SOCCER CENTRO 2015G"
+  },
+  {
+   "club": "New Braunfels YSA",
+   "id": "50054684",
+   "name": "NB Huskies 2016G"
+  },
+  {
+   "club": "Heir FC",
+   "id": "50061060",
+   "name": "Heir FC U11G Pre-GA Blanton"
+  },
+  {
+   "club": "Cleburne",
+   "id": "40111519",
+   "name": "Cleburne Sparklers"
+  },
+  {
+   "club": "Albion Hurricanes FC",
+   "id": "50061053",
+   "name": "AHFC CENTRALPREMIER II STXCL EC GU11"
+  },
+  {
+   "club": "HTX",
+   "id": "50046538",
+   "name": "HTX South Gold STXCL EC GU11"
+  },
+  {
+   "club": "Mansfield SA",
+   "id": "40062716",
+   "name": "Cowgirls 2016"
   },
   {
    "club": "Ennis SA",
@@ -1301,9 +1256,49 @@
    "name": "Southpoint FC Girls"
   },
   {
-   "club": "HTX",
-   "id": "50046538",
-   "name": "HTX South Gold STXCL EC GU11"
+   "club": "Solar SC",
+   "id": "50017795",
+   "name": "SOLAR PRE-ECNL G2015/16 MADRID"
+  },
+  {
+   "club": "Allen Sports Association",
+   "id": "40077186",
+   "name": "Owls FC 17/16 (Floyd)"
+  },
+  {
+   "club": "Bedford-Euless Soccer",
+   "id": "40086580",
+   "name": "BESA T-Force"
+  },
+  {
+   "club": "Evolution",
+   "id": "50046601",
+   "name": "16G Moon"
+  },
+  {
+   "club": "Georgetown Soccer Association",
+   "id": "50055616",
+   "name": "GSA U11G Sirens"
+  },
+  {
+   "club": "Keller Soccer Association",
+   "id": "50055624",
+   "name": "Keller Blue Thunder"
+  },
+  {
+   "club": "Lubbock Soccer",
+   "id": "40109229",
+   "name": "Fillies"
+  },
+  {
+   "club": "Cosmos FC Academy",
+   "id": "50060593",
+   "name": "COSMOS FC G2015/16 A"
+  },
+  {
+   "club": "Albion Hurricanes FC",
+   "id": "40041090",
+   "name": "AHFC NW PREMIER I STXCL EC GU11"
   },
   {
    "club": "NTX Celtic FC",
@@ -1316,9 +1311,14 @@
    "name": "Inspire 15/16 W"
   },
   {
-   "club": "Attack FC",
-   "id": "50017750",
-   "name": "Attack FC Irving U11G"
+   "club": "Barbers Hill Youth Soccer",
+   "id": "40111693",
+   "name": "BH KAYLA FLORUS G2016 HYSA"
+  },
+  {
+   "club": "Frisco Fusion",
+   "id": "50029849",
+   "name": "Frisco Fusion Navy G2015/16"
   },
   {
    "club": "Falls Town FC",
@@ -1326,9 +1326,24 @@
    "name": "Falls Town FC 2015/16G - Navy"
   },
   {
-   "club": "Wimberley YSC",
-   "id": "40053311",
-   "name": "Wimberley 15/16G Navy"
+   "club": "Attack FC",
+   "id": "50017750",
+   "name": "Attack FC Irving U11G"
+  },
+  {
+   "club": "Frisco Fusion",
+   "id": "40095603",
+   "name": "FRISCO FUSION Pre ECNL G2015/16 MIRSKY"
+  },
+  {
+   "club": "Greater Randolph Area YSA",
+   "id": "40177833",
+   "name": "Tant 15/16 11U"
+  },
+  {
+   "club": "Deer Park Soccer FC",
+   "id": "40065909",
+   "name": "DPSFC Lady Deer U11G Gold"
   },
   {
    "club": "Solar SC",
@@ -1341,19 +1356,9 @@
    "name": "FWFC 15/16G Williams"
   },
   {
-   "club": "Sting Corpus Christi",
-   "id": "50046558",
-   "name": "Sting CC STXCL WC GU11 Clitnovici"
-  },
-  {
-   "club": "TSG",
-   "id": "50057215",
-   "name": "Spring Spirit U11 Girls"
-  },
-  {
-   "club": "Club America Nido Dallas",
-   "id": "50022982",
-   "name": "Nido Dallas G2015/16 Grey Rivas"
+   "club": "Lone Star Legends",
+   "id": "50046621",
+   "name": "Lone Star Legends 15/16G"
   },
   {
    "club": "WTX Xtreme Dollz",
@@ -1361,9 +1366,9 @@
    "name": "West Texas Xtreme"
   },
   {
-   "club": "Lone Star Legends",
-   "id": "50046621",
-   "name": "Lone Star Legends 15/16G"
+   "club": "McKinney Soccer",
+   "id": "50022985",
+   "name": "MKY Wild 15/16G (Littrell)"
   },
   {
    "club": "Katy YSC",
@@ -1371,14 +1376,9 @@
    "name": "Katy 15G 06 - Meier"
   },
   {
-   "club": "McKinney Soccer",
-   "id": "50022985",
-   "name": "MKY Wild 15/16G (Littrell)"
-  },
-  {
-   "club": "Cosmos FC Academy",
-   "id": "40056461",
-   "name": "COSMOS FC G2015/16 A"
+   "club": "Club America Nido Dallas",
+   "id": "50022982",
+   "name": "Nido Dallas G2015/16 Grey Rivas"
   },
   {
    "club": "Houston Surf Soccer Club",
@@ -1386,74 +1386,14 @@
    "name": "U11 G White II"
   },
   {
+   "club": "Drifters FC",
+   "id": "50022983",
+   "name": "Drifters FC 15/16G Rouvaldt"
+  },
+  {
    "club": "Keller Soccer Association",
    "id": "40086767",
    "name": "Keller Quack Attack"
-  },
-  {
-   "club": "FC Dallas Youth",
-   "id": "50046584",
-   "name": "FC Dallas Youth South G2015/16"
-  },
-  {
-   "club": "Beaumont YSC",
-   "id": "40072739",
-   "name": "BMT PIERCE 15/16 GIRLS"
-  },
-  {
-   "club": "Burleson",
-   "id": "40111549",
-   "name": "Sole FC"
-  },
-  {
-   "club": "McKinney Soccer",
-   "id": "50022986",
-   "name": "MKY Black Widows 15/16G (Chincarini)"
-  },
-  {
-   "club": "Coastal Premier Alliance FC",
-   "id": "40040989",
-   "name": "Coastal Premier STXCL EC GU11 II"
-  },
-  {
-   "club": "Wells Branch SA",
-   "id": "40049940",
-   "name": "WBSA UNITED 15/16G"
-  },
-  {
-   "club": "Premier Futbol Academy of San Antonio",
-   "id": "50046567",
-   "name": "Premier FA STXCL WC GU11"
-  },
-  {
-   "club": "McKinney Soccer",
-   "id": "50022988",
-   "name": "MKY Comets FC 15/16G (Hernandez)"
-  },
-  {
-   "club": "Bay City YSC",
-   "id": "40076128",
-   "name": "U11 Galaxy FC"
-  },
-  {
-   "club": "YMCA CTX Soccer Academy",
-   "id": "40049938",
-   "name": "CTX Soccer Academy 2015/16G Flare"
-  },
-  {
-   "club": "Lonestar SAT",
-   "id": "50055608",
-   "name": "Lonestar SAT White STXCL WC GU11"
-  },
-  {
-   "club": "Katy YSC",
-   "id": "40114810",
-   "name": "Katy 15G 05 - Soria"
-  },
-  {
-   "club": "HTX",
-   "id": "40040736",
-   "name": "HTX Kingwood Gold STXCL EC GU11"
   },
   {
    "club": "Sting Soccer Club",
@@ -1461,19 +1401,9 @@
    "name": "Sting G2015/16 Zambrano"
   },
   {
-   "club": "Keller Soccer Association",
-   "id": "50055624",
-   "name": "Keller Blue Thunder"
-  },
-  {
-   "club": "BVB International Academy DFW",
-   "id": "50046619",
-   "name": "BVBIA DFW Pre-ECNL G2015/16"
-  },
-  {
-   "club": "Black Lions FC",
-   "id": "50029845",
-   "name": "BLACK LIONS FC LIONESSES STXCL WC GU11"
+   "club": "Beaumont YSC",
+   "id": "40072739",
+   "name": "BMT PIERCE 15/16 GIRLS"
   },
   {
    "club": "Grapevine Southlake SA",
@@ -1481,19 +1411,49 @@
    "name": "GSSA 15/16G Lady Lions"
   },
   {
-   "club": "Beaumont YSC",
-   "id": "50046520",
-   "name": "BMT ELITE 2015/16G D2"
+   "club": "McKinney Soccer",
+   "id": "50022986",
+   "name": "MKY Black Widows 15/16G (Chincarini)"
   },
   {
-   "club": "Greater NW Soccer Association",
-   "id": "40086621",
-   "name": "GNWSA Goonies F26"
+   "club": "FC Dallas Youth",
+   "id": "50046584",
+   "name": "FC Dallas Youth South G2015/16"
   },
   {
-   "club": "W.F. Roadrunners FC",
-   "id": "50046585",
-   "name": "WF ROADRUNNERS FC 16/17G BANDA"
+   "club": "Lonestar SAT",
+   "id": "50055608",
+   "name": "Lonestar SAT White STXCL WC GU11"
+  },
+  {
+   "club": "McKinney Soccer",
+   "id": "50022988",
+   "name": "MKY Comets FC 15/16G (Hernandez)"
+  },
+  {
+   "club": "TSG",
+   "id": "50057215",
+   "name": "Spring Spirit U11 Girls"
+  },
+  {
+   "club": "Burleson",
+   "id": "40111549",
+   "name": "Sole FC"
+  },
+  {
+   "club": "Sting Corpus Christi",
+   "id": "50060086",
+   "name": "Sting CC CBYSA GU11 Pagan"
+  },
+  {
+   "club": "HTX",
+   "id": "40040736",
+   "name": "HTX Kingwood Gold STXCL EC GU11"
+  },
+  {
+   "club": "Katy YSC",
+   "id": "40114810",
+   "name": "Katy 15G 05 - Soria"
   },
   {
    "club": "Sting Soccer Club",
@@ -1501,9 +1461,29 @@
    "name": "Sting G2015/16 Brady"
   },
   {
-   "club": "Liberty Hill Youth Soccer Association",
-   "id": "50055615",
-   "name": "LHYSA Panthers Gray 15/16G"
+   "club": "Weatherford SA",
+   "id": "40084619",
+   "name": "Lady Pumas 16"
+  },
+  {
+   "club": "Black Lions FC",
+   "id": "50029845",
+   "name": "BLACK LIONS FC LIONESSES STXCL WC GU11"
+  },
+  {
+   "club": "BVB International Academy DFW",
+   "id": "50046619",
+   "name": "BVBIA DFW Pre-ECNL G2015/16"
+  },
+  {
+   "club": "Coastal Premier Alliance FC",
+   "id": "40040989",
+   "name": "Coastal Premier STXCL EC GU11 II"
+  },
+  {
+   "club": "Sting Soccer Club",
+   "id": "50054195",
+   "name": "Sting G2015/16 Tapia"
   },
   {
    "club": "Greater Wichita Falls Soccer Association",
@@ -1512,13 +1492,23 @@
   },
   {
    "club": "Greater NW Soccer Association",
-   "id": "50055623",
-   "name": "AUS Savages F26"
+   "id": "40086621",
+   "name": "GNWSA Goonies F26"
   },
   {
-   "club": "Impact City FC",
-   "id": "50046586",
-   "name": "ICFC U11G Grey"
+   "club": "Fortress Wolves FC",
+   "id": "50019964",
+   "name": "FWFC 15/16G Dardanes"
+  },
+  {
+   "club": "Wells Branch SA",
+   "id": "40049940",
+   "name": "WBSA UNITED 15/16G"
+  },
+  {
+   "club": "Beaumont YSC",
+   "id": "50046520",
+   "name": "BMT ELITE 2015/16G D2"
   },
   {
    "club": "Pflugerville FC",
@@ -1531,19 +1521,9 @@
    "name": "Burleson Pink Thunder 16"
   },
   {
-   "club": "Fortress Wolves FC",
-   "id": "50019964",
-   "name": "FWFC 15/16G Dardanes"
-  },
-  {
-   "club": "Legacy United FC",
-   "id": "50017739",
-   "name": "Legacy United FC 16G - Sivaganesh"
-  },
-  {
-   "club": "Hardin County YSC",
-   "id": "40112115",
-   "name": "HC PERON 2015G"
+   "club": "Keller Soccer Association",
+   "id": "40086791",
+   "name": "Keller Angel City FC"
   },
   {
    "club": "Bronchos Elite",
@@ -1551,9 +1531,9 @@
    "name": "Unicorns"
   },
   {
-   "club": "Lubbock Soccer",
-   "id": "40109231",
-   "name": "Matadors"
+   "club": "YMCA CTX Soccer Academy",
+   "id": "40049938",
+   "name": "CTX Soccer Academy 2015/16G Flare"
   },
   {
    "club": "Frisco Fusion",
@@ -1561,14 +1541,24 @@
    "name": "Frisco Fusion White G2015/16"
   },
   {
-   "club": "Mansfield SA",
-   "id": "40062717",
-   "name": "Hot Shots 2016"
+   "club": "W.F. Roadrunners FC",
+   "id": "50046585",
+   "name": "WF ROADRUNNERS FC 16/17G BANDA"
   },
   {
-   "club": "Dynamos Soccer Club",
-   "id": "40040859",
-   "name": "Dynamos STXCL EC GU11"
+   "club": "Hardin County YSC",
+   "id": "40112115",
+   "name": "HC PERON 2015G"
+  },
+  {
+   "club": "Impact City FC",
+   "id": "50046586",
+   "name": "ICFC U11G Grey"
+  },
+  {
+   "club": "Lubbock Soccer",
+   "id": "40109231",
+   "name": "Matadors"
   },
   {
    "club": "Dallas Texans",
@@ -1576,24 +1566,19 @@
    "name": "Dallas Texans WTX U11G Garcia"
   },
   {
-   "club": "Pflugerville FC",
-   "id": "50046593",
-   "name": "Pflugerville FC GU10/U11 Green"
+   "club": "Mansfield SA",
+   "id": "40062717",
+   "name": "Hot Shots 2016"
   },
   {
-   "club": "Greater Randolph Area YSA",
-   "id": "50060089",
-   "name": "Toman 15/16 11U"
+   "club": "Liberty Hill Youth Soccer Association",
+   "id": "50055615",
+   "name": "LHYSA Panthers Gray 15/16G"
   },
   {
-   "club": "Albion Hurricanes FC",
-   "id": "40041006",
-   "name": "AHFC CENTRALPREMIER II STXCL EC GU11"
-  },
-  {
-   "club": "Challenge SC",
-   "id": "40040814",
-   "name": "Challenge RED STXCL EC GU11"
+   "club": "Wimberley YSC",
+   "id": "40053311",
+   "name": "Wimberley 15/16G Navy"
   },
   {
    "club": "Dallas Surf",
@@ -1601,39 +1586,19 @@
    "name": "Inspire 15/16 Black"
   },
   {
+   "club": "Challenge SC",
+   "id": "40040814",
+   "name": "Challenge RED STXCL EC GU11"
+  },
+  {
    "club": "Allen Sports Association",
    "id": "40112491",
    "name": "Banshees 17/16 (Hotz)"
   },
   {
-   "club": "FC Dallas Youth",
-   "id": "50017760",
-   "name": "FC Dallas Youth White G2015/16"
-  },
-  {
-   "club": "San Angelo SA",
-   "id": "40114717",
-   "name": "Chaos 15/16G SA"
-  },
-  {
-   "club": "Greater Randolph Area YSA",
-   "id": "40177831",
-   "name": "ROADRUNNERS (PETERSON) 15/16 11U"
-  },
-  {
-   "club": "Sting Soccer Club",
-   "id": "50054195",
-   "name": "Sting G2015/16 Tapia"
-  },
-  {
-   "club": "TAG Soccer",
-   "id": "40049431",
-   "name": "TAG 15/16G Gold"
-  },
-  {
-   "club": "Keller Soccer Association",
-   "id": "40086791",
-   "name": "Keller Angel City FC"
+   "club": "Legacy United FC",
+   "id": "50017739",
+   "name": "Legacy United FC 16G - Sivaganesh"
   },
   {
    "club": "Eagle Mountain SA",
@@ -1641,9 +1606,14 @@
    "name": "EMSA Lobitas 2015/16G"
   },
   {
-   "club": "Burleson",
-   "id": "40062674",
-   "name": "Burleson Killer Bees FC 16"
+   "club": "FC Dallas Youth",
+   "id": "50017760",
+   "name": "FC Dallas Youth White G2015/16"
+  },
+  {
+   "club": "Pflugerville FC",
+   "id": "50046593",
+   "name": "Pflugerville FC GU10/U11 Green"
   },
   {
    "club": "Keller Soccer Association",
@@ -1651,9 +1621,29 @@
    "name": "Keller Diamonds"
   },
   {
-   "club": "BVBIA DFW",
-   "id": "40095670",
-   "name": "Pre ECNL G2015/16"
+   "club": "Greater Randolph Area YSA",
+   "id": "50060089",
+   "name": "Toman 15/16 11U"
+  },
+  {
+   "club": "Dynamos Soccer Club",
+   "id": "40040859",
+   "name": "Dynamos STXCL EC GU11"
+  },
+  {
+   "club": "Greater Randolph Area YSA",
+   "id": "40177831",
+   "name": "ROADRUNNERS (PETERSON) 15/16 11U"
+  },
+  {
+   "club": "TAG Soccer",
+   "id": "40049431",
+   "name": "TAG 15/16G Gold"
+  },
+  {
+   "club": "Coppell Youth SA",
+   "id": "50046576",
+   "name": "Coppell FC 2015/16G Ballew"
   },
   {
    "club": "San Angelo Elite",
@@ -1661,9 +1651,14 @@
    "name": "San Angelo Elite 15/16G"
   },
   {
-   "club": "Coppell Youth SA",
-   "id": "50046576",
-   "name": "Coppell FC 2015/16G Ballew"
+   "club": "BVBIA DFW",
+   "id": "40095670",
+   "name": "Pre ECNL G2015/16"
+  },
+  {
+   "club": "Burleson",
+   "id": "40062674",
+   "name": "Burleson Killer Bees FC 16"
   },
   {
    "club": "McKinney Soccer",
@@ -1681,21 +1676,6 @@
    "name": "Lonestar RGV Red STXCL WC GU11"
   },
   {
-   "club": "East Texas Matadors",
-   "id": "40050672",
-   "name": "East Texas matadors 16/17"
-  },
-  {
-   "club": "Midland SA",
-   "id": "50053985",
-   "name": "WTX Mustangs -15/16"
-  },
-  {
-   "club": "Albion Hurricanes FC",
-   "id": "50046553",
-   "name": "AHFC SW BLUE STXCL EC GU11"
-  },
-  {
    "club": "Sting Soccer Club",
    "id": "40172683",
    "name": "Sting WTX G2015/16 May"
@@ -1706,19 +1686,24 @@
    "name": "Black Knights ''15/16G"
   },
   {
+   "club": "Midland SA",
+   "id": "50053985",
+   "name": "WTX Mustangs -15/16"
+  },
+  {
+   "club": "East Texas Matadors",
+   "id": "40050672",
+   "name": "East Texas matadors 16/17"
+  },
+  {
    "club": "Freedom United Soccer Club",
    "id": "50055609",
    "name": "Freedom United Soccer Club 2015/16 Girls"
   },
   {
-   "club": "Granbury SA",
-   "id": "40084643",
-   "name": "Granbury Liberty Belles 15G"
-  },
-  {
-   "club": "Lubbock Soccer",
-   "id": "40026236",
-   "name": "Blue Hurricanes"
+   "club": "Albion Hurricanes FC",
+   "id": "50046553",
+   "name": "AHFC SW BLUE STXCL EC GU11"
   },
   {
    "club": "Houston Surf Soccer Club",
@@ -1726,9 +1711,14 @@
    "name": "U11 G Black"
   },
   {
-   "club": "Midland SA",
-   "id": "40044864",
-   "name": "Purple Cheetahs -15/16"
+   "club": "Lubbock Soccer",
+   "id": "40026236",
+   "name": "Blue Hurricanes"
+  },
+  {
+   "club": "Black Lions FC",
+   "id": "50022980",
+   "name": "LIONESSES 15/16 U11 SELECT"
   },
   {
    "club": "Texas Premier SC (STX)",
@@ -1736,39 +1726,9 @@
    "name": "TXP U11G Navy Pre-DPL"
   },
   {
-   "club": "North Dallas Panthers",
-   "id": "50046600",
-   "name": "Panthers Gold 15/16G"
-  },
-  {
-   "club": "Albion Hurricanes FC",
-   "id": "40041009",
-   "name": "AHFC CENTRAL PREMIER IV STXCL EC GU11"
-  },
-  {
-   "club": "Challenge SC",
-   "id": "50017777",
-   "name": "Challenge Pre-ECNL G2016/17"
-  },
-  {
-   "club": "New Braunfels YSA",
-   "id": "40049941",
-   "name": "NB AJAX 16 Girls Blue"
-  },
-  {
-   "club": "Lake Jackson SC",
-   "id": "40076143",
-   "name": "U11 LJSC Diamonds"
-  },
-  {
-   "club": "Dynamos Soccer Club",
-   "id": "40040858",
-   "name": "Dynamos STXCL EC Montgomery GU11"
-  },
-  {
-   "club": "Caddo Mills YSA",
-   "id": "40081476",
-   "name": "10UG CM Shooters"
+   "club": "Allen Sports Association",
+   "id": "40112492",
+   "name": "FC Cappy 17/16 (Castillo)"
   },
   {
    "club": "Solar SC",
@@ -1776,9 +1736,9 @@
    "name": "Solar 16G Carrillo"
   },
   {
-   "club": "Allen Sports Association",
-   "id": "40112492",
-   "name": "FC Cappy 17/16 (Castillo)"
+   "club": "Midland SA",
+   "id": "40044864",
+   "name": "Purple Cheetahs -15/16"
   },
   {
    "club": "Castroville United",
@@ -1786,14 +1746,59 @@
    "name": "Castroville United STXCL-WC GU11"
   },
   {
-   "club": "San Angelo SA",
-   "id": "40087437",
-   "name": "Black Widows 15/16G SA"
+   "club": "Challenge SC",
+   "id": "50017777",
+   "name": "Challenge Pre-ECNL G2016/17"
   },
   {
-   "club": "Black Lions FC",
-   "id": "50022980",
-   "name": "LIONESSES 15/16 U11 SELECT"
+   "club": "Albion Hurricanes FC",
+   "id": "40041009",
+   "name": "AHFC CENTRAL PREMIER IV STXCL EC GU11"
+  },
+  {
+   "club": "Dynamos Soccer Club",
+   "id": "40040858",
+   "name": "Dynamos STXCL EC Montgomery GU11"
+  },
+  {
+   "club": "New Braunfels YSA",
+   "id": "40049941",
+   "name": "NB AJAX 16 Girls Blue"
+  },
+  {
+   "club": "Bay City YSC",
+   "id": "50061612",
+   "name": "U11 Galaxy FC"
+  },
+  {
+   "club": "Freeport Soccer Club",
+   "id": "50046609",
+   "name": "U11 Venom"
+  },
+  {
+   "club": "Caddo Mills YSA",
+   "id": "40081476",
+   "name": "10UG CM Shooters"
+  },
+  {
+   "club": "North Dallas Panthers",
+   "id": "50046600",
+   "name": "Panthers Gold 15/16G"
+  },
+  {
+   "club": "Lonestar ATX",
+   "id": "50019968",
+   "name": "Lonestar ATX Silver NTH STXCL-WC GU11"
+  },
+  {
+   "club": "Capital City SC",
+   "id": "50060088",
+   "name": "U11G Sky South"
+  },
+  {
+   "club": "Aledo Soccer Club",
+   "id": "50059293",
+   "name": "Aledo Soccer Club - GU11 Black"
   },
   {
    "club": "Cornerstone Youth Sports",
@@ -1806,49 +1811,9 @@
    "name": "HTX South White STXCL EC GU11"
   },
   {
-   "club": "Lonestar ATX",
-   "id": "50019968",
-   "name": "Lonestar ATX Silver NTH STXCL-WC GU11"
-  },
-  {
-   "club": "Aledo Soccer Club",
-   "id": "50059293",
-   "name": "Aledo Soccer Club - GU11 Black"
-  },
-  {
-   "club": "Capital City SC",
-   "id": "50060088",
-   "name": "U11G Sky South"
-  },
-  {
-   "club": "Valor FC",
-   "id": "50059291",
-   "name": "Valor FC 15/16G"
-  },
-  {
-   "club": "FIERCE United",
-   "id": "40053260",
-   "name": "FIERCE 16G Navy"
-  },
-  {
-   "club": "Challenge SC",
-   "id": "40040870",
-   "name": "Challenge Aggieland RED STXCL EC GU11"
-  },
-  {
-   "club": "LTFC",
-   "id": "40053132",
-   "name": "LTYA U11G Candy Crushers"
-  },
-  {
-   "club": "Inwood Soccer Club",
-   "id": "40039733",
-   "name": "ID Pursuit FC G2015/16 D2"
-  },
-  {
-   "club": "Houston Rangers",
-   "id": "50046602",
-   "name": "Houston Rangers U11 Academy"
+   "club": "San Angelo SA",
+   "id": "40114717",
+   "name": "Chaos 15/16G SA"
   },
   {
    "club": "Dallas Surf",
@@ -1856,14 +1821,19 @@
    "name": "Dallas Surf U11G Black"
   },
   {
+   "club": "Challenge SC",
+   "id": "40040870",
+   "name": "Challenge Aggieland RED STXCL EC GU11"
+  },
+  {
    "club": "Boerne SC",
    "id": "50060087",
    "name": "Boerne Soccer Club 2015/16G Navy"
   },
   {
-   "club": "Deer Park Soccer FC",
-   "id": "40065908",
-   "name": "DPSFC U11G Neitz East"
+   "club": "Inwood Soccer Club",
+   "id": "40039733",
+   "name": "ID Pursuit FC G2015/16 D2"
   },
   {
    "club": "Fort Worth Rayados Soccer Academy",
@@ -1871,14 +1841,29 @@
    "name": "Rayados Fort Worth U11 Girls"
   },
   {
+   "club": "FC Dallas Youth",
+   "id": "50046578",
+   "name": "FC Dallas Youth Black G2015/16"
+  },
+  {
+   "club": "Greater NW Soccer Association",
+   "id": "40114316",
+   "name": "GNWSA Infinity F26"
+  },
+  {
+   "club": "Valor FC",
+   "id": "50059291",
+   "name": "Valor FC 15/16G"
+  },
+  {
    "club": "Burleson",
    "id": "40062679",
    "name": "Burleson Bobcats 16"
   },
   {
-   "club": "FC Dallas Youth",
-   "id": "50046578",
-   "name": "FC Dallas Youth Black G2015/16"
+   "club": "LTFC",
+   "id": "40053132",
+   "name": "LTYA U11G Candy Crushers"
   },
   {
    "club": "Texas Warriors FC",
@@ -1886,14 +1871,14 @@
    "name": "Texas Warriors FC U11G Red"
   },
   {
+   "club": "Houston Rangers",
+   "id": "50046602",
+   "name": "Houston Rangers U11 Academy"
+  },
+  {
    "club": "City of Forney",
    "id": "40080824",
    "name": "Lady Firebirds 15/16"
-  },
-  {
-   "club": "Dallas Cosmos Soccer Club",
-   "id": "50054200",
-   "name": "Dallas Cosmos 15/16G White"
   },
   {
    "club": "Houston Wolves Soccer Club",
@@ -1901,19 +1886,19 @@
    "name": "Black STXCL EC GU11"
   },
   {
-   "club": "Lake Jackson SC",
-   "id": "40112211",
-   "name": "U11 Fusion United"
+   "club": "Deer Park Soccer FC",
+   "id": "40065908",
+   "name": "DPSFC U11G Neitz East"
   },
   {
-   "club": "Baytown Saints YSC",
-   "id": "40055501",
-   "name": "11U BSYSC Hotshots"
+   "club": "Dallas Cosmos Soccer Club",
+   "id": "50054200",
+   "name": "Dallas Cosmos 15/16G White"
   },
   {
-   "club": "Pflugerville FC",
-   "id": "40053238",
-   "name": "PAYSL GU11 Wildcats"
+   "club": "Challenge SC",
+   "id": "40040825",
+   "name": "Challenge East STXCL EC GU11"
   },
   {
    "club": "Colleyville Soccer Association",
@@ -1921,19 +1906,49 @@
    "name": "Colleyville SA Phantom - 15/16GR - Medlock"
   },
   {
+   "club": "San Angelo SA",
+   "id": "40087437",
+   "name": "Black Widows 15/16G SA"
+  },
+  {
+   "club": "Lake Jackson SC",
+   "id": "50061059",
+   "name": "U11 LJSC Diamonds"
+  },
+  {
+   "club": "Pflugerville FC",
+   "id": "40053238",
+   "name": "PAYSL GU11 Wildcats"
+  },
+  {
    "club": "Hardin County YSC",
    "id": "50046524",
    "name": "HC IMPACT PRICE 2016G"
   },
   {
+   "club": "Baytown Saints YSC",
+   "id": "40055501",
+   "name": "11U BSYSC Hotshots"
+  },
+  {
+   "club": "FIERCE United",
+   "id": "40053260",
+   "name": "FIERCE 16G Navy"
+  },
+  {
+   "club": "City of Forney",
+   "id": "40080799",
+   "name": "Ladybugs 15/16"
+  },
+  {
+   "club": "El Paso Locomotive FC",
+   "id": "50017765",
+   "name": "Locomotive FC EPPL G2015/16 Gomez"
+  },
+  {
    "club": "Dallas Premier Soccer Club",
    "id": "50054199",
    "name": "Dallas Premier Soccer Club 15/16G"
-  },
-  {
-   "club": "Greater NW Soccer Association",
-   "id": "40114316",
-   "name": "GNWSA Infinity F26"
   },
   {
    "club": "Tri County SA",
@@ -1946,44 +1961,9 @@
    "name": "AHFC CENTRAL BLUE STXCL EC GU11"
   },
   {
-   "club": "City of Forney",
-   "id": "40080799",
-   "name": "Ladybugs 15/16"
-  },
-  {
-   "club": "Challenge SC",
-   "id": "40040825",
-   "name": "Challenge East STXCL EC GU11"
-  },
-  {
-   "club": "Challenge SC",
-   "id": "50017788",
-   "name": "Challenge East RED STXCL EC GU11"
-  },
-  {
-   "club": "Coastal Premier Alliance FC",
-   "id": "50046552",
-   "name": "Coastal Premier STXCL EC GU11"
-  },
-  {
-   "club": "Albion Hurricanes FC",
-   "id": "40041010",
-   "name": "AHFC CENTRAL PREMIER III STXCL EC GU11"
-  },
-  {
-   "club": "Mesquite SA",
-   "id": "40112750",
-   "name": "Mesquite SA 15/16 FC Mustangs"
-  },
-  {
-   "club": "Dallas Hornets",
-   "id": "50029851",
-   "name": "Dallas Hornets U11G Green"
-  },
-  {
-   "club": "Greater Wichita Falls Soccer Association",
-   "id": "40115319",
-   "name": "Greater Wichita Falls SA Rockstarz 16"
+   "club": "Birdville Area Youth Futbol Alliance",
+   "id": "40086712",
+   "name": "BAYFA Crushers"
   },
   {
    "club": "Albion SC Dallas",
@@ -1991,34 +1971,19 @@
    "name": "ALBION SC Dallas Inspire 1 15/16"
   },
   {
-   "club": "Dallas Roma FC",
-   "id": "50055617",
-   "name": "Dallas Roma FC 2015/16Girls"
+   "club": "Mesquite SA",
+   "id": "40112750",
+   "name": "Mesquite SA 15/16 FC Mustangs"
   },
   {
-   "club": "Atletico Dallas Youth",
-   "id": "50017742",
-   "name": "Atletico Dallas Youth DFW-C G2015/16 Voth"
+   "club": "Greater Wichita Falls Soccer Association",
+   "id": "40115319",
+   "name": "Greater Wichita Falls SA Rockstarz 16"
   },
   {
-   "club": "Birdville Area Youth Futbol Alliance",
-   "id": "40086712",
-   "name": "BAYFA Crushers"
-  },
-  {
-   "club": "Lonestar ATX",
-   "id": "50019969",
-   "name": "Lonestar ATX White NTH STXCL-WC GU11"
-  },
-  {
-   "club": "Burleson",
-   "id": "40062663",
-   "name": "Burleson Huskies"
-  },
-  {
-   "club": "Legaci X",
-   "id": "40172640",
-   "name": "LegaciX 15/16G"
+   "club": "Coastal Premier Alliance FC",
+   "id": "50046552",
+   "name": "Coastal Premier STXCL EC GU11"
   },
   {
    "club": "Imperial Soccer Club",
@@ -2026,19 +1991,59 @@
    "name": "Imperial SC STXCL EC G2015/16 Red"
   },
   {
-   "club": "Lake Cities SA",
-   "id": "50054201",
-   "name": "LCSA Sky Strikers"
-  },
-  {
-   "club": "El Paso Locomotive FC",
-   "id": "50017765",
-   "name": "Locomotive FC EPPL G2015/16 Gomez"
+   "club": "Albion Hurricanes FC",
+   "id": "40041010",
+   "name": "AHFC CENTRAL PREMIER III STXCL EC GU11"
   },
   {
    "club": "Hill Country United",
-   "id": "40044210",
+   "id": "50061055",
    "name": "HC United STXCL WC GU11 White"
+  },
+  {
+   "club": "Atletico Dallas Youth",
+   "id": "50017742",
+   "name": "Atletico Dallas Youth DFW-C G2015/16 Voth"
+  },
+  {
+   "club": "Challenge SC",
+   "id": "50017788",
+   "name": "Challenge East RED STXCL EC GU11"
+  },
+  {
+   "club": "Dallas Hornets",
+   "id": "50029851",
+   "name": "Dallas Hornets U11G Green"
+  },
+  {
+   "club": "Legaci X",
+   "id": "40172640",
+   "name": "LegaciX 15/16G"
+  },
+  {
+   "club": "Burleson",
+   "id": "40062663",
+   "name": "Burleson Huskies"
+  },
+  {
+   "club": "Lonestar ATX",
+   "id": "50019969",
+   "name": "Lonestar ATX White NTH STXCL-WC GU11"
+  },
+  {
+   "club": "Dallas Roma FC",
+   "id": "50055617",
+   "name": "Dallas Roma FC 2015/16Girls"
+  },
+  {
+   "club": "Granbury SA",
+   "id": "40084643",
+   "name": "Granbury Liberty Belles 15G"
+  },
+  {
+   "club": "Lake Cities SA",
+   "id": "50054201",
+   "name": "LCSA Sky Strikers"
   },
   {
    "club": "Dallas Deportivo FC",
@@ -2046,9 +2051,9 @@
    "name": "Dallas Deportivo F.C 2016G Martinez"
   },
   {
-   "club": "Dynamos Soccer Club",
-   "id": "40040855",
-   "name": "Dynamos STXCL EC GU10"
+   "club": "Waxahachie SA",
+   "id": "40113183",
+   "name": "Striker Things 11UG"
   },
   {
    "club": "Atletico Dallas Youth",
@@ -2056,24 +2061,19 @@
    "name": "Atletico Dallas Youth TX-C G2015/16"
   },
   {
-   "club": "Waxahachie SA",
-   "id": "40113183",
-   "name": "Striker Things 11UG"
+   "club": "Dynamos Soccer Club",
+   "id": "40040855",
+   "name": "Dynamos STXCL EC GU10"
   },
   {
-   "club": "Leander YSA",
-   "id": "40053135",
-   "name": "Leander FC 2015/16 G (Burch)"
+   "club": "Lake Jackson SC",
+   "id": "40112211",
+   "name": "U11 Fusion United"
   },
   {
    "club": "East Lake Houston YSA",
-   "id": "40039593",
+   "id": "50061609",
    "name": "ELHYSA ODC Sprint FC 15G EDPL"
-  },
-  {
-   "club": "Albion Hurricanes FC",
-   "id": "50046556",
-   "name": "AHFC NW PREMIER II STXCL EC GU11"
   },
   {
    "club": "City of Forney",
@@ -2081,14 +2081,14 @@
    "name": "Scarlet Strikers 15/16"
   },
   {
-   "club": "Pflugerville FC",
-   "id": "40053134",
-   "name": "PAYSL GU11 Lions"
+   "club": "Albion Hurricanes FC",
+   "id": "50046556",
+   "name": "AHFC NW PREMIER II STXCL EC GU11"
   },
   {
-   "club": "Premier Futbol Academy of San Antonio",
-   "id": "50046594",
-   "name": "Premier FA U11G Green"
+   "club": "Leander YSA",
+   "id": "40053135",
+   "name": "Leander FC 2015/16 G (Burch)"
   },
   {
    "club": "Lonestar ATX",
@@ -2096,14 +2096,29 @@
    "name": "Lonestar ATX Gold NTH STXCL-WC GU11"
   },
   {
-   "club": "Katy YSC",
-   "id": "40114811",
-   "name": "Katy 15G 03 - Berkowitz"
+   "club": "Premier Futbol Academy of San Antonio",
+   "id": "50046594",
+   "name": "Premier FA U11G Green"
+  },
+  {
+   "club": "Pflugerville FC",
+   "id": "40053134",
+   "name": "PAYSL GU11 Lions"
   },
   {
    "club": "Club America Nido Dallas",
    "id": "50057213",
    "name": "Nido Dallas White G2015/16"
+  },
+  {
+   "club": "Katy YSC",
+   "id": "40114811",
+   "name": "Katy 15G 03 - Berkowitz"
+  },
+  {
+   "club": "Victory SC",
+   "id": "50059292",
+   "name": "Victory SC 15/16 Girls West"
   },
   {
    "club": "Galveston County YS",
@@ -2112,13 +2127,8 @@
   },
   {
    "club": "Houstonians FC",
-   "id": "40041068",
+   "id": "50061611",
    "name": "Houstonians FC N STXCL EC GU11"
-  },
-  {
-   "club": "Victory SC",
-   "id": "50059292",
-   "name": "Victory SC 15/16 Girls West"
   },
   {
    "club": "Meca United",
@@ -2129,6 +2139,11 @@
    "club": "Kaptiva Sports Academy",
    "id": "40040971",
    "name": "Kaptiva Sports Academy TX Purple STXCL EC GU11"
+  },
+  {
+   "club": "El Paso Premier League",
+   "id": "50060594",
+   "name": "Team Mexico Red 16"
   },
   {
    "club": "North Austin Soccer Alliance",
@@ -2172,7 +2187,7 @@
   },
   {
    "club": "FWYSA",
-   "id": "40038931",
+   "id": "50061608",
    "name": "COYOTES G"
   },
   {
@@ -2256,11 +2271,6 @@
    "name": "Suns FC U11 Girls"
   },
   {
-   "club": "El Paso Premier League",
-   "id": "40057187",
-   "name": "Team Mexico Red 16"
-  },
-  {
    "club": "Frisco Soccer Association",
    "id": "40062118",
    "name": "FSA Strikers 2015/16GR (Dyson)"
@@ -2274,11 +2284,6 @@
    "club": "Frisco Soccer Association",
    "id": "40062147",
    "name": "FSA Lady Warriors 2015/16GR (I Ibrahim)"
-  },
-  {
-   "club": "Dallas Surf",
-   "id": "40073908",
-   "name": "Inspire 15/16 White"
   },
   {
    "club": "Texoma Youth Soccer Association",
@@ -2861,11 +2866,6 @@
    "name": "Inter Nova FC 16/17G Loredo"
   },
   {
-   "club": "Heir FC",
-   "id": "40208282",
-   "name": "Heir FC U11G Pre-GA Blanton"
-  },
-  {
    "club": "Solar SC",
    "id": "40209661",
    "name": "Hernandez 17G"
@@ -2904,6 +2904,36 @@
    "club": "Abilene Youth Sports Authority",
    "id": "40220518",
    "name": "Menchaca/Lady Strikers FC"
+  },
+  {
+   "club": "Gulf Coast SC",
+   "id": "40224963",
+   "name": "GC REC U11G CAMPBELL"
+  },
+  {
+   "club": "Independent Teams - NTX",
+   "id": "40228633",
+   "name": "RATM Futsal"
+  },
+  {
+   "club": "HTX - South",
+   "id": "40232963",
+   "name": "HTX LC U11G Super Strikers FC - Stubbs (F26)"
+  },
+  {
+   "club": "HTX - South",
+   "id": "40233009",
+   "name": "FW U10G - Freeman"
+  },
+  {
+   "club": "Ziad Soccer Academy",
+   "id": "40233432",
+   "name": "Ziad Soccer Academy"
+  },
+  {
+   "club": "Ziad Soccer Academy",
+   "id": "40233433",
+   "name": "Zsa 2016 girls Blue"
   }
  ]
 }

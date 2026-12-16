@@ -1,10 +1,25 @@
 {
  "age": "GU16",
  "age_slug": "u16",
- "fetched_at": "2026-12-08T20:17:27.171082+00:00",
+ "fetched_at": "2026-12-16T03:56:37.101790+00:00",
  "state": "WA",
  "state_slug": "washington",
  "teams": [
+  {
+   "club": "Crossfire Premier",
+   "id": "50049661",
+   "name": "XF ECNL G2010/11"
+  },
+  {
+   "club": "Seattle United",
+   "id": "50049660",
+   "name": "Seattle United ECNL G2010/11"
+  },
+  {
+   "club": "Cascade FC",
+   "id": "50030509",
+   "name": "Cascade FC N1 G2010/11 Green"
+  },
   {
    "club": "Washington Rush",
    "id": "50049658",
@@ -34,11 +49,6 @@
    "club": "PacNW",
    "id": "40019836",
    "name": "N1 G2010/11 Maroon (WA)"
-  },
-  {
-   "club": "Cascade FC",
-   "id": "50030509",
-   "name": "Cascade FC N1 G2010/11 Green"
   },
   {
    "club": "Wenatchee FA",
@@ -86,6 +96,11 @@
    "name": "GA 10/11"
   },
   {
+   "club": "NPSA",
+   "id": "50061190",
+   "name": "WW SURF ASPIRE 10/11"
+  },
+  {
    "club": "Washington East Surf Soccer Club",
    "id": "50019678",
    "name": "ASPIRE 10/11"
@@ -111,23 +126,13 @@
    "name": "Washington Premier ECNL G2010/11"
   },
   {
-   "club": "Seattle United",
-   "id": "50049660",
-   "name": "ECNL G2010/11"
-  },
-  {
    "club": "PacNW",
-   "id": "40090416",
+   "id": "50062021",
    "name": "SC ECNL G2010/11"
   },
   {
-   "club": "Crossfire Premier",
-   "id": "50049661",
-   "name": "XF ECNL G2010/11"
-  },
-  {
    "club": "Eastside FC (WA)",
-   "id": "40090429",
+   "id": "50062022",
    "name": "Eastside FC ECNL G2010/11"
   },
   {
@@ -143,7 +148,7 @@
   {
    "club": "Three Rivers Soccer Club",
    "id": "50019683",
-   "name": "3RSC ECNL RL G2010/11"
+   "name": "GU16 Hacker"
   },
   {
    "club": "PacNW",
@@ -153,12 +158,12 @@
   {
    "club": "Snohomish United",
    "id": "50019685",
-   "name": "ECNL RL G2010/11"
+   "name": "Snohomish United ECNL-RL G2010/11"
   },
   {
    "club": "Whatcom FC Rangers",
    "id": "50019686",
-   "name": "ECNL RL G2010/11"
+   "name": "GU16 ECNL RL"
   },
   {
    "club": "Valor Soccer",
@@ -183,7 +188,7 @@
   {
    "club": "Northwest United FC",
    "id": "50019691",
-   "name": "Northwest United ECNL RL G2010/11"
+   "name": "ECNL RL G10"
   },
   {
    "club": "Spokane Shadow",
@@ -192,7 +197,7 @@
   },
   {
    "club": "Spokane Shadow",
-   "id": "40093628",
+   "id": "50062023",
    "name": "GU16 GA"
   },
   {
@@ -271,6 +276,11 @@
    "name": "G10- Galaxy"
   },
   {
+   "club": "Blackhills FC",
+   "id": "50061191",
+   "name": "Blackhills FC GU16 Black"
+  },
+  {
    "club": "Washington East Surf Soccer Club",
    "id": "40202206",
    "name": "WE Surf SC CB U16 GA Aspire"
@@ -297,13 +307,38 @@
   },
   {
    "club": "Washington East Surf Soccer Club",
-   "id": "40215692",
+   "id": "50062024",
    "name": "U16GA"
   },
   {
    "club": "WW Surf",
    "id": "40215696",
    "name": "WW SURF GA 10/11"
+  },
+  {
+   "club": "West Sound Soccer Academy",
+   "id": "50061192",
+   "name": "WSSA G2010-2012"
+  },
+  {
+   "club": "Columbia Premier Soccer Club",
+   "id": "40230605",
+   "name": "Columbia Premier SC 10G Black1"
+  },
+  {
+   "club": "Pacific FC Washington",
+   "id": "40230729",
+   "name": "Pacific FC N1 G2010/11 Hurricanes (OR)"
+  },
+  {
+   "club": "Pacific FC Washington",
+   "id": "40230749",
+   "name": "Pacific FC 10G Current"
+  },
+  {
+   "club": "Washington Premier FC",
+   "id": "40235558",
+   "name": "G10 ECNL U16"
   }
  ]
 }

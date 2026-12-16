@@ -1,10 +1,15 @@
 {
  "age": "GU19",
  "age_slug": "u18",
- "fetched_at": "2026-12-08T19:52:07.346950+00:00",
+ "fetched_at": "2026-12-16T03:31:17.739028+00:00",
  "state": "NY",
  "state_slug": "new-york",
  "teams": [
+  {
+   "club": "WNY Flash Academy",
+   "id": "50058150",
+   "name": "WNY Flash ECNL RL G2008/09"
+  },
   {
    "club": "Kingston Area Soccer League",
    "id": "40053350",
@@ -14,6 +19,16 @@
    "club": "East Islip Soccer Club",
    "id": "50029130",
    "name": "Stars"
+  },
+  {
+   "club": "Buffalo Stallions",
+   "id": "50014848",
+   "name": "Buffalo Stallions U18 Girls"
+  },
+  {
+   "club": "Brooklyn United Academy",
+   "id": "50014835",
+   "name": "BKU G08/09 NAL"
   },
   {
    "club": "East Islip Soccer Club",
@@ -31,14 +46,24 @@
    "name": "Herlovsen"
   },
   {
-   "club": "Atlantic United SB/LGN SC",
-   "id": "50056497",
-   "name": "G2008/G2009 MC Inferno"
-  },
-  {
    "club": "Athletic Soccer Club Saugerties - HV",
    "id": "40053404",
    "name": "Athletic SC Girls Blue U18"
+  },
+  {
+   "club": "Asphalt Green",
+   "id": "50054139",
+   "name": "Girls U19 NAL"
+  },
+  {
+   "club": "WNY Flash Academy",
+   "id": "50058149",
+   "name": "WNY Flash Rochester ECNL RL G2008/09"
+  },
+  {
+   "club": "Atlantic United SB/LGN SC",
+   "id": "50056497",
+   "name": "G2008/G2009 MC Inferno"
   },
   {
    "club": "New Rochelle",
@@ -46,19 +71,14 @@
    "name": "New Rochelle Girls 2009/2010"
   },
   {
-   "club": "VOB Soccer Club (LIJSL)",
-   "id": "40087637",
-   "name": "Thunder"
-  },
-  {
    "club": "Island Trees Soccer Club",
    "id": "40087633",
    "name": "Wolfpack"
   },
   {
-   "club": "JP Soccer",
-   "id": "40037689",
-   "name": "G2008/09"
+   "club": "VOB Soccer Club (LIJSL)",
+   "id": "40087637",
+   "name": "Thunder"
   },
   {
    "club": "New Paltz Travel Soccer",
@@ -71,9 +91,9 @@
    "name": "TOPSC Firehawks 2008/2009"
   },
   {
-   "club": "WNY Flash Academy",
-   "id": "50058149",
-   "name": "WNY Flash Rochester ECNL RL G2008/09"
+   "club": "JP Soccer",
+   "id": "40037689",
+   "name": "G2008/09"
   },
   {
    "club": "Northport Cow Harbor United Soccer Club",
@@ -89,11 +109,6 @@
    "club": "Lynbrook/East Rockaway SC",
    "id": "40037963",
    "name": "Lightning - 2008/2009 Girls"
-  },
-  {
-   "club": "Brooklyn United Academy",
-   "id": "50014835",
-   "name": "BKU G08/09 NAL"
   },
   {
    "club": "Empire City Soccer Academy",
@@ -166,6 +181,21 @@
    "name": "Showtime FC GU18 G2009/10"
   },
   {
+   "club": "Western New York Flash",
+   "id": "50060712",
+   "name": "WNY Flash Rochester ECNL RL G2008/09"
+  },
+  {
+   "club": "FC Dynamo ROC",
+   "id": "40231236",
+   "name": "FC Dynamo ROC GU18"
+  },
+  {
+   "club": "East Coast Surf",
+   "id": "40231318",
+   "name": "East Coast Surf N1 2008/09 Blue"
+  },
+  {
    "club": "Empire State Youth Soccer Club",
    "id": "50014845",
    "name": "U19G DPL"
@@ -186,19 +216,9 @@
    "name": "RNY FC Youth DPL G2008/2009"
   },
   {
-   "club": "Buffalo Stallions",
-   "id": "50014848",
-   "name": "Buffalo Stallions U18 Girls"
-  },
-  {
    "club": "South Bronx Utd",
    "id": "40038797",
    "name": "SBU Girls 2008-10"
-  },
-  {
-   "club": "Asphalt Green",
-   "id": "50054139",
-   "name": "Girls U19 NAL"
   },
   {
    "club": "DUSC",
@@ -296,11 +316,6 @@
    "name": "ECNL RL G2008/09 Northeast"
   },
   {
-   "club": "WNY Flash Academy",
-   "id": "50058150",
-   "name": "WNY Flash ECNL RL G2008/09"
-  },
-  {
    "club": "East Coast Surf",
    "id": "40206652",
    "name": "SC - N1 G2008/09"
@@ -347,7 +362,7 @@
   },
   {
    "club": "NY Rush",
-   "id": "40210593",
+   "id": "50060715",
    "name": "Rochester Rush N1 GU19 (NY)"
   },
   {

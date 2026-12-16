@@ -1,7 +1,7 @@
 {
  "age": "GU11",
  "age_slug": "u11",
- "fetched_at": "2026-12-08T19:58:17.185847+00:00",
+ "fetched_at": "2026-12-16T03:37:27.157073+00:00",
  "state": "OK",
  "state_slug": "oklahoma",
  "teams": [
@@ -31,11 +31,6 @@
    "name": "Tulsa SC 15/16G Inspire"
   },
   {
-   "club": "Oklahoma Energy FC",
-   "id": "50022351",
-   "name": "OK Energy FC G16 White"
-  },
-  {
    "club": "South Lakes SC",
    "id": "50029489",
    "name": "Oklahoma Cosmos 15/16G Elite"
@@ -44,6 +39,11 @@
    "club": "Oklahoma Energy FC",
    "id": "40095393",
    "name": "OK Energy FC Frontier Pre-ECNL G2015/16"
+  },
+  {
+   "club": "Oklahoma Energy FC",
+   "id": "50022365",
+   "name": "OK Energy FC Pre-ECNL G16 FL"
   },
   {
    "club": "FC Tulsa Academy",
@@ -56,14 +56,14 @@
    "name": "FC Tulsa Academy Pre-ECNL G2015/16"
   },
   {
+   "club": "Oklahoma Energy FC",
+   "id": "50022351",
+   "name": "OK Energy FC G16 White"
+  },
+  {
    "club": "OKC 405 FC",
    "id": "50022356",
    "name": "OKC 405 FC U11 G - Elite"
-  },
-  {
-   "club": "Oklahoma Energy FC",
-   "id": "50022365",
-   "name": "OK Energy FC Pre-ECNL G16 FL"
   },
   {
    "club": "Oklahoma Energy FC",
@@ -71,9 +71,14 @@
    "name": "OK Energy FC Pre ECNL G2015/16 II"
   },
   {
-   "club": "Broken Arrow Soccer Club",
-   "id": "50016144",
-   "name": "BASC Express G2015/16 Premier"
+   "club": "Oklahoma Energy FC",
+   "id": "50053042",
+   "name": "Oklahoma Energy FC OK Academy G17- Sorato"
+  },
+  {
+   "club": "West Side Alliance SC",
+   "id": "50061874",
+   "name": "Campbell 2016"
   },
   {
    "club": "West Side Alliance SC",
@@ -81,14 +86,19 @@
    "name": "West Side Alliance Pre-ECNL G2015/16 White"
   },
   {
+   "club": "Oklahoma Energy FC",
+   "id": "40095394",
+   "name": "OK Energy FC Frontier Pre-ECNL G2015/16 White"
+  },
+  {
    "club": "Oklahoma Celtic",
    "id": "50022359",
    "name": "Inspire 15/16"
   },
   {
-   "club": "Oklahoma Energy FC",
-   "id": "40095394",
-   "name": "OK Energy FC Frontier Pre-ECNL G2015/16 White"
+   "club": "Broken Arrow Soccer Club",
+   "id": "50016144",
+   "name": "BASC Express G2015/16 Premier"
   },
   {
    "club": "Oklahoma Energy FC",
@@ -101,19 +111,9 @@
    "name": "Select 16G"
   },
   {
-   "club": "Oklahoma Energy FC",
-   "id": "50053042",
-   "name": "Oklahoma Energy FC OK Academy G17- Sorato"
-  },
-  {
    "club": "Broken Arrow Soccer Club",
    "id": "50022350",
    "name": "Ladybugs - Chavez"
-  },
-  {
-   "club": "Oklahoma Energy FC",
-   "id": "50016139",
-   "name": "OK Energy FC Academy G17 - Juarez"
   },
   {
    "club": "West Side Alliance SC",
@@ -121,14 +121,19 @@
    "name": "WSA SOUTH U11G (Ramey)"
   },
   {
+   "club": "Oklahoma Celtic",
+   "id": "50022349",
+   "name": "Oklahoma Celtic 2015/16G White"
+  },
+  {
+   "club": "Oklahoma Energy FC",
+   "id": "50016139",
+   "name": "OK Energy FC Academy G17 - Juarez"
+  },
+  {
    "club": "Tulsa Soccer Club",
    "id": "50016140",
    "name": "Tulsa SC 15/16G Navy"
-  },
-  {
-   "club": "Lawton SC",
-   "id": "50022355",
-   "name": "LSC Wildcats 2016 Girls"
   },
   {
    "club": "NE Oklahoma FC",
@@ -136,9 +141,14 @@
    "name": "NEOFC 15/16 Girls Blue"
   },
   {
-   "club": "Oklahoma Celtic",
-   "id": "50022349",
-   "name": "Oklahoma Celtic 2015/16G White"
+   "club": "West Side Alliance SC",
+   "id": "50022342",
+   "name": "WSA OKC U11 Girls (Singleton)"
+  },
+  {
+   "club": "Lawton SC",
+   "id": "50022355",
+   "name": "Lawton SC Legacy 2016G"
   },
   {
    "club": "Broken Arrow Soccer Club",
@@ -156,21 +166,6 @@
    "name": "PC United U11G"
   },
   {
-   "club": "Enid SC",
-   "id": "50016138",
-   "name": "Atletico Oklahoma U11G"
-  },
-  {
-   "club": "FC Tulsa Academy",
-   "id": "50016136",
-   "name": "FC Tulsa Academy 16 Girls Premier"
-  },
-  {
-   "club": "West Side Alliance SC",
-   "id": "50022342",
-   "name": "WSA OKC U11 Girls (Singleton)"
-  },
-  {
    "club": "Northwest Optimist SC",
    "id": "50022358",
    "name": "NWO FC 2016 G"
@@ -179,6 +174,11 @@
    "club": "NE Oklahoma FC",
    "id": "50022348",
    "name": "NEOFC Bartlesville 15/16 Girls Gray"
+  },
+  {
+   "club": "Enid SC",
+   "id": "50016138",
+   "name": "Atletico Oklahoma U11G"
   },
   {
    "club": "Oklahoma Energy FC",
@@ -194,6 +194,11 @@
    "club": "NE Oklahoma FC",
    "id": "50022347",
    "name": "NEOFC 15/16 Girls Red"
+  },
+  {
+   "club": "FC Tulsa Academy",
+   "id": "50016136",
+   "name": "16 Girls Premier"
   },
   {
    "club": "Tulsa Soccer Club",
@@ -366,14 +371,19 @@
    "name": "2016 Girls Gray"
   },
   {
-   "club": "West Side Alliance SC",
-   "id": "40209790",
-   "name": "Campbell 2016"
-  },
-  {
    "club": "NE Oklahoma FC",
    "id": "40209812",
    "name": "Neofc 15/16 Girls"
+  },
+  {
+   "club": "West Side Alliance SC",
+   "id": "40236006",
+   "name": "West Side Alliance Pre-ECNL G2016/17 Tulsa Select"
+  },
+  {
+   "club": "NE Oklahoma FC",
+   "id": "40236043",
+   "name": "NEOFC - 17G Blue"
   }
  ]
 }

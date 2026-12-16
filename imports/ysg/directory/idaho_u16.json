@@ -1,10 +1,15 @@
 {
  "age": "GU16",
  "age_slug": "u16",
- "fetched_at": "2026-12-08T19:16:41.712509+00:00",
+ "fetched_at": "2026-12-16T02:56:06.763210+00:00",
  "state": "ID",
  "state_slug": "idaho",
  "teams": [
+  {
+   "club": "Boise Timbers | Thorns",
+   "id": "50008095",
+   "name": "Boise Thorns ECNL G2010/11"
+  },
   {
    "club": "Valley Soccer Club",
    "id": "40084100",
@@ -36,11 +41,6 @@
    "name": "Aspire 10/11"
   },
   {
-   "club": "Boise Timbers | Thorns",
-   "id": "50008095",
-   "name": "Boise Thorns ECNL G2010/11"
-  },
-  {
    "club": "Idaho Rush Soccer Club",
    "id": "40092362",
    "name": "Idaho Rush ECNL RL G2010/11"
@@ -64,6 +64,11 @@
    "club": "Idaho Storm",
    "id": "40208131",
    "name": "Idaho Storm U16G"
+  },
+  {
+   "club": "CGA Academy SC",
+   "id": "40229938",
+   "name": "CGA U16G Elite"
   }
  ]
 }

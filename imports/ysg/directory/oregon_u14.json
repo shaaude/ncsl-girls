@@ -1,7 +1,7 @@
 {
  "age": "GU14",
  "age_slug": "u14",
- "fetched_at": "2026-12-08T20:00:37.197354+00:00",
+ "fetched_at": "2026-12-16T03:39:47.106475+00:00",
  "state": "OR",
  "state_slug": "oregon",
  "teams": [
@@ -36,14 +36,14 @@
    "name": "Capital FC ECNL-RL G2012/2013"
   },
   {
-   "club": "United PDX",
-   "id": "50029532",
-   "name": "United PDX ECNL RL G2012/13"
-  },
-  {
    "club": "Portland Thorns FC",
    "id": "50016338",
    "name": "Portland Thorns ECNL G2012/13"
+  },
+  {
+   "club": "United PDX",
+   "id": "50029532",
+   "name": "United PDX ECNL RL G2012/13"
   },
   {
    "club": "Bend FC",
@@ -56,11 +56,6 @@
    "name": "OPFC N1 G2012/13 (OR)"
   },
   {
-   "club": "NCSC",
-   "id": "50044651",
-   "name": "NCSC 12G"
-  },
-  {
    "club": "Rogue Valley Timbers",
    "id": "50029528",
    "name": "RVT N1 G2012/13 Red (OR)"
@@ -69,6 +64,11 @@
    "club": "Southern Oregon Soccer Academy",
    "id": "50016337",
    "name": "SOSA FC MAMBAZ N1 G2012/13 (OR)"
+  },
+  {
+   "club": "NCSC",
+   "id": "50044651",
+   "name": "NCSC 12G"
   },
   {
    "club": "Albion SC Portland",
@@ -86,6 +86,11 @@
    "name": "PFA N1 G2012/13 Deportiva (OR)"
   },
   {
+   "club": "Oregon Surf SC",
+   "id": "50016339",
+   "name": "Oregon Surf ECNL G2012/13"
+  },
+  {
    "club": "Oregon Futbol Academy",
    "id": "50029529",
    "name": "OFA 12G Black"
@@ -101,14 +106,19 @@
    "name": "CUSC N1 G2012/13 Rangers Red (OR)"
   },
   {
+   "club": "Rogue Valley Timbers",
+   "id": "50029530",
+   "name": "RVT 12G White"
+  },
+  {
    "club": "Capital FC",
    "id": "50044646",
    "name": "Capital FC N1 G2012/13 Black (OR)"
   },
   {
-   "club": "Rogue Valley Timbers",
-   "id": "50029530",
-   "name": "RVT 12G White"
+   "club": "OVF Alliance",
+   "id": "40122143",
+   "name": "OVF Alliance 12G Navy"
   },
   {
    "club": "Eugene Metro FC",
@@ -121,19 +131,9 @@
    "name": "Westside Metros N1 G2012/13 (OR)"
   },
   {
-   "club": "OVF Alliance",
-   "id": "40122143",
-   "name": "OVF Alliance 12G Navy"
-  },
-  {
-   "club": "Oregon Surf SC",
-   "id": "50016339",
-   "name": "Oregon Surf ECNL G2012/13"
-  },
-  {
-   "club": "Woodburn FC",
-   "id": "50044654",
-   "name": "Woodburn FC 12G Academy"
+   "club": "Lower Columbia Youth SA",
+   "id": "50044650",
+   "name": "LCYSA u14G"
   },
   {
    "club": "Central Valley Futbol Club",
@@ -147,8 +147,13 @@
   },
   {
    "club": "Soccer Chance Academy",
-   "id": "40020005",
+   "id": "50061507",
    "name": "SCA N1 G2012/13 White (OR)"
+  },
+  {
+   "club": "Woodburn FC",
+   "id": "50044654",
+   "name": "Woodburn FC 12G Academy"
   },
   {
    "club": "Eastside Timbers",
@@ -164,11 +169,6 @@
    "club": "Foothills Soccer",
    "id": "50044653",
    "name": "FSC 12/13G Roses"
-  },
-  {
-   "club": "Lower Columbia Youth SA",
-   "id": "50044650",
-   "name": "LCYSA u14G"
   },
   {
    "club": "Oregon Surf SC",
@@ -319,6 +319,11 @@
    "club": "Pacific FC",
    "id": "40152637",
    "name": "Pacific FC 12G Riptide"
+  },
+  {
+   "club": "Genesis FC (OR)",
+   "id": "40233478",
+   "name": "Genesis FC U14G"
   }
  ]
 }

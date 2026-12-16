@@ -1,7 +1,7 @@
 {
  "age": "GU15",
  "age_slug": "u15",
- "fetched_at": "2026-12-08T18:52:41.168174+00:00",
+ "fetched_at": "2026-12-16T02:32:06.767028+00:00",
  "state": "MD",
  "state_slug": "maryland",
  "teams": [
@@ -16,14 +16,19 @@
    "name": "Baltimore Bays N1 G2011/12 Crush Premier (MD)"
   },
   {
+   "club": "Baltimore Armour",
+   "id": "50010863",
+   "name": "GA 11/12"
+  },
+  {
    "club": "Old Line Football Club",
    "id": "50010847",
    "name": "Old Line FC N1 G2011/12 Black (MD)"
   },
   {
-   "club": "Harford FC United",
-   "id": "50058549",
-   "name": "HFC United N1 G2011/2012 Gold (MD)"
+   "club": "Coppermine Soccer Club",
+   "id": "50057737",
+   "name": "GA 11/12"
   },
   {
    "club": "Maryland Rush",
@@ -31,14 +36,19 @@
    "name": "Aspire 11/12"
   },
   {
+   "club": "Harford FC United",
+   "id": "50058549",
+   "name": "HFC United N1 G2011/2012 Gold (MD)"
+  },
+  {
+   "club": "Maryland United Football Club",
+   "id": "50010883",
+   "name": "Maryland United FC ECNL RL G2011/12"
+  },
+  {
    "club": "North Chesapeake Football Club",
    "id": "50010851",
    "name": "North Chesapeake FC U15 Girls - Blue Crabs"
-  },
-  {
-   "club": "Baltimore Armour",
-   "id": "50010863",
-   "name": "GA 11/12"
   },
   {
    "club": "Baltimore Celtic Soccer Club",
@@ -46,19 +56,29 @@
    "name": "Aspire 11/12"
   },
   {
+   "club": "Baltimore Union Soccer Club",
+   "id": "50061392",
+   "name": "N1 G2011/12 Elite (MD)"
+  },
+  {
+   "club": "Bury City FC",
+   "id": "50010870",
+   "name": "Bury City FC U15 Girls N1L"
+  },
+  {
    "club": "Harford FC United",
    "id": "50058547",
    "name": "HFC United 2011/2012 Girls Navy"
   },
   {
-   "club": "Montgomery Soccer (MSI)",
-   "id": "50010875",
-   "name": "MSI U15 (11/12) Girls Gold"
-  },
-  {
    "club": "FC Ellicott City",
    "id": "50058548",
    "name": "FC Ellicott City U15 Girls Elite"
+  },
+  {
+   "club": "Bethesda SC",
+   "id": "50010853",
+   "name": "Bethesda Blue U15"
   },
   {
    "club": "Calvert Soccer Assn",
@@ -71,34 +91,19 @@
    "name": "Bethesda White U15"
   },
   {
+   "club": "Montgomery Soccer (MSI)",
+   "id": "50010875",
+   "name": "MSI U15 (11/12) Girls Gold"
+  },
+  {
    "club": "District of Columbia Football Club",
    "id": "50010850",
    "name": "2012 District of Columbia Football Club Girls"
   },
   {
-   "club": "Bethesda SC",
-   "id": "50010853",
-   "name": "Bethesda Blue U15"
-  },
-  {
-   "club": "DC Soccer Club",
-   "id": "50010859",
+   "club": "FC Frederick",
+   "id": "50010876",
    "name": "Aspire 11/12"
-  },
-  {
-   "club": "FCGB Center of Excellence",
-   "id": "50010860",
-   "name": "FCGB CoE 2012 Girls Academy"
-  },
-  {
-   "club": "Baltimore Bays Soccer Club",
-   "id": "50028185",
-   "name": "Baltimore Bays Lightning G2011/12"
-  },
-  {
-   "club": "Baltimore Celtic Soccer Club",
-   "id": "50010866",
-   "name": "GA 11/12"
   },
   {
    "club": "Potomac Soccer Association",
@@ -106,19 +111,29 @@
    "name": "Aspire 11/12"
   },
   {
+   "club": "Baltimore Celtic Soccer Club",
+   "id": "50010866",
+   "name": "GA 11/12"
+  },
+  {
+   "club": "FCGB Center of Excellence",
+   "id": "50010860",
+   "name": "FCGB CoE 2012 Girls Academy"
+  },
+  {
+   "club": "DC Soccer Club",
+   "id": "50010859",
+   "name": "Aspire 11/12"
+  },
+  {
+   "club": "Baltimore Bays Soccer Club",
+   "id": "50028185",
+   "name": "Baltimore Bays Lightning G2011/12"
+  },
+  {
    "club": "AC Salisbury",
    "id": "50028186",
    "name": "Mason Dixon Alliance"
-  },
-  {
-   "club": "Bury City FC",
-   "id": "50010870",
-   "name": "Bury City FC U15 Girls N1L"
-  },
-  {
-   "club": "Northern Baltimore United",
-   "id": "50028183",
-   "name": "Northern Baltimore United Girls 11/12 Blue"
   },
   {
    "club": "Harundale Youth Sports League",
@@ -126,19 +141,14 @@
    "name": "HES Phoenix Strikers 2012G"
   },
   {
+   "club": "Northern Baltimore United",
+   "id": "50028183",
+   "name": "Northern Baltimore United Girls 11/12 Blue"
+  },
+  {
    "club": "Montgomery Premier Soccer Academy",
    "id": "50010862",
    "name": "MPSA Girls U15 Premier Black"
-  },
-  {
-   "club": "Baltimore Armour",
-   "id": "50010868",
-   "name": "Aspire 11/12"
-  },
-  {
-   "club": "Northern Elite Soccer Club",
-   "id": "50010874",
-   "name": "Northern Elite Rebels"
   },
   {
    "club": "Calvert Soccer Association",
@@ -146,9 +156,24 @@
    "name": "CSA u15 G"
   },
   {
+   "club": "Northern Elite Soccer Club",
+   "id": "50010874",
+   "name": "Northern Elite Rebels"
+  },
+  {
+   "club": "Baltimore Armour",
+   "id": "50010868",
+   "name": "Aspire 11/12"
+  },
+  {
    "club": "Bethesda SC",
    "id": "50028195",
    "name": "Bethesda Green U15"
+  },
+  {
+   "club": "Maryland United Football Club",
+   "id": "50061390",
+   "name": "Maryland United FC N1 G2011/12"
   },
   {
    "club": "Davidsonville Football Club",
@@ -156,9 +181,9 @@
    "name": "DFC U15 G GREEN"
   },
   {
-   "club": "Old Line Football Club",
-   "id": "50010873",
-   "name": "Old Line FC Girls U15 11/12 Red"
+   "club": "Cheverly Soccer Club",
+   "id": "50028193",
+   "name": "Cheverly Soccer Club - LIONESSES- 2011/2012G"
   },
   {
    "club": "Liverpool FC International Academy Maryland",
@@ -166,9 +191,9 @@
    "name": "Central MD U14/15 Girls"
   },
   {
-   "club": "Cheverly Soccer Club",
-   "id": "50028193",
-   "name": "Cheverly Soccer Club - LIONESSES- 2011/2012G"
+   "club": "Old Line Football Club",
+   "id": "50010873",
+   "name": "Old Line FC Girls U15 11/12 Red"
   },
   {
    "club": "Top Level Futbol",
@@ -176,14 +201,14 @@
    "name": "Top Level Futbol N1 2011/2012 Girls"
   },
   {
-   "club": "Churchville Soccer Club",
-   "id": "50028189",
-   "name": "Churchville SC U15G Blue (Wave)"
-  },
-  {
    "club": "DC Way Academy",
    "id": "50010849",
    "name": "DCWA U15 Girls - Select"
+  },
+  {
+   "club": "Churchville Soccer Club",
+   "id": "50028189",
+   "name": "Churchville SC U15G Blue (Wave)"
   },
   {
    "club": "The Player Progression Academy",
@@ -191,19 +216,24 @@
    "name": "Aspire 11/12"
   },
   {
+   "club": "A3 Soccer",
+   "id": "50061391",
+   "name": "Coventry 11G"
+  },
+  {
    "club": "Mount Washington Soccer Club, Inc.",
    "id": "50051533",
    "name": "Mount Washington SC U15 Girls Sky"
   },
   {
-   "club": "Southern Maryland Strikers Football Club",
-   "id": "50028188",
-   "name": "SMFC Strikers U15G Black"
-  },
-  {
    "club": "Montgomery Soccer (MSI)",
    "id": "50010857",
    "name": "MSI U15 (11/12) Girls Silver"
+  },
+  {
+   "club": "Southern Maryland Strikers Football Club",
+   "id": "50028188",
+   "name": "SMFC Strikers U15G Black"
   },
   {
    "club": "FC Frederick",
@@ -241,14 +271,14 @@
    "name": "CCSC G2011/12 Extreme"
   },
   {
-   "club": "Northern Baltimore United",
-   "id": "50010854",
-   "name": "Northern Baltimore United Girls 11/12 White"
-  },
-  {
    "club": "DC Soccer Club",
    "id": "50010858",
    "name": "DCSC Blue GU15"
+  },
+  {
+   "club": "Northern Baltimore United",
+   "id": "50010854",
+   "name": "Northern Baltimore United Girls 11/12 White"
   },
   {
    "club": "Alliance Soccer Club",
@@ -291,11 +321,6 @@
    "name": "SMS 2012/11 Girls White"
   },
   {
-   "club": "Maryland United Football Club",
-   "id": "40009939",
-   "name": "Maryland United FC N1 G2011/12"
-  },
-  {
    "club": "Pipeline SC",
    "id": "50010882",
    "name": "ECNL RL G2011/12"
@@ -311,16 +336,6 @@
    "name": "N1 G11/12 Strikers (MD)"
   },
   {
-   "club": "A3 Soccer",
-   "id": "40058019",
-   "name": "Coventry 11G"
-  },
-  {
-   "club": "Baltimore Union Soccer Club",
-   "id": "40064662",
-   "name": "N1 G2011/12 Elite (MD)"
-  },
-  {
    "club": "Bethesda SC",
    "id": "50010881",
    "name": "ECNL RL G2011/12"
@@ -331,24 +346,9 @@
    "name": "SAC Girls U15 - Premier Blue"
   },
   {
-   "club": "FC Frederick",
-   "id": "50010876",
-   "name": "Aspire 11/12"
-  },
-  {
    "club": "Coppermine Soccer Club",
    "id": "50010877",
    "name": "Aspire 11/12"
-  },
-  {
-   "club": "Maryland United Football Club",
-   "id": "50010883",
-   "name": "Maryland United FC ECNL RL G2011/12"
-  },
-  {
-   "club": "Coppermine Soccer Club",
-   "id": "50057737",
-   "name": "GA 11/12"
   },
   {
    "club": "Pipeline SC",
@@ -384,6 +384,16 @@
    "club": "AVID Soccer Club",
    "id": "40218535",
    "name": "AVID Soccer Club Arrows 2011/12/13G"
+  },
+  {
+   "club": "North Carroll Soccer Club",
+   "id": "40228001",
+   "name": "NCSC N1 G2011/12 Thunder Premier (MD)"
+  },
+  {
+   "club": "Freedom Soccer Club",
+   "id": "40231199",
+   "name": "FSC Girls U15 Blue"
   }
  ]
 }

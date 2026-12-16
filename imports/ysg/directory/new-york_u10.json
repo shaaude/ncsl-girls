@@ -1,7 +1,7 @@
 {
  "age": "GU10",
  "age_slug": "u10",
- "fetched_at": "2026-12-08T19:50:47.218317+00:00",
+ "fetched_at": "2026-12-16T03:29:57.197363+00:00",
  "state": "NY",
  "state_slug": "new-york",
  "teams": [
@@ -71,6 +71,11 @@
    "name": "EM EDP White 2016/2017 Girls"
   },
   {
+   "club": "Long Island SC",
+   "id": "50042829",
+   "name": "LISC Girls 2016/2017 Academy"
+  },
+  {
    "club": "DV7 NY",
    "id": "50042841",
    "name": "G2016/17 BLUE"
@@ -84,11 +89,6 @@
    "club": "Albertson Soccer Club",
    "id": "50028886",
    "name": "G16/17 Blue"
-  },
-  {
-   "club": "Long Island SC",
-   "id": "50042829",
-   "name": "LISC Girls 2016/2017 Academy"
   },
   {
    "club": "Manhattan SC",
@@ -136,19 +136,14 @@
    "name": "CPSC Evolution Gold- 2016/2017 Girls"
   },
   {
-   "club": "Gotham Girls",
-   "id": "50042849",
-   "name": "Wave"
-  },
-  {
-   "club": "Niskayuna Soccer Club",
-   "id": "50052484",
-   "name": "Niskayuna U10 Girls Black 2026-27"
-  },
-  {
    "club": "Smithtown Kickers SC (LIJSL)",
    "id": "50042822",
    "name": "Red Storm Thunder"
+  },
+  {
+   "club": "Pelham",
+   "id": "50014398",
+   "name": "Crush"
   },
   {
    "club": "Oceanside United Soccer (LIJSL)",
@@ -161,19 +156,9 @@
    "name": "NYSC G2016/17 Blue"
   },
   {
-   "club": "Pelham",
-   "id": "50014398",
-   "name": "Crush"
-  },
-  {
    "club": "Connetquot United Soccer Club (LIJSL)",
    "id": "40078515",
    "name": "Fusion"
-  },
-  {
-   "club": "Oyster Bay/East Norwich (LIJSL)",
-   "id": "50028897",
-   "name": "Jackrabbits Regal"
   },
   {
    "club": "Rye",
@@ -181,14 +166,14 @@
    "name": "Brigade"
   },
   {
-   "club": "North East Reds FC - Long Island",
-   "id": "50042840",
-   "name": "Atletico FC G2016/2017 Orange"
+   "club": "Oyster Bay/East Norwich (LIJSL)",
+   "id": "50028897",
+   "name": "Jackrabbits Regal"
   },
   {
-   "club": "Commack Soccer",
-   "id": "50014390",
-   "name": "Commack Fury G2016/2017"
+   "club": "Gotham Girls",
+   "id": "50042849",
+   "name": "Wave"
   },
   {
    "club": "Scarsdale",
@@ -196,14 +181,29 @@
    "name": "PSV"
   },
   {
+   "club": "North East Reds FC - Long Island",
+   "id": "50042840",
+   "name": "Atletico FC G2016/2017 Orange"
+  },
+  {
+   "club": "Niskayuna Soccer Club",
+   "id": "50052484",
+   "name": "Niskayuna U10 Girls Black 2026-27"
+  },
+  {
+   "club": "Commack Soccer",
+   "id": "50014390",
+   "name": "Commack Fury G2016/2017"
+  },
+  {
+   "club": "WNY Flash Academy",
+   "id": "50061840",
+   "name": "WNY Flash Rochester Pre-ECNL G2016/17"
+  },
+  {
    "club": "Sound Beach",
    "id": "50042884",
    "name": "Gotham"
-  },
-  {
-   "club": "East Coast Surf",
-   "id": "50052482",
-   "name": "Dix Hills Surf EDP G2016/17"
   },
   {
    "club": "Plainview Old Bethpage (LIJSL)",
@@ -221,6 +221,11 @@
    "name": "G2016/17 RED"
   },
   {
+   "club": "East Coast Surf",
+   "id": "50052482",
+   "name": "Dix Hills Surf EDP G2016/17"
+  },
+  {
    "club": "West Islip SC",
    "id": "50042889",
    "name": "WI Liberty"
@@ -231,19 +236,9 @@
    "name": "FC Copa Academy Brooklyn G16/17 Black"
   },
   {
-   "club": "Goshen Soccer Club",
-   "id": "40053501",
-   "name": "United"
-  },
-  {
    "club": "Brentwood SC (LIJSL)",
    "id": "50042864",
    "name": "G2016/17 Pre-Academy"
-  },
-  {
-   "club": "Cold Spring Harbor Huntington (LIJSL)",
-   "id": "50042865",
-   "name": "Cyclones"
   },
   {
    "club": "Atlantic United SB/LGN SC",
@@ -251,14 +246,24 @@
    "name": "G2016/G2017 Gunners"
   },
   {
-   "club": "Smithtown Kickers SC (LIJSL)",
-   "id": "50042885",
-   "name": "Red Storm Lightning"
+   "club": "Cold Spring Harbor Huntington (LIJSL)",
+   "id": "50042865",
+   "name": "Cyclones"
   },
   {
    "club": "Baymen (LIJSL)",
    "id": "50042859",
    "name": "G16/17 United"
+  },
+  {
+   "club": "Smithtown Kickers SC (LIJSL)",
+   "id": "50042885",
+   "name": "Red Storm Lightning"
+  },
+  {
+   "club": "Goshen Soccer Club",
+   "id": "40053501",
+   "name": "United"
   },
   {
    "club": "Rockville Centre Soccer Club",
@@ -271,14 +276,24 @@
    "name": "Inter FC G2017/2018"
   },
   {
+   "club": "Merrick/South Merrick PAL",
+   "id": "50052480",
+   "name": "Twisters Blue 2016/2017 Girls"
+  },
+  {
    "club": "South Huntington (LIJSL)",
    "id": "50057564",
    "name": "Blazing Stars"
   },
   {
-   "club": "Merrick/South Merrick PAL",
-   "id": "50052480",
-   "name": "Twisters Blue 2016/2017 Girls"
+   "club": "World Class FC",
+   "id": "50052501",
+   "name": "WorldClassFC-GU10-Voorheis White"
+  },
+  {
+   "club": "WNY Flash Academy",
+   "id": "40235131",
+   "name": "WNY Flash Pre-ECNL G2016/17"
   },
   {
    "club": "Massapequa SC",
@@ -287,18 +302,18 @@
   },
   {
    "club": "Western New York Flash",
-   "id": "40074577",
-   "name": "WNY Flash Rochester Premier G2016/17"
-  },
-  {
-   "club": "Unique Ballers FC",
-   "id": "50014399",
-   "name": "UBFC 2016/17 Stars"
+   "id": "50060672",
+   "name": "WNY Flash Rochester Pre-ECNL G2016/17"
   },
   {
    "club": "La Grange",
    "id": "50042847",
    "name": "Lady United"
+  },
+  {
+   "club": "Unique Ballers FC",
+   "id": "50014399",
+   "name": "UBFC 2016/17 Stars"
   },
   {
    "club": "LMFC",
@@ -316,14 +331,19 @@
    "name": "G2016/17"
   },
   {
-   "club": "FC Dutchmen",
-   "id": "40062326",
-   "name": "FC Dutchmen Surf U10 girls Blue"
+   "club": "Gold Coast FC",
+   "id": "50042832",
+   "name": "Notts Forest 2016/17 Girls"
   },
   {
    "club": "Syosset Soccer Club",
    "id": "50042887",
    "name": "Syosset Reign FC"
+  },
+  {
+   "club": "FC Dutchmen",
+   "id": "40062326",
+   "name": "FC Dutchmen Surf U10 girls Blue"
   },
   {
    "club": "White Plains YS",
@@ -344,11 +364,6 @@
    "club": "Edgemont",
    "id": "40074915",
    "name": "Blue Cheetahs"
-  },
-  {
-   "club": "Gold Coast FC",
-   "id": "50042832",
-   "name": "Notts Forest 2016/17 Girls"
   },
   {
    "club": "Kings Park SC",
@@ -386,6 +401,16 @@
    "name": "Lynx"
   },
   {
+   "club": "Plainedge (LIJSL)",
+   "id": "50052498",
+   "name": "GU10 White"
+  },
+  {
+   "club": "John Jay FC",
+   "id": "50042850",
+   "name": "G2016 Purple"
+  },
+  {
    "club": "North Salem",
    "id": "50042851",
    "name": "Pink Tigers"
@@ -394,16 +419,6 @@
    "club": "Staten Island Soccer Club",
    "id": "50014383",
    "name": "SISC 2017 Thorns Girls"
-  },
-  {
-   "club": "Albertson Soccer Club",
-   "id": "50052490",
-   "name": "Academy HL G16/17 Blue"
-  },
-  {
-   "club": "Plainedge (LIJSL)",
-   "id": "50052498",
-   "name": "GU10 White"
   },
   {
    "club": "Manhattan SC",
@@ -416,24 +431,14 @@
    "name": "Lynx"
   },
   {
-   "club": "HBC Soccer Club (LIJSL)",
-   "id": "50014395",
-   "name": "FCNY Academy Reign Blue 8/1/16-7/31/17 GU10"
-  },
-  {
-   "club": "LMFC",
-   "id": "40074954",
-   "name": "Blue Lynx"
-  },
-  {
    "club": "East Fishkill Soccer Club",
    "id": "50042823",
    "name": "Mayhem 2016/2017 Girls"
   },
   {
-   "club": "John Jay FC",
-   "id": "50042850",
-   "name": "G2016 Purple"
+   "club": "HBC Soccer Club (LIJSL)",
+   "id": "50014395",
+   "name": "FCNY Academy Reign Blue 8/1/16-7/31/17 GU10"
   },
   {
    "club": "Manhattan SC",
@@ -441,39 +446,19 @@
    "name": "Royals White G2016/17"
   },
   {
+   "club": "LMFC",
+   "id": "40074954",
+   "name": "Blue Lynx"
+  },
+  {
    "club": "Bellport",
    "id": "50042866",
    "name": "G16/17 Royals"
   },
   {
-   "club": "Plainedge (LIJSL)",
-   "id": "50028898",
-   "name": "GU10 Red"
-  },
-  {
-   "club": "Garden City (LIJSL)",
-   "id": "50042867",
-   "name": "Bears 2017"
-  },
-  {
-   "club": "Briarcliff",
-   "id": "40074855",
-   "name": "Burn"
-  },
-  {
-   "club": "Pleasantville",
-   "id": "40074975",
-   "name": "Strikers"
-  },
-  {
-   "club": "Hauppauge (LIJSL)",
-   "id": "50042875",
-   "name": "Hauppauge Hotshots"
-  },
-  {
-   "club": "Beacon",
-   "id": "40053444",
-   "name": "GU10 Broncos"
+   "club": "Albertson Soccer Club",
+   "id": "50052490",
+   "name": "Academy HL G16/17 Blue"
   },
   {
    "club": "Freeport Village Football Club (LIJSL)",
@@ -481,9 +466,34 @@
    "name": "Tidal Wave"
   },
   {
+   "club": "Pleasantville",
+   "id": "40074975",
+   "name": "Strikers"
+  },
+  {
+   "club": "Plainedge (LIJSL)",
+   "id": "50028898",
+   "name": "GU10 Red"
+  },
+  {
+   "club": "Hauppauge (LIJSL)",
+   "id": "50042875",
+   "name": "Hauppauge Hotshots"
+  },
+  {
+   "club": "Garden City (LIJSL)",
+   "id": "50042867",
+   "name": "Bears 2017"
+  },
+  {
    "club": "SUSA FC",
    "id": "50028888",
    "name": "G16/17 CAROLINA"
+  },
+  {
+   "club": "Total Football Hudson Valley",
+   "id": "50059822",
+   "name": "TFHV G2016/2017"
   },
   {
    "club": "East Islip Soccer Club",
@@ -501,14 +511,19 @@
    "name": "Cyclones"
   },
   {
+   "club": "Beacon",
+   "id": "40053444",
+   "name": "GU10 Broncos"
+  },
+  {
    "club": "Rye",
    "id": "40075234",
    "name": "Flash"
   },
   {
-   "club": "Total Football Hudson Valley",
-   "id": "50059822",
-   "name": "TFHV G2016/2017"
+   "club": "Briarcliff",
+   "id": "40074855",
+   "name": "Burn"
   },
   {
    "club": "Eastchester",
@@ -516,29 +531,9 @@
    "name": "Elite"
   },
   {
-   "club": "Valhalla",
-   "id": "40075182",
-   "name": "Lady Vikings G2016"
-  },
-  {
-   "club": "World Class FC",
-   "id": "50052501",
-   "name": "WorldClassFC-GU10-Voorheis"
-  },
-  {
    "club": "Deer Park (LIJSL)",
    "id": "40078621",
    "name": "Liberty FC"
-  },
-  {
-   "club": "Harborfields Soccer Club",
-   "id": "50042872",
-   "name": "Wave (EC-SURF)"
-  },
-  {
-   "club": "East Coast Surf",
-   "id": "50052483",
-   "name": "Dix Hills Surf EDP G2016/17 Gold"
   },
   {
    "club": "Northport Cow Harbor United Soccer Club",
@@ -546,19 +541,34 @@
    "name": "Sparks"
   },
   {
+   "club": "Harborfields Soccer Club",
+   "id": "50042872",
+   "name": "Wave (EC-SURF)"
+  },
+  {
    "club": "Baymen (LIJSL)",
    "id": "40078602",
    "name": "G16/17 Alliance"
   },
   {
-   "club": "Empire State Youth Soccer Club",
-   "id": "40062308",
-   "name": "970 United Girls U10 Green"
-  },
-  {
    "club": "Croton FC",
    "id": "50042858",
    "name": "Mambas"
+  },
+  {
+   "club": "East Coast Surf",
+   "id": "50052483",
+   "name": "Dix Hills Surf EDP G2016/17 Gold"
+  },
+  {
+   "club": "JP Soccer",
+   "id": "50014387",
+   "name": "G2016/17"
+  },
+  {
+   "club": "Empire State Youth Soccer Club",
+   "id": "40062308",
+   "name": "970 United Girls U10 Green"
   },
   {
    "club": "ALBION SC Brooklyn",
@@ -576,9 +586,14 @@
    "name": "Atletico FC G2016/2017 Black"
   },
   {
-   "club": "JP Soccer",
-   "id": "50014387",
-   "name": "G2016/17"
+   "club": "Yorktown",
+   "id": "50042821",
+   "name": "Riptide 2016/2017"
+  },
+  {
+   "club": "Valhalla",
+   "id": "40075182",
+   "name": "Lady Vikings G2016"
   },
   {
    "club": "Manhattan SC",
@@ -596,24 +611,9 @@
    "name": "G17 Megastars"
   },
   {
-   "club": "Schoharie County Soccer Club",
-   "id": "40062309",
-   "name": "Schoharie County SC U10 GIRLS"
-  },
-  {
-   "club": "Saratoga-Wilton",
-   "id": "40038783",
-   "name": "Saratoga-Wilton SC Girls 2016/2017 Angel City"
-  },
-  {
    "club": "Clarence SC",
    "id": "40074561",
    "name": "Clarence Inferno G2016/2017 Red"
-  },
-  {
-   "club": "Manhasset Soccer Club",
-   "id": "40079113",
-   "name": "MSC G2016/2017 Orange"
   },
   {
    "club": "Lynbrook/East Rockaway SC",
@@ -621,9 +621,14 @@
    "name": "Legacy"
   },
   {
-   "club": "Yorktown",
-   "id": "50042821",
-   "name": "Riptide 2016/2017"
+   "club": "Manhasset Soccer Club",
+   "id": "40079113",
+   "name": "MSC G2016/2017 Orange"
+  },
+  {
+   "club": "Schoharie County Soccer Club",
+   "id": "40062309",
+   "name": "Schoharie County SC U10 GIRLS"
   },
   {
    "club": "West Side",
@@ -631,24 +636,14 @@
    "name": "Red Bulls Blue G2016/17"
   },
   {
-   "club": "Rocky Point (LIJSL)",
-   "id": "50042882",
-   "name": "Gotham"
-  },
-  {
-   "club": "Oyster Bay/East Norwich (LIJSL)",
-   "id": "40079389",
-   "name": "Jackrabbits Gold"
-  },
-  {
    "club": "Brooklyn United Academy",
    "id": "50028891",
    "name": "G2016/2017 National"
   },
   {
-   "club": "Warwick Soccer Club",
-   "id": "40053426",
-   "name": "Wildcats 2017"
+   "club": "Rocky Point (LIJSL)",
+   "id": "50042882",
+   "name": "Gotham"
   },
   {
    "club": "Port Washington Soccer Club",
@@ -661,19 +656,9 @@
    "name": "Panthers"
   },
   {
-   "club": "Yorktown",
-   "id": "50042852",
-   "name": "Riptide White"
-  },
-  {
-   "club": "Carle Place (LIJSL)",
-   "id": "50058620",
-   "name": "Wave"
-  },
-  {
-   "club": "Fox Soccer Academy Premier",
-   "id": "50042848",
-   "name": "FSA Nirvana 2016/17"
+   "club": "Eastchester",
+   "id": "40075307",
+   "name": "Power"
   },
   {
    "club": "Manhasset Soccer Club",
@@ -681,9 +666,14 @@
    "name": "MSC G2016/2017 Blue"
   },
   {
-   "club": "Ballston Spa",
-   "id": "40038738",
-   "name": "Ballston Spa Soccer Club U10 Girls B"
+   "club": "Yorktown",
+   "id": "50042852",
+   "name": "Riptide White"
+  },
+  {
+   "club": "Warwick Soccer Club",
+   "id": "40053426",
+   "name": "Wildcats 2017"
   },
   {
    "club": "Rye",
@@ -691,24 +681,29 @@
    "name": "Crush"
   },
   {
-   "club": "Empire State Youth Soccer Club",
-   "id": "40062310",
-   "name": "970 United Girls U10 Yellow"
-  },
-  {
    "club": "Manhattan SC",
    "id": "50042855",
    "name": "Reign G2016/17"
   },
   {
-   "club": "Mineola (LIJSL)",
-   "id": "50058621",
-   "name": "Mineola 2017 Red"
+   "club": "Carle Place (LIJSL)",
+   "id": "50058620",
+   "name": "Wave"
   },
   {
-   "club": "Eastchester",
-   "id": "40075307",
-   "name": "Power"
+   "club": "Saratoga-Wilton",
+   "id": "40038783",
+   "name": "Saratoga-Wilton SC Girls 2016/2017 Angel City"
+  },
+  {
+   "club": "Oyster Bay/East Norwich (LIJSL)",
+   "id": "40079389",
+   "name": "Jackrabbits Gold"
+  },
+  {
+   "club": "Empire State Youth Soccer Club",
+   "id": "40062310",
+   "name": "970 United Girls U10 Yellow"
   },
   {
    "club": "Quickstrike FC",
@@ -721,29 +716,24 @@
    "name": "Stargazer"
   },
   {
+   "club": "Rhinebeck Soccer League",
+   "id": "40053456",
+   "name": "Phoenixes"
+  },
+  {
+   "club": "Fox Soccer Academy Premier",
+   "id": "50042848",
+   "name": "FSA Nirvana 2016/17"
+  },
+  {
    "club": "Harborfields Soccer Club",
    "id": "50014397",
    "name": "Kosmos Galaxy (EC-SURF)"
   },
   {
-   "club": "Hillcrest FC",
-   "id": "40074988",
-   "name": "Magic"
-  },
-  {
    "club": "Stage10 FC",
    "id": "50042844",
    "name": "Congo Girls 2016/2017"
-  },
-  {
-   "club": "Rye Brook",
-   "id": "40075083",
-   "name": "Sparks"
-  },
-  {
-   "club": "Rhinebeck Soccer League",
-   "id": "40053456",
-   "name": "Phoenixes"
   },
   {
    "club": "Kosmos FC",
@@ -761,9 +751,9 @@
    "name": "Cobras"
   },
   {
-   "club": "Wappinger United Soccer Club",
-   "id": "50059823",
-   "name": "Firehawks"
+   "club": "Ballston Spa",
+   "id": "40038738",
+   "name": "Ballston Spa Soccer Club U10 Girls B"
   },
   {
    "club": "Harrison",
@@ -771,9 +761,29 @@
    "name": "Royals"
   },
   {
+   "club": "Wappinger United Soccer Club",
+   "id": "50059823",
+   "name": "Firehawks"
+  },
+  {
+   "club": "Hillcrest FC",
+   "id": "40074988",
+   "name": "Magic"
+  },
+  {
+   "club": "Scarsdale",
+   "id": "40038407",
+   "name": "2016/17 Girls Academy"
+  },
+  {
    "club": "Jericho (LIJSL)",
    "id": "40079045",
    "name": "Shadow Strikers"
+  },
+  {
+   "club": "Mahopac",
+   "id": "50042856",
+   "name": "Huskies"
   },
   {
    "club": "Greenburgh Utd",
@@ -786,14 +796,9 @@
    "name": "Thorns"
   },
   {
-   "club": "Rockville Centre Soccer Club",
-   "id": "40079203",
-   "name": "RVC Sirens"
-  },
-  {
-   "club": "Scarsdale",
-   "id": "40038407",
-   "name": "2016/17 Girls Academy"
+   "club": "Rye Brook",
+   "id": "40075083",
+   "name": "Sparks"
   },
   {
    "club": "Commack Soccer",
@@ -801,9 +806,19 @@
    "name": "Commack Comets G17"
   },
   {
+   "club": "Rockville Centre Soccer Club",
+   "id": "40079203",
+   "name": "RVC Sirens"
+  },
+  {
    "club": "Connetquot United Soccer Club (LIJSL)",
    "id": "40078516",
    "name": "Legacy"
+  },
+  {
+   "club": "Mineola (LIJSL)",
+   "id": "50058621",
+   "name": "Mineola 2017 Red"
   },
   {
    "club": "LMFC",
@@ -816,24 +831,19 @@
    "name": "Kosmos FC TST Hera Core 2016/2017 Girls"
   },
   {
-   "club": "Mahopac",
-   "id": "50042856",
-   "name": "Huskies"
-  },
-  {
    "club": "New Hyde Park Wildcats Soccer Club",
    "id": "50052492",
    "name": "Lady Tigers"
   },
   {
-   "club": "Bellmore (LIJSL)",
-   "id": "50042862",
-   "name": "Thundercats"
-  },
-  {
    "club": "Plainedge (LIJSL)",
    "id": "50028899",
    "name": "GU10 Black"
+  },
+  {
+   "club": "Bellmore (LIJSL)",
+   "id": "50042862",
+   "name": "Thundercats"
   },
   {
    "club": "Eastchester",
@@ -846,9 +856,9 @@
    "name": "Thorns"
   },
   {
-   "club": "Brooklyn United Academy",
-   "id": "50028892",
-   "name": "G2016/2017 National II"
+   "club": "Sleepy Hollow",
+   "id": "40075014",
+   "name": "Red Rockets"
   },
   {
    "club": "Elwood (LIJSL)",
@@ -856,19 +866,19 @@
    "name": "Hurricanes"
   },
   {
-   "club": "Sleepy Hollow",
-   "id": "40075014",
-   "name": "Red Rockets"
+   "club": "Brooklyn United Academy",
+   "id": "50028892",
+   "name": "G2016/2017 National II"
   },
   {
-   "club": "Wantagh Seaford PAL Soccer Club (LIJSL)",
-   "id": "50042886",
-   "name": "Thunder"
+   "club": "Philipstown Soccer Club",
+   "id": "40053389",
+   "name": "STORM"
   },
   {
-   "club": "North Shore Soccer Club",
-   "id": "40079383",
-   "name": "Lady Vikings"
+   "club": "Oceanside United Soccer (LIJSL)",
+   "id": "50042881",
+   "name": "OUSC GU10 Blue 2017"
   },
   {
    "club": "South Huntington (LIJSL)",
@@ -886,19 +896,14 @@
    "name": "West Side Soccer League Tournament G2017"
   },
   {
-   "club": "Oceanside United Soccer (LIJSL)",
-   "id": "50042881",
-   "name": "OUSC GU10 Blue 2017"
+   "club": "Wantagh Seaford PAL Soccer Club (LIJSL)",
+   "id": "50042886",
+   "name": "Thunder"
   },
   {
-   "club": "Bellmore (LIJSL)",
-   "id": "40078586",
-   "name": "Wildcats"
-  },
-  {
-   "club": "Philipstown Soccer Club",
-   "id": "40053389",
-   "name": "STORM"
+   "club": "North Shore Soccer Club",
+   "id": "40079383",
+   "name": "Lady Vikings"
   },
   {
    "club": "North East Reds FC - Long Island",
@@ -906,14 +911,19 @@
    "name": "EDP G16/17 (Red)"
   },
   {
+   "club": "East Islip Soccer Club",
+   "id": "40078760",
+   "name": "Blue Waves"
+  },
+  {
    "club": "Terryville (LIJSL)",
    "id": "40079513",
    "name": "Storm"
   },
   {
-   "club": "East Islip Soccer Club",
-   "id": "40078760",
-   "name": "Blue Waves"
+   "club": "Bellmore (LIJSL)",
+   "id": "40078586",
+   "name": "Wildcats"
   },
   {
    "club": "New Hyde Park Wildcats Soccer Club",
@@ -921,19 +931,9 @@
    "name": "Lady Jaguars"
   },
   {
-   "club": "Garden City (LIJSL)",
-   "id": "50042868",
-   "name": "Blizzard"
-  },
-  {
    "club": "Merrick/South Merrick PAL",
    "id": "40037976",
    "name": "Twisters White 2016/2017 Girls"
-  },
-  {
-   "club": "Oneonta SC",
-   "id": "40038749",
-   "name": "2017/2018 Girls"
   },
   {
    "club": "Asphalt Green",
@@ -951,9 +951,14 @@
    "name": "Hailstorm"
   },
   {
-   "club": "Bay Shore (LIJSL)",
-   "id": "40078653",
-   "name": "Riptide"
+   "club": "Garden City (LIJSL)",
+   "id": "50042869",
+   "name": "Strikers 2017"
+  },
+  {
+   "club": "Garden City (LIJSL)",
+   "id": "50042868",
+   "name": "Blizzard"
   },
   {
    "club": "Islandia SC PAL",
@@ -961,14 +966,9 @@
    "name": "2016/17G Angels"
   },
   {
-   "club": "Garden City (LIJSL)",
-   "id": "50042869",
-   "name": "Strikers 2017"
-  },
-  {
-   "club": "Pelham",
-   "id": "40075172",
-   "name": "Panthers"
+   "club": "Bay Shore (LIJSL)",
+   "id": "40078653",
+   "name": "Riptide"
   },
   {
    "club": "Greater Long Beach (LIJSL)",
@@ -976,9 +976,9 @@
    "name": "RIPTIDES"
   },
   {
-   "club": "Albany SC",
-   "id": "40062300",
-   "name": "Tigers"
+   "club": "Pelham",
+   "id": "40075172",
+   "name": "Panthers"
   },
   {
    "club": "VOB Soccer Club (LIJSL)",
@@ -986,24 +986,19 @@
    "name": "Cheetahs"
   },
   {
-   "club": "Saints FC",
-   "id": "40038771",
-   "name": "EDP G2017/18 Lionesses"
+   "club": "Oneonta SC",
+   "id": "40038749",
+   "name": "2017/2018 Girls"
   },
   {
-   "club": "Floral Park (LIJSL)",
-   "id": "50042874",
-   "name": "Flames"
+   "club": "Albany SC",
+   "id": "40062300",
+   "name": "Tigers"
   },
   {
    "club": "Chelsea Piers",
    "id": "40051828",
    "name": "Chelsea Piers SC G2016-17"
-  },
-  {
-   "club": "Bedford",
-   "id": "40075325",
-   "name": "Barracuda"
   },
   {
    "club": "Sachem Slammers",
@@ -1021,14 +1016,14 @@
    "name": "Black Rockets"
   },
   {
-   "club": "Griffin United Soccer Club",
-   "id": "40051788",
-   "name": "NBP-Elites -2016/2017-Girls"
+   "club": "Floral Park (LIJSL)",
+   "id": "50042874",
+   "name": "Flames"
   },
   {
-   "club": "Baymen (LIJSL)",
-   "id": "40078508",
-   "name": "G16/17 Ripcurl"
+   "club": "Saints FC",
+   "id": "40038771",
+   "name": "EDP G2017/18 Lionesses"
   },
   {
    "club": "Rockville Centre Soccer Club",
@@ -1036,19 +1031,24 @@
    "name": "RVC G17 White"
   },
   {
+   "club": "Baymen (LIJSL)",
+   "id": "40078508",
+   "name": "G16/17 Ripcurl"
+  },
+  {
+   "club": "Griffin United Soccer Club",
+   "id": "40051788",
+   "name": "NBP-Elites -2016/2017-Girls"
+  },
+  {
    "club": "South Huntington (LIJSL)",
    "id": "40079453",
    "name": "Lady Mustangs"
   },
   {
-   "club": "Plainedge (LIJSL)",
-   "id": "40079420",
-   "name": "GU10 Gold"
-  },
-  {
-   "club": "Albertson Soccer Club",
-   "id": "50052489",
-   "name": "Academy HL G16/17 White"
+   "club": "Bedford",
+   "id": "40075325",
+   "name": "Barracuda"
   },
   {
    "club": "Hillcrest FC",
@@ -1056,14 +1056,14 @@
    "name": "Fury"
   },
   {
+   "club": "Plainedge (LIJSL)",
+   "id": "40079420",
+   "name": "GU10 Gold"
+  },
+  {
    "club": "Edgemont",
    "id": "40074916",
    "name": "Shooting Stars"
-  },
-  {
-   "club": "Cornwall United Soccer Club",
-   "id": "40053463",
-   "name": "Legacy"
   },
   {
    "club": "Lindenhurst Soccer Club (LIJSL)",
@@ -1071,19 +1071,19 @@
    "name": "Lady Legends"
   },
   {
-   "club": "Brooklyn City FC",
-   "id": "40051835",
-   "name": "Brooklyn City F.C. G16/17"
-  },
-  {
    "club": "Pawling Soccer Club",
    "id": "40053338",
    "name": "Wildfires"
   },
   {
-   "club": "Great Neck SC (LIJSL)",
-   "id": "40038757",
-   "name": "Lady Tigers"
+   "club": "Albertson Soccer Club",
+   "id": "50052489",
+   "name": "Academy HL G16/17 White"
+  },
+  {
+   "club": "Brooklyn City FC",
+   "id": "40051835",
+   "name": "Brooklyn City F.C. G16/17"
   },
   {
    "club": "Town of Poughkeepsie",
@@ -1091,19 +1091,29 @@
    "name": "Scorchers"
   },
   {
+   "club": "Cornwall United Soccer Club",
+   "id": "40053463",
+   "name": "Legacy"
+  },
+  {
+   "club": "Great Neck SC (LIJSL)",
+   "id": "40038757",
+   "name": "Lady Tigers"
+  },
+  {
    "club": "DUSC",
    "id": "50052486",
    "name": "Girls Orange 2016/2017"
   },
   {
-   "club": "Port Washington Soccer Club",
-   "id": "50052497",
-   "name": "G2016/2017 Pride"
-  },
-  {
    "club": "New Rochelle",
    "id": "40075356",
    "name": "Devils"
+  },
+  {
+   "club": "Port Washington Soccer Club",
+   "id": "50052497",
+   "name": "G2016/2017 Pride"
   },
   {
    "club": "Briarcliff",
@@ -1114,11 +1124,6 @@
    "club": "Three Village Soccer Club - SB",
    "id": "40066110",
    "name": "G2017/G2018 Gotham"
-  },
-  {
-   "club": "Niskayuna Soccer Club",
-   "id": "40062297",
-   "name": "Niskayuna U10 Girls Red"
   },
   {
    "club": "Plainview Old Bethpage (LIJSL)",
@@ -1134,6 +1139,11 @@
    "club": "Scarsdale",
    "id": "40075204",
    "name": "Ajax"
+  },
+  {
+   "club": "Niskayuna Soccer Club",
+   "id": "40062297",
+   "name": "Niskayuna U10 Girls Red"
   },
   {
    "club": "West Islip SC",
@@ -1184,11 +1194,6 @@
    "club": "Richmondtown",
    "id": "40084090",
    "name": "Storm"
-  },
-  {
-   "club": "WNY Flash Academy",
-   "id": "40096949",
-   "name": "WNY Flash Rochester Pre-ECNL G2016/17"
   },
   {
    "club": "Great Kills",

@@ -1,7 +1,7 @@
 {
  "age": "GU13",
  "age_slug": "u13",
- "fetched_at": "2026-12-08T19:47:37.278171+00:00",
+ "fetched_at": "2026-12-16T03:26:47.191622+00:00",
  "state": "NJ",
  "state_slug": "new-jersey",
  "teams": [
@@ -156,6 +156,11 @@
    "name": "Cherry Hill SC Crush '13-'14"
   },
   {
+   "club": "Real Futbol Academy",
+   "id": "50028730",
+   "name": "Aspire 13/14"
+  },
+  {
    "club": "Jackson Soccer Club Inc",
    "id": "50013611",
    "name": "Jackson SC N1 G2013/14 Surge (NJ)"
@@ -174,11 +179,6 @@
    "club": "Pennsauken Youth Soccer Club",
    "id": "50057104",
    "name": "Hawks 2013/2014"
-  },
-  {
-   "club": "Real Futbol Academy",
-   "id": "50028730",
-   "name": "Aspire 13/14"
   },
   {
    "club": "Voorhees SA",
@@ -201,24 +201,24 @@
    "name": "MSA 2014 Hurricanes Blue"
   },
   {
-   "club": "Pittsgrove Soccer Club",
-   "id": "50013591",
-   "name": "PSC Pixies U13G"
-  },
-  {
    "club": "Bordentown FC",
    "id": "50013628",
    "name": "Bordentown FC Thunder 2013/14"
   },
   {
-   "club": "New Jersey Surf",
-   "id": "50013590",
-   "name": "NJ Surf South Marlton 2013/14 Girls"
+   "club": "Pittsgrove Soccer Club",
+   "id": "50013591",
+   "name": "PSC Pixies U13G"
   },
   {
    "club": "Clark SC",
    "id": "50013601",
    "name": "Chargers 2013/14G"
+  },
+  {
+   "club": "New Jersey Surf",
+   "id": "50013590",
+   "name": "NJ Surf South Marlton 2013/14 Girls"
   },
   {
    "club": "Cranford SC",
@@ -241,14 +241,14 @@
    "name": "DFC Premier U13G"
   },
   {
-   "club": "NLSA Surf",
-   "id": "50013657",
-   "name": "ECNL RL G2013/14"
-  },
-  {
    "club": "FC Berna Legacy",
    "id": "50013605",
    "name": "Legacy 2013/14 Girls Black"
+  },
+  {
+   "club": "NLSA Surf",
+   "id": "50013657",
+   "name": "ECNL RL G2013/14"
   },
   {
    "club": "Princeton SA",
@@ -291,24 +291,24 @@
    "name": "PSA Princeton G2013/14 Orange"
   },
   {
-   "club": "Match Fit Surf - South Jersey",
-   "id": "50028728",
-   "name": "N1 Barcelona G2014 Barcelona"
-  },
-  {
    "club": "Franklin Township Youth Soccer Association",
    "id": "40041325",
    "name": "Black Widows U13"
   },
   {
-   "club": "FC Copa Academy",
-   "id": "50042252",
-   "name": "FC Copa G2013/14 ECNL RL NJ Central"
+   "club": "Match Fit Surf - South Jersey",
+   "id": "50028728",
+   "name": "N1 Barcelona G2014 Barcelona"
   },
   {
    "club": "Mantua Township SA",
    "id": "50013594",
    "name": "Mantua Elite Dynamite 13/14G"
+  },
+  {
+   "club": "FC Copa Academy",
+   "id": "50042252",
+   "name": "FC Copa G2013/14 ECNL RL NJ Central"
   },
   {
    "club": "NJ Crush FC",
@@ -326,14 +326,14 @@
    "name": "Matchfit/Surf-Crystal Palace"
   },
   {
-   "club": "Vikings FC",
-   "id": "50042235",
-   "name": "Vikings GU13 Blue"
-  },
-  {
    "club": "Woodstown Soccer Club",
    "id": "50042251",
    "name": "Woodstown Strikers 13/14"
+  },
+  {
+   "club": "Vikings FC",
+   "id": "50042235",
+   "name": "Vikings GU13 Blue"
   },
   {
    "club": "SJEB FC",
@@ -346,19 +346,9 @@
    "name": "Sharks"
   },
   {
-   "club": "NJ14 Soccer Club",
-   "id": "50013616",
-   "name": "NJ14 N1 G13 EOS (NJ)"
-  },
-  {
    "club": "Deptford SA",
    "id": "50013622",
    "name": "Deptford 2015 Girls"
-  },
-  {
-   "club": "PDA SC Vistula",
-   "id": "50042242",
-   "name": "PDA/Vistula GIRLS U13 - PAJOR"
   },
   {
    "club": "Wall Soccer Club",
@@ -366,14 +356,19 @@
    "name": "Wall Elite Manchester City"
   },
   {
+   "club": "NJ14 Soccer Club",
+   "id": "50013616",
+   "name": "NJ14 N1 G13 EOS (NJ)"
+  },
+  {
+   "club": "PDA SC Vistula",
+   "id": "50042242",
+   "name": "PDA/Vistula GIRLS U13 - PAJOR"
+  },
+  {
    "club": "SJYS",
    "id": "50021930",
    "name": "SJYS ELITE 2013/2014 GIRLS RED"
-  },
-  {
-   "club": "Cohansey SC",
-   "id": "50013640",
-   "name": "Cohansey Premier U13G NAL"
   },
   {
    "club": "SJYS",
@@ -381,14 +376,19 @@
    "name": "SJYS ELITE 2014 GIRLS"
   },
   {
-   "club": "STA",
-   "id": "50042260",
-   "name": "Aspire 13/14"
+   "club": "Cohansey SC",
+   "id": "50013640",
+   "name": "Cohansey Premier U13G NAL"
   },
   {
    "club": "Old Bridge Soccer Club",
    "id": "50013581",
    "name": "2014 Girls Elite"
+  },
+  {
+   "club": "STA",
+   "id": "50042260",
+   "name": "Aspire 13/14"
   },
   {
    "club": "FC Copa Academy",
@@ -421,14 +421,14 @@
    "name": "ECNL RL G2013/14 Blue"
   },
   {
+   "club": "Cohansey SC",
+   "id": "50013571",
+   "name": "Cohansey Premier U13 G White"
+  },
+  {
    "club": "EP3",
    "id": "50013572",
    "name": "N1 G2013/2014"
-  },
-  {
-   "club": "STA",
-   "id": "50013587",
-   "name": "STA-MUSC U13G USYS"
   },
   {
    "club": "Middletown SC",
@@ -436,9 +436,9 @@
    "name": "Thunder Red"
   },
   {
-   "club": "Cohansey SC",
-   "id": "50013571",
-   "name": "Cohansey Premier U13 G White"
+   "club": "STA",
+   "id": "50013587",
+   "name": "STA-MUSC U13G USYS"
   },
   {
    "club": "Jersey Shore Boca Jr FC",
@@ -446,14 +446,14 @@
    "name": "Galaxy"
   },
   {
-   "club": "NDA - Niupi Development Academy",
-   "id": "50042236",
-   "name": "NDA Storm"
-  },
-  {
    "club": "Princeton SA",
    "id": "50042255",
    "name": "Real"
+  },
+  {
+   "club": "NDA - Niupi Development Academy",
+   "id": "50042236",
+   "name": "NDA Storm"
   },
   {
    "club": "New Jersey Surf",
@@ -466,19 +466,14 @@
    "name": "'14 Girls"
   },
   {
-   "club": "Freehold SL",
-   "id": "50013599",
-   "name": "Freehold SL Chaos Blue"
-  },
-  {
    "club": "WTSC",
    "id": "50013576",
    "name": "Washington United U13 Girls"
   },
   {
-   "club": "Manalapan SC",
-   "id": "50013575",
-   "name": "Legacy Elite"
+   "club": "Freehold SL",
+   "id": "50013599",
+   "name": "Freehold SL Chaos Blue"
   },
   {
    "club": "Delran FC Soccer",
@@ -486,14 +481,14 @@
    "name": "Delran FC Chaos"
   },
   {
+   "club": "Manalapan SC",
+   "id": "50013575",
+   "name": "Legacy Elite"
+  },
+  {
    "club": "Stateline SC",
    "id": "50059760",
    "name": "Stateline SC U13G Bears"
-  },
-  {
-   "club": "TSF Academy - NJ",
-   "id": "50013643",
-   "name": "Aspire 13/14"
   },
   {
    "club": "Colts Neck",
@@ -501,14 +496,14 @@
    "name": "Colts Neck Stampede"
   },
   {
+   "club": "TSF Academy - NJ",
+   "id": "50013643",
+   "name": "Aspire 13/14"
+  },
+  {
    "club": "Monmouth United Soccer",
    "id": "50013602",
    "name": "MUSC U13 Girls Blue"
-  },
-  {
-   "club": "Sporting Club Premier (NJ)",
-   "id": "50052352",
-   "name": "PDA SCP ECNL RL G2013/14"
   },
   {
    "club": "NJ Premier FC",
@@ -521,6 +516,11 @@
    "name": "Cedar Stars Academy Ocean 2014G"
   },
   {
+   "club": "Sporting Club Premier (NJ)",
+   "id": "50052352",
+   "name": "PDA SCP ECNL RL G2013/14"
+  },
+  {
    "club": "Montgomery Travel SC",
    "id": "50042254",
    "name": "Bobcats"
@@ -531,6 +531,11 @@
    "name": "N1 G2013/14"
   },
   {
+   "club": "Waterford Athletic Assn",
+   "id": "40041305",
+   "name": "Wings 2014"
+  },
+  {
    "club": "Cherry Hill SC",
    "id": "50013607",
    "name": "2014 / 2013 Premier Cobras"
@@ -539,11 +544,6 @@
    "club": "Madison SC Inc.",
    "id": "50013586",
    "name": "Lightning"
-  },
-  {
-   "club": "Waterford Athletic Assn",
-   "id": "40041305",
-   "name": "Wings 2014"
   },
   {
    "club": "Union Soccer",
@@ -561,14 +561,14 @@
    "name": "Monaco"
   },
   {
-   "club": "Berkeley Heights Youth Soccer Club",
-   "id": "50013604",
-   "name": "Chaos"
-  },
-  {
    "club": "Mount Laurel United (MLU)",
    "id": "50013625",
    "name": "Crush 2014"
+  },
+  {
+   "club": "Berkeley Heights Youth Soccer Club",
+   "id": "50013604",
+   "name": "Chaos"
   },
   {
    "club": "NJ Stallions",
@@ -581,14 +581,14 @@
    "name": "2014 Girls Thunderbirds"
   },
   {
-   "club": "Hamilton Wildcats FC",
-   "id": "50013596",
-   "name": "Hamilton Wildcats FC 13U White"
-  },
-  {
    "club": "Maple Shade SC",
    "id": "50013626",
    "name": "Maple Shade MissFits"
+  },
+  {
+   "club": "Hamilton Wildcats FC",
+   "id": "50013596",
+   "name": "Hamilton Wildcats FC 13U White"
   },
   {
    "club": "Wall Soccer Club",
@@ -626,11 +626,6 @@
    "name": "EGSA Storm U13"
   },
   {
-   "club": "Kearny Thistle United FC",
-   "id": "40062004",
-   "name": "Paisley Athletic U13 NAL"
-  },
-  {
    "club": "Brick Township SA",
    "id": "40072424",
    "name": "Valkyrie"
@@ -641,14 +636,9 @@
    "name": "Rogue Purple"
   },
   {
-   "club": "PDA South",
-   "id": "50021933",
-   "name": "PDA SOUTH ECNL RL G2013/14 WHITE"
-  },
-  {
-   "club": "SFL Club",
-   "id": "50056399",
-   "name": "SFL N1 G2013/14 Red NJ"
+   "club": "Rumson Futbol Club",
+   "id": "50013652",
+   "name": "Salty Dawgs"
   },
   {
    "club": "Maroons Soccer Club",
@@ -656,9 +646,19 @@
    "name": "Maroons-G13D-Austin"
   },
   {
-   "club": "Rumson Futbol Club",
-   "id": "50013652",
-   "name": "Salty Dawgs"
+   "club": "SFL Club",
+   "id": "50056399",
+   "name": "SFL N1 G2013/14 Red NJ"
+  },
+  {
+   "club": "PDA South",
+   "id": "50021933",
+   "name": "PDA SOUTH ECNL RL G2013/14 WHITE"
+  },
+  {
+   "club": "Kearny Thistle United FC",
+   "id": "40062004",
+   "name": "Paisley Athletic U13 NAL"
   },
   {
    "club": "Voorhees SA",
@@ -676,11 +676,6 @@
    "name": "G2013/2014 BLUE"
   },
   {
-   "club": "The Football Academy NJ",
-   "id": "50013642",
-   "name": "The FA U13 Girls Gold"
-  },
-  {
    "club": "Kittatinny Soccer Club",
    "id": "50028722",
    "name": "Kittatinny Swarm"
@@ -691,14 +686,19 @@
    "name": "Harrison Fusion"
   },
   {
-   "club": "Summit SC",
-   "id": "50042237",
-   "name": "Santos"
+   "club": "The Football Academy NJ",
+   "id": "50013642",
+   "name": "The FA U13 Girls Gold"
   },
   {
    "club": "Rumson Futbol Club",
    "id": "40072608",
    "name": "Sunny Dawgs"
+  },
+  {
+   "club": "Summit SC",
+   "id": "50042237",
+   "name": "Santos"
   },
   {
    "club": "Franklin Township SC",
@@ -726,14 +726,14 @@
    "name": "Liberty Red"
   },
   {
-   "club": "FC Berna Legacy",
-   "id": "50028725",
-   "name": "Legacy 2013/14 Girls Gold"
-  },
-  {
    "club": "Pinelands SA",
    "id": "50042262",
    "name": "PSA Phoenix"
+  },
+  {
+   "club": "FC Berna Legacy",
+   "id": "50028725",
+   "name": "Legacy 2013/14 Girls Gold"
   },
   {
    "club": "Hibernian AA",
@@ -756,24 +756,14 @@
    "name": "FC Copa G2013/14 Black NJ Central"
   },
   {
-   "club": "SFL Club",
-   "id": "50013608",
-   "name": "SFL N1 G2013/14 Black NJ"
-  },
-  {
    "club": "Swedesboro Woolwich Soccer Assoc.",
    "id": "50013634",
    "name": "SWSA Cheetahs"
   },
   {
-   "club": "South Brunswick",
-   "id": "40069970",
-   "name": "Comets"
-  },
-  {
-   "club": "Manchester Twp. SA",
-   "id": "50013649",
-   "name": "Blue Angels"
+   "club": "SFL Club",
+   "id": "50013608",
+   "name": "SFL N1 G2013/14 Black NJ"
   },
   {
    "club": "Holmdel FC",
@@ -781,9 +771,19 @@
    "name": "Holmdel FC U13 Girls Thunder"
   },
   {
+   "club": "Manchester Twp. SA",
+   "id": "50013649",
+   "name": "Blue Angels"
+  },
+  {
    "club": "Haddonfield SC",
    "id": "50013620",
    "name": "United U13"
+  },
+  {
+   "club": "South Brunswick",
+   "id": "40069970",
+   "name": "Comets"
   },
   {
    "club": "Cherry Hill SC",
@@ -841,11 +841,6 @@
    "name": "Woodbridge Ladybugs Black"
   },
   {
-   "club": "Cedar Stars Academy - Bergen",
-   "id": "50056400",
-   "name": "Aspire 13/14"
-  },
-  {
    "club": "Lacey SC",
    "id": "50013650",
    "name": "Lacey SC Tigers 2014G"
@@ -861,6 +856,11 @@
    "name": "East Windsor PAL - 2014 Girls Dragons"
   },
   {
+   "club": "Cedar Stars Academy - Bergen",
+   "id": "50056400",
+   "name": "Aspire 13/14"
+  },
+  {
    "club": "Collingswood Oaklyn Soccer Club",
    "id": "50013633",
    "name": "Collingswood Oaklyn Soccer Club COSC Vipers"
@@ -869,6 +869,11 @@
    "club": "Haddon Twp Soccer Club",
    "id": "40041336",
    "name": "Haddon Township U13 Girls"
+  },
+  {
+   "club": "Jersey South FC",
+   "id": "50013606",
+   "name": "Jersey South FC Galaxy U12G"
   },
   {
    "club": "NJ Crush FC",
@@ -881,11 +886,6 @@
    "name": "East Brunswick Legacy"
   },
   {
-   "club": "Jersey South FC",
-   "id": "50013606",
-   "name": "Jersey South FC Galaxy U12G"
-  },
-  {
    "club": "Steel United NJ",
    "id": "50013593",
    "name": "U13 Girls Elite"
@@ -896,14 +896,14 @@
    "name": "Pitman Sabrecats 13/14"
   },
   {
-   "club": "Highland Park SC",
-   "id": "40070081",
-   "name": "Blue Jays"
-  },
-  {
    "club": "Penninsula SC",
    "id": "40072412",
    "name": "Peninsula Midnight Eagles"
+  },
+  {
+   "club": "Highland Park SC",
+   "id": "40070081",
+   "name": "Blue Jays"
   },
   {
    "club": "Logan Soccer Club",
