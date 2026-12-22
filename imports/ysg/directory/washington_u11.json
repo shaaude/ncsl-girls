@@ -1,19 +1,19 @@
 {
  "age": "GU11",
  "age_slug": "u11",
- "fetched_at": "2026-12-16T03:55:47.117867+00:00",
+ "fetched_at": "2026-12-22T15:50:23.462719+00:00",
  "state": "WA",
  "state_slug": "washington",
  "teams": [
   {
-   "club": "Spokane Shadow",
-   "id": "50019563",
-   "name": "Spokane Shadow GU15/16 Pre GA"
-  },
-  {
    "club": "Washington East Surf Soccer Club",
    "id": "50023252",
    "name": "COLUMBIA BASIN G15-16 PRE-ASPIRE"
+  },
+  {
+   "club": "Spokane Shadow",
+   "id": "50019563",
+   "name": "Spokane Shadow GU15/16 Pre GA"
   },
   {
    "club": "Crossfire Premier",
@@ -71,14 +71,14 @@
    "name": "Granite FC G15/16"
   },
   {
-   "club": "Three Rivers Soccer Club",
-   "id": "40085190",
-   "name": "3RSC G15/16 Pre-ECNL RL"
-  },
-  {
    "club": "North Whidbey SC",
    "id": "40205082",
    "name": "NWSC Deception FC GU11"
+  },
+  {
+   "club": "Three Rivers Soccer Club",
+   "id": "40085190",
+   "name": "3RSC G15/16 Pre-ECNL RL"
   },
   {
    "club": "Seattle United",
@@ -91,14 +91,14 @@
    "name": "Mukilteo FC G15/16 Navy - Hotshots"
   },
   {
-   "club": "FC Edmonds",
-   "id": "50049414",
-   "name": "FC Edmonds G2015/16 - Inferno (WA)"
-  },
-  {
    "club": "West Sound Soccer Academy",
    "id": "40047683",
    "name": "WSSA G2015-2016"
+  },
+  {
+   "club": "FC Edmonds",
+   "id": "50049414",
+   "name": "FC Edmonds G2015/16 - Inferno (WA)"
   },
   {
    "club": "Snohomish United",
@@ -116,14 +116,14 @@
    "name": "Chuckanut Tide G15-16 Purple"
   },
   {
-   "club": "Crossfire Premier",
-   "id": "50049431",
-   "name": "XF Pre-ECNL G2015/16 2"
-  },
-  {
    "club": "Washington East Surf Soccer Club",
    "id": "40047827",
    "name": "COLUMBIA BASIN G15-16 WHITE"
+  },
+  {
+   "club": "Crossfire Premier",
+   "id": "50049431",
+   "name": "XF Pre-ECNL G2015/16 2"
   },
   {
    "club": "Washington East Surf Soccer Club",
@@ -157,8 +157,13 @@
   },
   {
    "club": "Southlake FC",
-   "id": "40205306",
+   "id": "50063086",
    "name": "Southlake FC G15/17A Purple"
+  },
+  {
+   "club": "Sound FC",
+   "id": "50062888",
+   "name": "Sound FC GU11A"
   },
   {
    "club": "North County Alliance Football Club",
@@ -241,18 +246,18 @@
    "name": "COLUMBIA BASIN G15-16 BLACK"
   },
   {
-   "club": "Pilchuck Soccer Alliance",
-   "id": "40205033",
-   "name": "PSA Pilchuck Force GU11"
-  },
-  {
    "club": "Spokane Shadow",
    "id": "40047863",
    "name": "Basin Sounders G2016/17 McDonald 26-27"
   },
   {
+   "club": "Pilchuck Soccer Alliance",
+   "id": "40205033",
+   "name": "PSA Pilchuck Force GU11"
+  },
+  {
    "club": "Seattle United",
-   "id": "40204926",
+   "id": "50063079",
    "name": "Seattle United SH G15 Blue"
   },
   {
@@ -262,7 +267,7 @@
   },
   {
    "club": "Crossfire Select",
-   "id": "40205053",
+   "id": "50063082",
    "name": "Crossfire Select GU11 C"
   },
   {
@@ -277,7 +282,7 @@
   },
   {
    "club": "Cascade Foothills Soccer Club",
-   "id": "40205207",
+   "id": "50063085",
    "name": "CFSC GU11 Torgison"
   },
   {
@@ -296,11 +301,6 @@
    "name": "Pre-Aspire G15/16"
   },
   {
-   "club": "Wenatchee FA",
-   "id": "50049420",
-   "name": "Wenatchee FA G15/16 Black"
-  },
-  {
    "club": "Seattle Celtic",
    "id": "40047781",
    "name": "Seattle Celtic G15 Black"
@@ -316,6 +316,11 @@
    "name": "G2015-16 - Heiser"
   },
   {
+   "club": "Wenatchee FA",
+   "id": "50049420",
+   "name": "Wenatchee FA G15/16 Black"
+  },
+  {
    "club": "90+ Project SC",
    "id": "50049411",
    "name": "90+ G15-16 Sherwood"
@@ -326,19 +331,9 @@
    "name": "LWPFC White Stingrays G15/16"
   },
   {
-   "club": "Seattle United",
-   "id": "40204912",
-   "name": "Seattle United NW G15 Blue"
-  },
-  {
    "club": "Sound FC",
    "id": "40073810",
    "name": "Inspire 15/16"
-  },
-  {
-   "club": "NPSA",
-   "id": "40047717",
-   "name": "WW SURF G15-16 ACADEMY CENTRAL A"
   },
   {
    "club": "Spokane Shadow",
@@ -346,19 +341,29 @@
    "name": "Spokane Shadow G15/16 Navy 2"
   },
   {
+   "club": "NPSA",
+   "id": "40047717",
+   "name": "WW SURF G15-16 ACADEMY CENTRAL A"
+  },
+  {
+   "club": "Seattle United",
+   "id": "40204912",
+   "name": "Seattle United NW G15 Blue"
+  },
+  {
    "club": "TC United",
    "id": "40047629",
    "name": "TC G2015-16 Navy (U11)"
   },
   {
-   "club": "Emerald City FC",
-   "id": "40047672",
-   "name": "ECFC F15/16 Green (GU11G)"
-  },
-  {
    "club": "Crossfire Select",
    "id": "40205015",
    "name": "Crossfire Select GU11 B"
+  },
+  {
+   "club": "Emerald City FC",
+   "id": "40047672",
+   "name": "ECFC F15/16 Green (GU11G)"
   },
   {
    "club": "Spokane Shadow",
@@ -437,7 +442,7 @@
   },
   {
    "club": "HSA Select",
-   "id": "40205110",
+   "id": "50063083",
    "name": "HSA Select GU11-Jayne-Jensen"
   },
   {
@@ -487,7 +492,7 @@
   },
   {
    "club": "Northshore Select Club",
-   "id": "40205172",
+   "id": "50063084",
    "name": "NSC GU11 Saponas Flames"
   },
   {
@@ -517,7 +522,7 @@
   },
   {
    "club": "Northshore Select Club",
-   "id": "40204975",
+   "id": "50063081",
    "name": "NSC GU11D"
   },
   {
@@ -527,7 +532,7 @@
   },
   {
    "club": "Seattle United",
-   "id": "40204932",
+   "id": "50063080",
    "name": "Seattle United South G15 Blue"
   },
   {
@@ -756,13 +761,8 @@
    "name": "WFC Rangers GU11 Blue"
   },
   {
-   "club": "Sound FC",
-   "id": "40135719",
-   "name": "Sound FC GU11A"
-  },
-  {
    "club": "North Whidbey SC",
-   "id": "40135749",
+   "id": "50063077",
    "name": "Deception FC GU11"
   },
   {
@@ -787,7 +787,7 @@
   },
   {
    "club": "Seattle United",
-   "id": "40152389",
+   "id": "50063078",
    "name": "Seattle United - NW Blue GU11"
   },
   {
@@ -824,6 +824,46 @@
    "club": "LS Maze Blue Storm",
    "id": "40208845",
    "name": "LS Maze Blue Storm"
+  },
+  {
+   "club": "Seattle Celtic",
+   "id": "40239312",
+   "name": "Seattle Celtic G15 Pre-GA"
+  },
+  {
+   "club": "Seattle Celtic",
+   "id": "40239313",
+   "name": "Seattle Celtic G15 Pre-GA Aspire"
+  },
+  {
+   "club": "Deception FC",
+   "id": "40239320",
+   "name": "Deception FC GU11"
+  },
+  {
+   "club": "XF",
+   "id": "40239329",
+   "name": "XF U11 G15-16 Pre ECNL 2"
+  },
+  {
+   "club": "Sparta Tacoma",
+   "id": "40239333",
+   "name": "Sparta Tacoma G15/16"
+  },
+  {
+   "club": "Inspire PreGA ward",
+   "id": "40239337",
+   "name": "Inspire PreGA - ward"
+  },
+  {
+   "club": "Washington Rush",
+   "id": "40239348",
+   "name": "Washington Rush, Gu11, Kuehn"
+  },
+  {
+   "club": "Pac NW",
+   "id": "40239359",
+   "name": "Pac NW GU11 Pre-ECNL"
   }
  ]
 }

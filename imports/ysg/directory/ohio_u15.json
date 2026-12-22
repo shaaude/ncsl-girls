@@ -1,7 +1,7 @@
 {
  "age": "GU15",
  "age_slug": "u15",
- "fetched_at": "2026-12-16T03:36:17.085498+00:00",
+ "fetched_at": "2026-12-22T15:30:53.450948+00:00",
  "state": "OH",
  "state_slug": "ohio",
  "teams": [
@@ -36,19 +36,29 @@
    "name": "Clinton Massie Premier G12"
   },
   {
-   "club": "Club Ohio",
-   "id": "50015874",
-   "name": "Aspire 11/12"
-  },
-  {
    "club": "Cincinnati Elite FC",
    "id": "50015873",
    "name": "ECNL RL G2011/12"
   },
   {
+   "club": "Club Ohio",
+   "id": "50015874",
+   "name": "Aspire 11/12"
+  },
+  {
+   "club": "Ohio Elite Soccer Academy",
+   "id": "50020115",
+   "name": "Ohio Elite SA ECNL RL G2011/12"
+  },
+  {
    "club": "Cincinnati West",
    "id": "50015879",
    "name": "CWSC N1 G2011/12 Academy Elite (OH)"
+  },
+  {
+   "club": "Columbus Force SC",
+   "id": "50015896",
+   "name": "Columbus Force ECNL RL G2011/12"
   },
   {
    "club": "Ashland United Soccer",
@@ -61,24 +71,19 @@
    "name": "Aspire 11/12"
   },
   {
+   "club": "Ambassadors FC",
+   "id": "50015883",
+   "name": "Ambassadors FC 2012 Girls Blue"
+  },
+  {
    "club": "Sebring West Branch Soccer League",
    "id": "50015893",
    "name": "SWBSL U14G 2026"
   },
   {
-   "club": "Columbus Force SC",
-   "id": "50015896",
-   "name": "Columbus Force ECNL RL G2011/12"
-  },
-  {
    "club": "Elite FC",
    "id": "50015894",
    "name": "ECNL G2011/12"
-  },
-  {
-   "club": "Ambassadors FC",
-   "id": "50015883",
-   "name": "Ambassadors FC 2012 Girls Blue"
   },
   {
    "club": "Cincinnati United Soccer Club",
@@ -96,19 +101,9 @@
    "name": "Archbold Bluestreaks G2011/2012"
   },
   {
-   "club": "Ohio Elite Soccer Academy",
-   "id": "50020115",
-   "name": "Ohio Elite SA ECNL RL G2011/12"
-  },
-  {
    "club": "Niles Youth Soccer League",
    "id": "50015892",
    "name": "Niles U14 G"
-  },
-  {
-   "club": "Ambassadors FC",
-   "id": "50024133",
-   "name": "Ambassadors FC 2012 Girls White"
   },
   {
    "club": "Delta FC",
@@ -116,14 +111,14 @@
    "name": "Delta FC Girls U15"
   },
   {
-   "club": "Boardman SA",
-   "id": "50015891",
-   "name": "Boardman 2012/13 Girls"
-  },
-  {
    "club": "FC Dayton",
    "id": "50015875",
    "name": "ECNL RL G2011/12"
+  },
+  {
+   "club": "Boardman SA",
+   "id": "50015891",
+   "name": "Boardman 2012/13 Girls"
   },
   {
    "club": "Mercury",
@@ -136,14 +131,19 @@
    "name": "Lakota FC N1 G11/12 Black (OH)"
   },
   {
-   "club": "Riverdale SC",
-   "id": "50052985",
-   "name": "RSC Elite 14G"
+   "club": "Ambassadors FC",
+   "id": "50024133",
+   "name": "Ambassadors FC 2012 Girls White"
   },
   {
    "club": "Club Ohio",
    "id": "50015872",
    "name": "Club Ohio North U15G Green"
+  },
+  {
+   "club": "Riverdale SC",
+   "id": "50052985",
+   "name": "RSC Elite 14G"
   },
   {
    "club": "Elite FC",
@@ -166,6 +166,11 @@
    "name": "Poland Bulldogs Girls 2012-2013"
   },
   {
+   "club": "Cuyahoga Valley Soccer Academy",
+   "id": "50015888",
+   "name": "Cuyahoga Valley Soccer Academy G2012/13 Red"
+  },
+  {
    "club": "Lancaster Select Soccer Association (LSSA)",
    "id": "40063361",
    "name": "LSSA U15 Girls"
@@ -174,11 +179,6 @@
    "club": "Cincinnati Elite FC",
    "id": "50058640",
    "name": "Cincinnati Elite FC GU15 Gold (2011/12)"
-  },
-  {
-   "club": "Cuyahoga Valley Soccer Academy",
-   "id": "50015888",
-   "name": "Cuyahoga Valley Soccer Academy G2012/13 Red"
   },
   {
    "club": "Eclipse FC",
@@ -201,19 +201,24 @@
    "name": "Aspire 11/12"
   },
   {
-   "club": "Legend SC",
-   "id": "50044261",
-   "name": "Legend SC U14/15 Girls"
-  },
-  {
    "club": "Akron Metro Futbol Club",
    "id": "40072900",
    "name": "AMFC-GAFC U14/15 Girls Gold"
   },
   {
+   "club": "Legend SC",
+   "id": "50044261",
+   "name": "Legend SC U14/15 Girls"
+  },
+  {
    "club": "GFSC Geauga Federation Soccer Club",
    "id": "50044259",
    "name": "GFSC U14/U15G D3 East"
+  },
+  {
+   "club": "Ohio Galaxies FC",
+   "id": "50015897",
+   "name": "ECNL RL G2011/12"
   },
   {
    "club": "Lawrenceburg Greendale Soccer Club",
@@ -274,11 +279,6 @@
    "club": "Cincy SC",
    "id": "50022178",
    "name": "Cincy SC G11-12 Premier"
-  },
-  {
-   "club": "Ohio Galaxies FC",
-   "id": "50015897",
-   "name": "ECNL RL G2011/12"
   },
   {
    "club": "Club Ohio",
@@ -574,6 +574,16 @@
    "club": "Greene County Cosmos",
    "id": "40202693",
    "name": "GC Cosmos G2011/2012 Green"
+  },
+  {
+   "club": "Cleveland Kickers Soccer Club",
+   "id": "40203214",
+   "name": "Cleveland Kickers HS Girls Grey"
+  },
+  {
+   "club": "Cleveland Force SC",
+   "id": "40205366",
+   "name": "Cleveland Force 11/12G Black"
   },
   {
    "club": "Ohio Strikers United",

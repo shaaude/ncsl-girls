@@ -1,7 +1,7 @@
 {
  "age": "GU17",
  "age_slug": "u17",
- "fetched_at": "2026-12-16T03:51:17.165696+00:00",
+ "fetched_at": "2026-12-22T15:45:53.469094+00:00",
  "state": "TX",
  "state_slug": "texas",
  "teams": [
@@ -58,7 +58,7 @@
   {
    "club": "FC Westlake",
    "id": "50018625",
-   "name": "FC Westlake ECNL G2009/10"
+   "name": "ECNL G2009/10"
   },
   {
    "club": "Dallas Surf",
@@ -68,7 +68,7 @@
   {
    "club": "Lonestar ATX",
    "id": "50018631",
-   "name": "Red ECNL G2009/10"
+   "name": "Lonestar ATX Red ECNL G2009/10"
   },
   {
    "club": "Houston Surf Soccer Club",
@@ -86,6 +86,11 @@
    "name": "Aspire 09/10"
   },
   {
+   "club": "HTX",
+   "id": "50057811",
+   "name": "GA 09/10 North"
+  },
+  {
    "club": "Capital City SC",
    "id": "50018608",
    "name": "Aspire 09/10"
@@ -96,14 +101,9 @@
    "name": "Dynamos ECNL RL STXCL G2009/10"
   },
   {
-   "club": "HTX",
-   "id": "50057811",
-   "name": "GA 09/10 North"
-  },
-  {
    "club": "DKSC",
    "id": "50018626",
-   "name": "DKSC ECNL G2009/10"
+   "name": "ECNL G2009/10"
   },
   {
    "club": "FC Dallas Youth",
@@ -126,11 +126,6 @@
    "name": "Sting CC ECNL RL STXCL G2009/10 Hennessy"
   },
   {
-   "club": "West Texas Rush Soccer Club",
-   "id": "50057315",
-   "name": "WTX Rush N1 G2010/11 (TX)"
-  },
-  {
    "club": "Premier Futbol Academy of San Antonio",
    "id": "50025234",
    "name": "U17G DPL"
@@ -139,6 +134,11 @@
    "club": "Solar SC",
    "id": "50018633",
    "name": "SOLAR SC ECNL RL G2009/10"
+  },
+  {
+   "club": "West Texas Rush Soccer Club",
+   "id": "50057315",
+   "name": "WTX Rush N1 G2010/11 (TX)"
   },
   {
    "club": "Albion Hurricanes FC",
@@ -171,14 +171,14 @@
    "name": "Amarillo Rush U17 Medina"
   },
   {
-   "club": "San Antonio City SC",
-   "id": "50018611",
-   "name": "Aspire 09/10"
-  },
-  {
    "club": "DKSC",
    "id": "50061939",
    "name": "ECNL RL NTX G2009/10"
+  },
+  {
+   "club": "San Antonio City SC",
+   "id": "50018611",
+   "name": "Aspire 09/10"
   },
   {
    "club": "FC Westlake",
@@ -221,14 +221,14 @@
    "name": "ECNL RL STXCL G2009/10"
   },
   {
-   "club": "Solar SC",
-   "id": "50018603",
-   "name": "SOLAR N1 G2009/10 Megli (TX)"
-  },
-  {
    "club": "Dallas Texans",
    "id": "50018641",
    "name": "Dallas Texans ECNL RL G2009/10"
+  },
+  {
+   "club": "Solar SC",
+   "id": "50018603",
+   "name": "SOLAR N1 G2009/10 Megli (TX)"
   },
   {
    "club": "Atletico Dallas Youth",
@@ -241,14 +241,19 @@
    "name": "HTX South Gold STXCL EC GU17"
   },
   {
+   "club": "DKSC",
+   "id": "50061945",
+   "name": "WHITE ECNL RL NTX G2009/10"
+  },
+  {
    "club": "Houstonians FC",
    "id": "50048073",
    "name": "Houstonians FC G2009/10"
   },
   {
-   "club": "DKSC",
-   "id": "50061945",
-   "name": "WHITE ECNL RL NTX G2009/10"
+   "club": "Lonestar ATX",
+   "id": "50018643",
+   "name": "Lonestar ATX Royal ECNL RL G2009/10"
   },
   {
    "club": "RISE Soccer Club",
@@ -259,11 +264,6 @@
    "club": "Premier Futbol Academy of San Antonio",
    "id": "40022549",
    "name": "Premier FA N1 G2009/10 (TX)"
-  },
-  {
-   "club": "Lonestar ATX",
-   "id": "50018643",
-   "name": "Lonestar ATX Royal ECNL RL G2009/10"
   },
   {
    "club": "Texas Premier SC (STX)",
@@ -291,6 +291,11 @@
    "name": "NASA Bluebonnets U17G"
   },
   {
+   "club": "Heir FC",
+   "id": "50057813",
+   "name": "GA 09/10"
+  },
+  {
    "club": "Dallas Surf",
    "id": "50018612",
    "name": "Aspire 09/10"
@@ -298,7 +303,7 @@
   {
    "club": "DKSC",
    "id": "50018638",
-   "name": "DKSC ECNL RL G2009/10"
+   "name": "ECNL RL G2009/10"
   },
   {
    "club": "HTX",
@@ -314,16 +319,6 @@
    "club": "FC Dallas Youth",
    "id": "50048069",
    "name": "Blue ECNL RL NTX G2009/10"
-  },
-  {
-   "club": "City SC El Paso",
-   "id": "40021105",
-   "name": "City SC El Paso N1 G2009"
-  },
-  {
-   "club": "Heir FC",
-   "id": "50057813",
-   "name": "GA 09/10"
   },
   {
    "club": "LTFC",
@@ -346,9 +341,9 @@
    "name": "Nido Dallas ECNL RL NTX G2009/10 Blue"
   },
   {
-   "club": "SA United Soccer Club",
-   "id": "50048048",
-   "name": "SA United N1 G2009/10 (TX)"
+   "club": "NTX Celtic FC",
+   "id": "50063066",
+   "name": "ECNL RL NTX G2009/10"
   },
   {
    "club": "Soccer Central/AC River/SA Athenians",
@@ -356,9 +351,9 @@
    "name": "SA Athenians 09/10 Girls"
   },
   {
-   "club": "NTX Celtic FC",
-   "id": "40235522",
-   "name": "ECNL RL NTX G2009/10"
+   "club": "SA United Soccer Club",
+   "id": "50048048",
+   "name": "SA United N1 G2009/10 (TX)"
   },
   {
    "club": "Kernow Storm FC",
@@ -391,14 +386,14 @@
    "name": "Sting Royal ECNL RL G2009/10"
   },
   {
-   "club": "Sting Soccer Club",
-   "id": "50048071",
-   "name": "Sting Black ECNL RL NTX G2009/10"
-  },
-  {
    "club": "FC Dallas ETX",
    "id": "50048064",
    "name": "FC Dallas ETX Olvera/Veloz 10G"
+  },
+  {
+   "club": "Sting Soccer Club",
+   "id": "50048071",
+   "name": "Sting Black ECNL RL NTX G2009/10"
   },
   {
    "club": "Dallas Texans",
@@ -413,7 +408,7 @@
   {
    "club": "Imperial Soccer Club",
    "id": "40089987",
-   "name": "Imperial SC ECNL RL STXCL G2009/10"
+   "name": "Imperial SC ECNL RL G2009/10"
   },
   {
    "club": "Gulf Coast SC",
@@ -431,9 +426,19 @@
    "name": "Lonestar ATX NTH ECNL RL STXCL G2009/10 Gold"
   },
   {
+   "club": "City SC El Paso",
+   "id": "40021105",
+   "name": "City SC El Paso N1 G2009"
+  },
+  {
    "club": "Coppell Youth SA",
    "id": "50054252",
    "name": "Coppell FC 2009/10G Sansom"
+  },
+  {
+   "club": "El Paso Surf Soccer Club",
+   "id": "50025225",
+   "name": "El Paso Surf U17G DPL"
   },
   {
    "club": "Solar SC",
@@ -451,19 +456,14 @@
    "name": "HTX Barbers Hill Black STXCL EC GU17"
   },
   {
-   "club": "El Paso Surf Soccer Club",
-   "id": "50025225",
-   "name": "El Paso Surf U17G DPL"
+   "club": "Texas Premier SC (STX)",
+   "id": "50025232",
+   "name": "TXP U17G Navy DPL"
   },
   {
    "club": "Lonestar SAT",
    "id": "50018637",
    "name": "ECNL RL G2009/10"
-  },
-  {
-   "club": "Texas Premier SC (STX)",
-   "id": "50025232",
-   "name": "TXP U17G Navy DPL"
   },
   {
    "club": "FC Westlake",
@@ -496,14 +496,14 @@
    "name": "AHFC NW ECNL RL STXCL G2009/10"
   },
   {
-   "club": "FC Westlake",
-   "id": "40022524",
-   "name": "FC Westlake N1 G2009/10 (TX)"
-  },
-  {
    "club": "Solar SC",
    "id": "50057322",
    "name": "SOLAR RED ECNL RL NTX G2009/10"
+  },
+  {
+   "club": "FC Westlake",
+   "id": "40022524",
+   "name": "FC Westlake N1 G2009/10 (TX)"
   },
   {
    "club": "HTX",
@@ -551,19 +551,24 @@
    "name": "Statik '09 Girls"
   },
   {
-   "club": "FC Bastrop",
-   "id": "50020058",
-   "name": "FC Bastrop DAWGS U17 Girls"
-  },
-  {
    "club": "Rodeo Soccer Club",
    "id": "50048063",
    "name": "Rodeo SC 2009/10 Girls Sherman"
   },
   {
+   "club": "FC Bastrop",
+   "id": "50020058",
+   "name": "FC Bastrop DAWGS U17 Girls"
+  },
+  {
    "club": "Solar SC",
    "id": "50048062",
    "name": "Solar 10G Megli Elite"
+  },
+  {
+   "club": "El Paso Surf Soccer Club",
+   "id": "40021153",
+   "name": "El Paso Surf N1 G2010/11 (TX)"
   },
   {
    "club": "Capital City SC",
@@ -601,14 +606,14 @@
    "name": "Pursuit FC STXCL League EC G2009/10"
   },
   {
-   "club": "Steel United Texas",
-   "id": "50025230",
-   "name": "Steel United TX 09/10G DPL"
-  },
-  {
    "club": "Club America Nido Dallas",
    "id": "50059390",
    "name": "Nido Dallas 2009/10G Zozaya (Prev Avanti SA 2010G Zozaya)"
+  },
+  {
+   "club": "Steel United Texas",
+   "id": "50025230",
+   "name": "Steel United TX 09/10G DPL"
   },
   {
    "club": "Atletico Dallas Youth",
@@ -631,11 +636,6 @@
    "name": "HTX Tomball Gold STXCL EC GU17"
   },
   {
-   "club": "City SC El Paso",
-   "id": "50025236",
-   "name": "U17G DPL"
-  },
-  {
    "club": "Dallas South FC",
    "id": "40045874",
    "name": "Dallas South FC 09/10G Saba"
@@ -646,11 +646,6 @@
    "name": "Lady Dragons 10"
   },
   {
-   "club": "El Paso Surf Soccer Club",
-   "id": "40021153",
-   "name": "El Paso Surf N1 G2010/11 (TX)"
-  },
-  {
    "club": "Paso Del Norte SA",
    "id": "50048067",
    "name": "City SC East 2010"
@@ -659,6 +654,11 @@
    "club": "Comets FC",
    "id": "40045825",
    "name": "Comets FC U17/18G"
+  },
+  {
+   "club": "City SC El Paso",
+   "id": "50025236",
+   "name": "U17G DPL"
   },
   {
    "club": "El Paso Premier League",
@@ -681,14 +681,14 @@
    "name": "Shooting Stars G"
   },
   {
-   "club": "El Paso Premier League",
-   "id": "40021172",
-   "name": "FC Rangers N1 Girls 2010/11 TX"
-  },
-  {
    "club": "Lonestar ATX",
    "id": "40044389",
    "name": "Lonestar CTX Royal STXCL-WC GU17"
+  },
+  {
+   "club": "El Paso Premier League",
+   "id": "40021172",
+   "name": "FC Rangers N1 Girls 2010/11 TX"
   },
   {
    "club": "Falls Town FC",
@@ -939,6 +939,11 @@
    "club": "San Antonio City SC",
    "id": "40215522",
    "name": "U17GA"
+  },
+  {
+   "club": "Houston Surf Soccer Club",
+   "id": "40239420",
+   "name": "Houston Surf u17 Girls Blue, Baker"
   }
  ]
 }

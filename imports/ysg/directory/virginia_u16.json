@@ -1,7 +1,7 @@
 {
  "age": "GU16",
  "age_slug": "u16",
- "fetched_at": "2026-12-16T02:30:26.797724+00:00",
+ "fetched_at": "2026-12-22T14:25:03.613739+00:00",
  "state": "VA",
  "state_slug": "virginia",
  "teams": [
@@ -13,7 +13,7 @@
   {
    "club": "Arlington Soccer Association",
    "id": "50019383",
-   "name": "Arlington Soccer Association ECNL G2010/11"
+   "name": "ECNL G2010/11"
   },
   {
    "club": "Richmond United",
@@ -58,7 +58,7 @@
   {
    "club": "Beach FC",
    "id": "50019384",
-   "name": "Beach FC ECNL G2010/11"
+   "name": "(VA) ECNL G2010/11"
   },
   {
    "club": "Arlington Soccer Association",
@@ -71,24 +71,14 @@
    "name": "Grove United N1 G2010/11 Green (VA)"
   },
   {
-   "club": "Old Dominion Soccer Club (ODSC)",
-   "id": "50019363",
-   "name": "Old Dominion SC PL G2010/2011 Vanguard (VA)"
-  },
-  {
    "club": "Fairfax Virginia Union",
    "id": "50019382",
    "name": "ECNL G2010/11"
   },
   {
-   "club": "Stafford Soccer",
-   "id": "50019358",
-   "name": "ECNL RL G2010/11 Blue"
-  },
-  {
-   "club": "VA Rush Soccer Club",
-   "id": "50030290",
-   "name": "Aspire 10/11"
+   "club": "Old Dominion Soccer Club (ODSC)",
+   "id": "50019363",
+   "name": "Old Dominion SC PL G2010/2011 Vanguard (VA)"
   },
   {
    "club": "Northern Virginia Alliance",
@@ -96,9 +86,19 @@
    "name": "GA 10/11 (U16)"
   },
   {
+   "club": "VA Rush Soccer Club",
+   "id": "50030290",
+   "name": "Aspire 10/11"
+  },
+  {
    "club": "Stafford Soccer",
    "id": "40093379",
    "name": "Stafford Revolution ECNL RL G2010/11"
+  },
+  {
+   "club": "Stafford Soccer",
+   "id": "50019358",
+   "name": "ECNL RL G2010/11 Blue"
   },
   {
    "club": "Virginia Soccer Association",
@@ -186,6 +186,11 @@
    "name": "U16/U15 Girls Academy I"
   },
   {
+   "club": "Virginia United FC",
+   "id": "50030284",
+   "name": "VA United ECNL-RL G2010/11"
+  },
+  {
    "club": "Colonial Heights SA",
    "id": "50019347",
    "name": "Tri Cities United - CHSA N1 G2011 (VA)"
@@ -194,11 +199,6 @@
    "club": "Sterling Soccer Club",
    "id": "50030283",
    "name": "Sterling Reign LFC Hurricanes U16"
-  },
-  {
-   "club": "Virginia United FC",
-   "id": "50030284",
-   "name": "VA United ECNL-RL G2010/11"
   },
   {
    "club": "VA Indpt Soccer Team Assoc - Travel",
@@ -391,14 +391,14 @@
    "name": "LOUD U16G Black"
   },
   {
-   "club": "Richmond United",
-   "id": "50019360",
-   "name": "RU RED N1 G2010/11 ELITE (VA)"
-  },
-  {
    "club": "Arlington Soccer Association",
    "id": "50049136",
    "name": "Arlington SA 2010/11G Blue (U16)"
+  },
+  {
+   "club": "Richmond United",
+   "id": "50019360",
+   "name": "RU RED N1 G2010/11 ELITE (VA)"
   },
   {
    "club": "Fredericksburg FC - Travel",
@@ -442,7 +442,7 @@
   },
   {
    "club": "Piedmont Youth Soccer League",
-   "id": "40047054",
+   "id": "50062525",
    "name": "PYSL Hurricanes 2010-12 Girls"
   },
   {
@@ -472,7 +472,7 @@
   },
   {
    "club": "Salem Sabres Football Club",
-   "id": "40047061",
+   "id": "50062526",
    "name": "Sabres 2011_2012 Girls"
   },
   {
@@ -487,7 +487,7 @@
   },
   {
    "club": "Southside Soccer Club",
-   "id": "40047102",
+   "id": "50062527",
    "name": "Southside SC Select U16G"
   },
   {

@@ -1,7 +1,7 @@
 {
  "age": "GU10",
  "age_slug": "u10",
- "fetched_at": "2026-12-16T02:42:16.892586+00:00",
+ "fetched_at": "2026-12-22T14:36:53.463263+00:00",
  "state": "CA",
  "state_slug": "california",
  "teams": [
@@ -83,7 +83,12 @@
   {
    "club": "Rangers FC",
    "id": "50031560",
-   "name": "GU10 White"
+   "name": "Rangers FC GU10 White"
+  },
+  {
+   "club": "Eagles SC",
+   "id": "50031521",
+   "name": "Eagles GU10"
   },
   {
    "club": "Slammers FC",
@@ -111,11 +116,6 @@
    "name": "Del Mar GU10 - Esparza"
   },
   {
-   "club": "Eagles SC",
-   "id": "50031521",
-   "name": "GU10"
-  },
-  {
    "club": "Rocklin FC",
    "id": "50001430",
    "name": "16/17G Navy"
@@ -131,19 +131,19 @@
    "name": "Pre-ECNL G2016/17"
   },
   {
-   "club": "Beach Futbol Club",
-   "id": "50031522",
-   "name": "GU10 SB Ortega"
-  },
-  {
    "club": "CDA Slammers",
    "id": "50025521",
    "name": "HB GU10 Losoya"
   },
   {
+   "club": "Beach Futbol Club",
+   "id": "50031522",
+   "name": "GU10 SB Ortega"
+  },
+  {
    "club": "MVLA",
    "id": "50001435",
-   "name": "16/17G Arsenal Blue"
+   "name": "U10 16/17G Arsenal Blue"
   },
   {
    "club": "Santa Clara Sporting",
@@ -156,14 +156,14 @@
    "name": "COSC G2016/17 Red"
   },
   {
-   "club": "City SC",
-   "id": "50025508",
-   "name": "Carlsbad GU10 Pre Academy II - Sanger"
-  },
-  {
    "club": "Strikers FC Orange",
    "id": "50031513",
    "name": "GU10-BH"
+  },
+  {
+   "club": "City SC",
+   "id": "50025508",
+   "name": "Carlsbad GU10 Pre Academy II - Sanger"
   },
   {
    "club": "Clippers FC",
@@ -181,14 +181,14 @@
    "name": "IRV GU10"
   },
   {
-   "club": "East Sacramento Youth Soccer Club",
-   "id": "50031629",
-   "name": "East Sac U10 G Flying Squirrels"
-  },
-  {
    "club": "So Cal Blues",
    "id": "50031659",
    "name": "GU10 Azul"
+  },
+  {
+   "club": "East Sacramento Youth Soccer Club",
+   "id": "50031629",
+   "name": "East Sac U10 G Flying Squirrels"
   },
   {
    "club": "Oakdale Soccer Club",
@@ -226,14 +226,14 @@
    "name": "GU10 Blue"
   },
   {
-   "club": "Beach Futbol Club",
-   "id": "50001303",
-   "name": "GU10 LB Rippeto"
-  },
-  {
    "club": "San Ramon FC",
    "id": "50001377",
    "name": "San Ramon FC U10G Pre ECNL-RL"
+  },
+  {
+   "club": "Beach Futbol Club",
+   "id": "50001303",
+   "name": "Beach FC GU10 LB Rippeto"
   },
   {
    "club": "Modesto Youth Soccer Association, INC",
@@ -261,11 +261,6 @@
    "name": "26 GH Bunny Hoppers"
   },
   {
-   "club": "Rebels Soccer Club",
-   "id": "50025542",
-   "name": "GU10 Gold"
-  },
-  {
    "club": "WSC Crush",
    "id": "40031397",
    "name": "WSC Crush U10 Girls Pre-N1"
@@ -281,24 +276,29 @@
    "name": "U10/9 Girls - Fearless Falcons"
   },
   {
-   "club": "San Juan Soccer Club",
-   "id": "50001434",
-   "name": "Spirits 17 White"
-  },
-  {
    "club": "San Francisco Elite Academy",
    "id": "50025565",
    "name": "SFEA 2016/17G Blue"
   },
   {
-   "club": "Allstars SC",
-   "id": "50001339",
-   "name": "16/17G Pre-Academy"
+   "club": "San Juan Soccer Club",
+   "id": "50001434",
+   "name": "Spirits 17 White"
+  },
+  {
+   "club": "Legends FC - San Diego",
+   "id": "50031586",
+   "name": "GU10 Academy I"
   },
   {
    "club": "LA Breakers FC",
    "id": "50061220",
    "name": "GU10 Blue"
+  },
+  {
+   "club": "Allstars SC",
+   "id": "50001339",
+   "name": "16/17G Pre-Academy"
   },
   {
    "club": "Mt Diablo Mustang Soccer",
@@ -311,29 +311,14 @@
    "name": "Galaxy Girls"
   },
   {
-   "club": "Bay Area Surf",
-   "id": "50001493",
-   "name": "U9G Academy Blue"
-  },
-  {
    "club": "Burlingame Soccer Club",
    "id": "50059455",
    "name": "2016/17G Pre-N1"
   },
   {
-   "club": "Legends FC - San Diego",
-   "id": "50031586",
-   "name": "GU10 Academy I"
-  },
-  {
-   "club": "OYSC",
-   "id": "50001368",
-   "name": "16/17G BLACK"
-  },
-  {
-   "club": "Elk Grove Soccer",
-   "id": "50001448",
-   "name": "U10G Elk Grove Soccer Elite 1"
+   "club": "Rebels Soccer Club",
+   "id": "50025542",
+   "name": "Rebels GU10 Gold"
   },
   {
    "club": "South Valley Surf SC",
@@ -341,19 +326,34 @@
    "name": "GU10"
   },
   {
+   "club": "Bay Area Surf",
+   "id": "50001493",
+   "name": "U9G Academy Blue"
+  },
+  {
+   "club": "OYSC",
+   "id": "50001368",
+   "name": "16/17G BLACK"
+  },
+  {
    "club": "San Diego FORCE FC",
    "id": "50025511",
+   "name": "GU10 Academy"
+  },
+  {
+   "club": "Elk Grove Soccer",
+   "id": "50001448",
+   "name": "U10G Elk Grove Soccer Elite 1"
+  },
+  {
+   "club": "Albion SC Santa Monica",
+   "id": "50031531",
    "name": "GU10 Academy"
   },
   {
    "club": "Palo Alto SC",
    "id": "50031604",
    "name": "16/17G Pre Academy"
-  },
-  {
-   "club": "Albion SC Santa Monica",
-   "id": "50031531",
-   "name": "GU10 Academy"
   },
   {
    "club": "South Valley Chivas Academy",
@@ -376,6 +376,11 @@
    "name": "GU10"
   },
   {
+   "club": "Natives FA",
+   "id": "50031565",
+   "name": "GU10"
+  },
+  {
    "club": "Marin FC",
    "id": "50001381",
    "name": "G2016/17 Blue"
@@ -384,11 +389,6 @@
    "club": "City SC Southwest",
    "id": "50031533",
    "name": "GU10 MV PREMIER"
-  },
-  {
-   "club": "Natives FA",
-   "id": "50031565",
-   "name": "GU10"
   },
   {
    "club": "Los Gatos United Soccer Club",
@@ -406,14 +406,14 @@
    "name": "GU10"
   },
   {
-   "club": "Stockton TLJ FC",
-   "id": "50001480",
-   "name": "16/17 Girls Red"
-  },
-  {
    "club": "Beach Futbol Club",
    "id": "50031524",
    "name": "GU10 SB Partida #2"
+  },
+  {
+   "club": "Stockton TLJ FC",
+   "id": "50001480",
+   "name": "16/17 Girls Red"
   },
   {
    "club": "Almaden FC",
@@ -421,14 +421,14 @@
    "name": "U10G Quicksilver Green"
   },
   {
-   "club": "Valley Surf | America",
-   "id": "50001334",
-   "name": "Valley Surf G2016/17 Black"
-  },
-  {
    "club": "Revolution FC",
    "id": "50001384",
    "name": "2016G Blue"
+  },
+  {
+   "club": "Valley Surf | America",
+   "id": "50001334",
+   "name": "Valley Surf G2016/17 Black"
   },
   {
    "club": "Legends FC (CA)",
@@ -451,14 +451,14 @@
    "name": "Eagle SC GU09"
   },
   {
+   "club": "LA Surf Soccer Club",
+   "id": "50031537",
+   "name": "HW GU10 - SOCAL"
+  },
+  {
    "club": "Athletic Soccer Club",
    "id": "50031559",
    "name": "South OC GU10"
-  },
-  {
-   "club": "OV Toros FC",
-   "id": "50001310",
-   "name": "U10G Pre Academy"
   },
   {
    "club": "Palo Alto SC",
@@ -466,9 +466,9 @@
    "name": "16/17G Pre Academy 2"
   },
   {
-   "club": "Mendocino County Sports Academy",
-   "id": "50001417",
-   "name": "MCSA 2016/17 Girls"
+   "club": "OV Toros FC",
+   "id": "50001310",
+   "name": "U10G Pre Academy"
   },
   {
    "club": "CDA Slammers",
@@ -476,9 +476,9 @@
    "name": "HB GU10 Biggins"
   },
   {
-   "club": "El Camino FC Salinas",
-   "id": "50054372",
-   "name": "G2016/17 Red"
+   "club": "Mendocino County Sports Academy",
+   "id": "50001417",
+   "name": "MCSA 2016/17 Girls"
   },
   {
    "club": "Tudela FC Los Angeles",
@@ -486,19 +486,19 @@
    "name": "LA GU10 White"
   },
   {
-   "club": "LA Surf Soccer Club",
-   "id": "50031537",
-   "name": "HW GU10 - SOCAL"
-  },
-  {
-   "club": "Sierra United Soccer Club",
-   "id": "50031595",
-   "name": "16/17 Girls"
+   "club": "El Camino FC Salinas",
+   "id": "50054372",
+   "name": "G2016/17 Red"
   },
   {
    "club": "Rangers FC",
    "id": "50025538",
    "name": "GU10-Orange"
+  },
+  {
+   "club": "Sierra United Soccer Club",
+   "id": "50031595",
+   "name": "16/17 Girls"
   },
   {
    "club": "SC Pro Soccer",
@@ -546,14 +546,14 @@
    "name": "WSC G2016/17 Orange"
   },
   {
+   "club": "LAFC So Cal",
+   "id": "50031549",
+   "name": "GU10 White"
+  },
+  {
    "club": "San Diego Sockers Youth",
    "id": "50031556",
    "name": "GU10 Blue - O'Mahoney"
-  },
-  {
-   "club": "MVLA",
-   "id": "50001436",
-   "name": "16/17G Arsenal White"
   },
   {
    "club": "Mustang Soccer",
@@ -566,14 +566,14 @@
    "name": "Bakersfield GU10 Ross"
   },
   {
-   "club": "Butte United Soccer Club",
-   "id": "50001412",
-   "name": "2016/17G Black"
+   "club": "Rebels Soccer Club",
+   "id": "50031563",
+   "name": "GU10 Academy"
   },
   {
-   "club": "LAFC So Cal",
-   "id": "50031549",
-   "name": "GU10 White"
+   "club": "MVLA",
+   "id": "50001436",
+   "name": "16/17G Arsenal White"
   },
   {
    "club": "Land Park Soccer",
@@ -581,9 +581,9 @@
    "name": "Killer Rabbits 2016/2017 - Girls"
   },
   {
-   "club": "Arden Park Soccer Club",
-   "id": "50001457",
-   "name": "U10G Maroon"
+   "club": "Butte United Soccer Club",
+   "id": "50001412",
+   "name": "2016/17G Black"
   },
   {
    "club": "FRAM SC",
@@ -591,9 +591,19 @@
    "name": "GU10 Pre Academy"
   },
   {
+   "club": "Arden Park Soccer Club",
+   "id": "50001457",
+   "name": "U10G Maroon"
+  },
+  {
    "club": "Culver City Football Club",
    "id": "40003923",
    "name": "CCFC GU10"
+  },
+  {
+   "club": "Pateadores Soccer Club",
+   "id": "50059451",
+   "name": "NB GU10"
   },
   {
    "club": "Valley Youth Soccer League",
@@ -601,9 +611,9 @@
    "name": "Saroyan Shooting Stars U10G"
   },
   {
-   "club": "Pateadores Soccer Club",
-   "id": "50059451",
-   "name": "NB GU10"
+   "club": "Santa Barbara Soccer Club",
+   "id": "50057391",
+   "name": "GU10 Blue - Medina"
   },
   {
    "club": "Modesto Youth Soccer Association, INC",
@@ -621,14 +631,14 @@
    "name": "Empire SC GU10"
   },
   {
-   "club": "Rebels Soccer Club",
-   "id": "50031563",
-   "name": "GU10 Academy"
-  },
-  {
    "club": "Land Park Soccer",
    "id": "50031627",
    "name": "Rainbow Lightning 2016/2017 - Girls"
+  },
+  {
+   "club": "AYSO Area 11K",
+   "id": "50031664",
+   "name": "U10G AYSO 56 Breakers"
   },
   {
    "club": "Ajax United",
@@ -641,9 +651,9 @@
    "name": "U10G Academy I"
   },
   {
-   "club": "AYSO Area 11K",
-   "id": "50031664",
-   "name": "U10G AYSO 56 Breakers"
+   "club": "FC Balboa",
+   "id": "50062566",
+   "name": "FC Balboa FCB GU10 Blue"
   },
   {
    "club": "Apple Valley SC Storm",
@@ -691,14 +701,14 @@
    "name": "Long Beach GU10 Hernandez"
   },
   {
+   "club": "Claremont Stars Soccer Club",
+   "id": "50025548",
+   "name": "GU10 Almandinger"
+  },
+  {
    "club": "Loomis Youth Soccer Club",
    "id": "50001330",
    "name": "Loomis SC U10G - Gold"
-  },
-  {
-   "club": "Placer United Soccer Club",
-   "id": "50001373",
-   "name": "16/17G Black"
   },
   {
    "club": "Slammers FC Newport Mesa",
@@ -706,14 +716,24 @@
    "name": "GU10 JL I"
   },
   {
+   "club": "Strikers FC Orange",
+   "id": "50031512",
+   "name": "GU10-DL"
+  },
+  {
    "club": "Davis Legacy Soccer Club",
    "id": "50031634",
    "name": "Davis Legacy U10G Lightning"
   },
   {
-   "club": "Strikers FC Orange",
-   "id": "50031512",
-   "name": "GU10-DL"
+   "club": "Placer United Soccer Club",
+   "id": "50001373",
+   "name": "16/17G Black"
+  },
+  {
+   "club": "North Marin United",
+   "id": "50001328",
+   "name": "16 Girls Green"
   },
   {
    "club": "Allstars SC",
@@ -726,44 +746,9 @@
    "name": "16/17 Girls Maroon"
   },
   {
-   "club": "North Marin United",
-   "id": "50001328",
-   "name": "16 Girls Green"
-  },
-  {
-   "club": "Claremont Stars Soccer Club",
-   "id": "50025548",
-   "name": "GU10 Almandinger"
-  },
-  {
-   "club": "Santa Barbara Soccer Club",
-   "id": "50057391",
-   "name": "GU10 Blue - Medina"
-  },
-  {
    "club": "Walnut Creek Surf Soccer Club",
    "id": "50001342",
    "name": "Walnut Creek Surf G2016/17 Black"
-  },
-  {
-   "club": "Benicia Soccer",
-   "id": "50001413",
-   "name": "BAFC 16/17 Girls Black"
-  },
-  {
-   "club": "Prestige FC",
-   "id": "50031577",
-   "name": "GU10 Academy"
-  },
-  {
-   "club": "Rebels Soccer Club",
-   "id": "50056932",
-   "name": "GU10 Premier Gigante"
-  },
-  {
-   "club": "MVLA",
-   "id": "50001437",
-   "name": "16/17G Arsenal Green"
   },
   {
    "club": "San Diego FORCE FC",
@@ -771,9 +756,14 @@
    "name": "GU10 Premier"
   },
   {
-   "club": "San Juan South Soccer Club",
-   "id": "50001401",
-   "name": "San Juan South SC 2017 Girls Elite"
+   "club": "Prestige FC",
+   "id": "50031577",
+   "name": "GU10 Academy"
+  },
+  {
+   "club": "Benicia Soccer",
+   "id": "50001413",
+   "name": "BAFC 16/17 Girls Black"
   },
   {
    "club": "Legends FC - Del Mar",
@@ -781,14 +771,14 @@
    "name": "GU10 Gold"
   },
   {
+   "club": "MVLA",
+   "id": "50001437",
+   "name": "16/17G Arsenal Green"
+  },
+  {
    "club": "Beach Futbol Club",
    "id": "50025512",
    "name": "GU10 SB JT. Ortega"
-  },
-  {
-   "club": "Eastshore Alliance FC",
-   "id": "50031596",
-   "name": "U10G Navy"
   },
   {
    "club": "Steel United California",
@@ -796,9 +786,24 @@
    "name": "GU10 BK Elite"
   },
   {
+   "club": "Rebels Soccer Club",
+   "id": "50056932",
+   "name": "GU10 Premier Gigante"
+  },
+  {
+   "club": "Eastshore Alliance FC",
+   "id": "50031596",
+   "name": "U10G Navy"
+  },
+  {
    "club": "Folsom Lake Surf",
    "id": "50001468",
    "name": "G2016/17 Academy II"
+  },
+  {
+   "club": "San Juan South Soccer Club",
+   "id": "50001401",
+   "name": "San Juan South SC 2017 Girls Elite"
   },
   {
    "club": "CC Dynasty FC",
@@ -806,24 +811,24 @@
    "name": "CC Dynasty FC GU10 Black"
   },
   {
-   "club": "South Valley United Soccer Club",
-   "id": "50001441",
-   "name": "SVU G2016/17 Black"
-  },
-  {
-   "club": "FC Premier Elite",
-   "id": "50031575",
-   "name": "GU10"
-  },
-  {
    "club": "Corte Madera Football Club",
    "id": "50001388",
    "name": "2016/17 Girls Red"
   },
   {
+   "club": "South Valley United Soccer Club",
+   "id": "50001441",
+   "name": "SVU G2016/17 Black"
+  },
+  {
    "club": "Prospector Soccer Club",
    "id": "40069309",
    "name": "U10G PSC Wave"
+  },
+  {
+   "club": "FC Premier Elite",
+   "id": "50031575",
+   "name": "GU10"
   },
   {
    "club": "Mustang Soccer",
@@ -841,14 +846,19 @@
    "name": "GU10 White"
   },
   {
+   "club": "San Diego Surf Soccer Club",
+   "id": "50023416",
+   "name": "Surf Del Mar GU10 - Jay"
+  },
+  {
    "club": "Bay Area Surf",
    "id": "50024740",
    "name": "U10G Academy Black"
   },
   {
-   "club": "San Diego Surf Soccer Club",
-   "id": "50023416",
-   "name": "Surf Del Mar GU10 - Jay"
+   "club": "FC Balboa",
+   "id": "50031548",
+   "name": "FCB GU10 Blue"
   },
   {
    "club": "Lamorinda SC",
@@ -856,19 +866,14 @@
    "name": "Lamorinda United U10G Pre-GA"
   },
   {
-   "club": "City SC Southwest",
-   "id": "50023415",
-   "name": "GU10 MUR WHITE"
-  },
-  {
    "club": "Burlingame Soccer Club",
    "id": "50025556",
    "name": "2016/17G Blue"
   },
   {
-   "club": "Albion SC Central Valley",
-   "id": "50001409",
-   "name": "ALBION SC Central Valley GU10 Academy"
+   "club": "City SC Southwest",
+   "id": "50023415",
+   "name": "GU10 MUR WHITE"
   },
   {
    "club": "Modesto Youth Soccer Association, INC",
@@ -876,9 +881,19 @@
    "name": "458 GREEN"
   },
   {
+   "club": "Albion SC Central Valley",
+   "id": "50001409",
+   "name": "ALBION SC Central Valley GU10 Academy"
+  },
+  {
    "club": "Solano Surf",
    "id": "50001446",
    "name": "U10G Blue / 16/17G Blue"
+  },
+  {
+   "club": "Oaks FC",
+   "id": "50031554",
+   "name": "GU10 Blue"
   },
   {
    "club": "El Dorado Hills Soccer Club",
@@ -891,19 +906,19 @@
    "name": "Elite I G2016/17"
   },
   {
-   "club": "Empire Surf",
-   "id": "50025546",
-   "name": "GU10 Academy-2 North"
-  },
-  {
    "club": "Walnut Creek Surf Soccer Club",
    "id": "50001355",
    "name": "Fall Select U10G - Lattanzi"
   },
   {
-   "club": "Oaks FC",
-   "id": "50031554",
-   "name": "GU10 Blue"
+   "club": "Empire Surf",
+   "id": "50025546",
+   "name": "GU10 Academy-2 North"
+  },
+  {
+   "club": "Beach Futbol Club",
+   "id": "50025513",
+   "name": "GU10 LB Gonzalez"
   },
   {
    "club": "Sacramento United",
@@ -916,19 +931,19 @@
    "name": "Sheriffs FC 2017/16G Yellow"
   },
   {
-   "club": "Beach Futbol Club",
-   "id": "50025513",
-   "name": "GU10 LB Gonzalez"
-  },
-  {
    "club": "SDSC Surf",
    "id": "50025525",
    "name": "GU10 White"
   },
   {
-   "club": "FC Balboa",
-   "id": "50031548",
-   "name": "FCB GU10 Blue"
+   "club": "Vista Storm Soccer Club",
+   "id": "50025554",
+   "name": "Vista Storm SC GU10 Elite"
+  },
+  {
+   "club": "Sporting San Diego",
+   "id": "40002968",
+   "name": "GU10 White"
   },
   {
    "club": "FRAM SC",
@@ -946,14 +961,9 @@
    "name": "GU10 Blue"
   },
   {
-   "club": "Downey United Football Club",
-   "id": "50031546",
-   "name": "GU10 Blue"
-  },
-  {
-   "club": "North Coast Futbol Club",
-   "id": "50001370",
-   "name": "North Coast FC 16-17G Blue"
+   "club": "One Ivy FC",
+   "id": "50059454",
+   "name": "GU10 Pink"
   },
   {
    "club": "Dnamo FC",
@@ -961,9 +971,24 @@
    "name": "U10G Paris"
   },
   {
+   "club": "North Coast Futbol Club",
+   "id": "50001370",
+   "name": "North Coast FC 16-17G Blue"
+  },
+  {
    "club": "Greenhaven Soccer Club",
    "id": "50031635",
    "name": "26 GH Shooting Stars"
+  },
+  {
+   "club": "SF United FC",
+   "id": "50001369",
+   "name": "SF United FC Pre-ECNL RL G2016/17"
+  },
+  {
+   "club": "Downey United Football Club",
+   "id": "50031546",
+   "name": "GU10 Blue"
   },
   {
    "club": "1974 Newark FC",
@@ -972,18 +997,8 @@
   },
   {
    "club": "Santa Clara Rush",
-   "id": "40028751",
+   "id": "50062909",
    "name": "U10G Lynx Blue"
-  },
-  {
-   "club": "SF United FC",
-   "id": "50001369",
-   "name": "SF United FC Pre-ECNL RL G2016/17"
-  },
-  {
-   "club": "City SC - San Marcos",
-   "id": "50025543",
-   "name": "GU10 Premier Valdez"
   },
   {
    "club": "Sunnyvale Alliance SC",
@@ -991,9 +1006,9 @@
    "name": "Sunnyvale U10G Red 16/17"
   },
   {
-   "club": "Granite Bay FC",
-   "id": "50001331",
-   "name": "U10G Thunder"
+   "club": "Express Soccer",
+   "id": "50020404",
+   "name": "GU10 Premier Couchman"
   },
   {
    "club": "PYSL Blast SC",
@@ -1001,69 +1016,9 @@
    "name": "GU10 Garcia"
   },
   {
-   "club": "Express Soccer",
-   "id": "50020404",
-   "name": "GU10 Premier Couchman"
-  },
-  {
-   "club": "Pateadores Soccer Club",
-   "id": "50031511",
-   "name": "SOC GU10"
-  },
-  {
-   "club": "Legends FC (CA)",
-   "id": "50061218",
-   "name": "AV GU10"
-  },
-  {
-   "club": "Sporting San Diego",
-   "id": "40002968",
-   "name": "GU10 White"
-  },
-  {
-   "club": "Vista Storm Soccer Club",
-   "id": "50025554",
-   "name": "GU10 Elite"
-  },
-  {
-   "club": "San Carlos United Soccer Club",
-   "id": "50001383",
-   "name": "San Carlos United SC 16/17G Blue"
-  },
-  {
-   "club": "Chelsea OC",
-   "id": "50031514",
-   "name": "GU10-KC"
-  },
-  {
-   "club": "Natomas United Youth Soccer",
-   "id": "50031637",
-   "name": "U10/9 Girls - Aftershock"
-  },
-  {
-   "club": "Marin FC",
-   "id": "50001364",
-   "name": "G2016/17Red"
-  },
-  {
-   "club": "Prospector Soccer Club",
-   "id": "40069310",
-   "name": "U10G Firecrackers"
-  },
-  {
-   "club": "Vacaville United Soccer Club",
-   "id": "50001366",
-   "name": "VUSC 16/17 Girls Premier"
-  },
-  {
-   "club": "Tecos Hayward Soccer Club",
-   "id": "50001336",
-   "name": "Tecos Fusion Girls"
-  },
-  {
-   "club": "San Diego FORCE FC",
-   "id": "50031517",
-   "name": "GU10 Academy 1"
+   "club": "Granite Bay FC",
+   "id": "50001331",
+   "name": "U10G Thunder"
   },
   {
    "club": "Oceanside",
@@ -1071,9 +1026,9 @@
    "name": "Breakers GU10 Blue"
   },
   {
-   "club": "Los Gatos United Soccer Club",
-   "id": "50025558",
-   "name": "2017/16G Academy II"
+   "club": "Chelsea OC",
+   "id": "50031514",
+   "name": "GU10-KC"
   },
   {
    "club": "TOTAL FUTBOL ACADEMY (CA)",
@@ -1081,9 +1036,64 @@
    "name": "TFA-VC GU10"
   },
   {
-   "club": "One Ivy FC",
-   "id": "50059454",
-   "name": "GU10 Pink"
+   "club": "Legends FC (CA)",
+   "id": "50061218",
+   "name": "AV GU10"
+  },
+  {
+   "club": "Marin FC",
+   "id": "50001364",
+   "name": "G2016/17Red"
+  },
+  {
+   "club": "Pateadores Soccer Club",
+   "id": "50031511",
+   "name": "SOC GU10"
+  },
+  {
+   "club": "San Carlos United Soccer Club",
+   "id": "50001383",
+   "name": "San Carlos United SC 16/17G Blue"
+  },
+  {
+   "club": "San Diego FORCE FC",
+   "id": "50031517",
+   "name": "GU10 Academy 1"
+  },
+  {
+   "club": "Natomas United Youth Soccer",
+   "id": "50031637",
+   "name": "U10/9 Girls - Aftershock"
+  },
+  {
+   "club": "Prospector Soccer Club",
+   "id": "40069310",
+   "name": "U10G Firecrackers"
+  },
+  {
+   "club": "Tecos Hayward Soccer Club",
+   "id": "50001336",
+   "name": "Tecos Fusion Girls"
+  },
+  {
+   "club": "Vacaville United Soccer Club",
+   "id": "50001366",
+   "name": "VUSC 16/17 Girls Premier"
+  },
+  {
+   "club": "City SC - San Marcos",
+   "id": "50025543",
+   "name": "City SC San Marcos GU10 Premier Valdez"
+  },
+  {
+   "club": "Rebels SD",
+   "id": "50062568",
+   "name": "Rebels SD GU10 Premier Gigante"
+  },
+  {
+   "club": "Los Gatos United Soccer Club",
+   "id": "50025558",
+   "name": "2017/16G Academy II"
   },
   {
    "club": "El Dorado Hills Soccer Club",
@@ -1101,14 +1111,14 @@
    "name": "GU10 Pre-Academy"
   },
   {
-   "club": "El Camino FC Salinas",
-   "id": "50001350",
-   "name": "G2016/17 Green"
-  },
-  {
    "club": "Modesto Youth Soccer Association, INC",
    "id": "50024824",
    "name": "457 NAVY"
+  },
+  {
+   "club": "El Camino FC Salinas",
+   "id": "50001350",
+   "name": "G2016/17 Green"
   },
   {
    "club": "Santa Barbara Soccer Club",
@@ -1116,54 +1126,9 @@
    "name": "GU10 White - Hadgu"
   },
   {
-   "club": "Bay Area Surf",
-   "id": "50001495",
-   "name": "U10G Academy White"
-  },
-  {
-   "club": "LA Surf Soccer Club",
-   "id": "50031507",
-   "name": "ARC GU10 - SOCAL"
-  },
-  {
-   "club": "Prospector Soccer Club",
-   "id": "40069297",
-   "name": "U10G Blue Stars"
-  },
-  {
-   "club": "Slammers FC Newport Mesa",
-   "id": "50031493",
-   "name": "GU10 JL II"
-  },
-  {
    "club": "Burlingame Soccer Club",
    "id": "50059456",
    "name": "2016/17G Yellow"
-  },
-  {
-   "club": "Eagles SC",
-   "id": "50023414",
-   "name": "GU10-WHITE"
-  },
-  {
-   "club": "Girls Unite",
-   "id": "50001337",
-   "name": "U10 Girls Unite Epic Black"
-  },
-  {
-   "club": "Sierra Gold Soccer Club",
-   "id": "50050098",
-   "name": "SGSC Striking Gold"
-  },
-  {
-   "club": "Santa Rosa Empire Soccer Club",
-   "id": "50001353",
-   "name": "2016/17G Chaos"
-  },
-  {
-   "club": "Rebels Soccer Club",
-   "id": "50031578",
-   "name": "GU10 Carlsbad"
   },
   {
    "club": "Ventura Surf Soccer Club",
@@ -1171,19 +1136,59 @@
    "name": "GU10 TO"
   },
   {
+   "club": "LA Surf Soccer Club",
+   "id": "50031507",
+   "name": "ARC GU10 - SOCAL"
+  },
+  {
+   "club": "Bay Area Surf",
+   "id": "50001495",
+   "name": "U10G Academy White"
+  },
+  {
+   "club": "Slammers FC Newport Mesa",
+   "id": "50031493",
+   "name": "GU10 JL II"
+  },
+  {
+   "club": "Girls Unite",
+   "id": "50001337",
+   "name": "U10 Girls Unite Epic Black"
+  },
+  {
+   "club": "Prospector Soccer Club",
+   "id": "40069297",
+   "name": "U10G Blue Stars"
+  },
+  {
+   "club": "Sierra Gold Soccer Club",
+   "id": "50050098",
+   "name": "SGSC Striking Gold"
+  },
+  {
+   "club": "Rebels Soccer Club",
+   "id": "50031578",
+   "name": "GU10 Carlsbad"
+  },
+  {
+   "club": "Santa Rosa Empire Soccer Club",
+   "id": "50001353",
+   "name": "2016/17G Chaos"
+  },
+  {
    "club": "Placer United Soccer Club",
    "id": "50001374",
    "name": "16/17G White"
   },
   {
-   "club": "ALBION SC Santa Ana",
-   "id": "50031587",
-   "name": "GU10 Academy"
-  },
-  {
    "club": "Strikers FC",
    "id": "50031502",
    "name": "South County GU10-Ganey"
+  },
+  {
+   "club": "Eagles SC",
+   "id": "50023414",
+   "name": "Eagles Gu10 White"
   },
   {
    "club": "Manteca Area Soccer League",
@@ -1206,19 +1211,9 @@
    "name": "16/17G White"
   },
   {
-   "club": "Sonoma County Premier",
-   "id": "50001348",
-   "name": "2017 Girls"
-  },
-  {
-   "club": "Rocklin FC",
-   "id": "50001333",
-   "name": "16/17G Grey"
-  },
-  {
-   "club": "Hollister Tremors",
-   "id": "50001341",
-   "name": "Hollister Tremors 2017G Black"
+   "club": "ALBION SC Santa Ana",
+   "id": "50031587",
+   "name": "GU10 Academy"
   },
   {
    "club": "California Athletic SC",
@@ -1226,9 +1221,39 @@
    "name": "GU10 SCV"
   },
   {
-   "club": "Mill Valley Soccer Club",
-   "id": "50001386",
-   "name": "2016/17 Rockers"
+   "club": "Sonoma County Premier",
+   "id": "50001348",
+   "name": "2017 Girls"
+  },
+  {
+   "club": "SoCal Elite FC",
+   "id": "50031656",
+   "name": "U10G Gold"
+  },
+  {
+   "club": "Rocklin FC",
+   "id": "50001333",
+   "name": "16/17G Grey"
+  },
+  {
+   "club": "Valley Center Hurricanes",
+   "id": "50031495",
+   "name": "Valley Center Hurricanes GU10"
+  },
+  {
+   "club": "Hollister Tremors",
+   "id": "50001341",
+   "name": "Hollister Tremors 2017G Black"
+  },
+  {
+   "club": "Blast",
+   "id": "50062565",
+   "name": "BLAST SC - GU10 Garcia"
+  },
+  {
+   "club": "SDSC Surf",
+   "id": "50025524",
+   "name": "GU10 Orange"
   },
   {
    "club": "Scripps Ranch SC",
@@ -1241,34 +1266,9 @@
    "name": "GU10 GOLD"
   },
   {
-   "club": "SDSC Surf",
-   "id": "50025524",
-   "name": "GU10 Orange"
-  },
-  {
-   "club": "SoCal Elite FC",
-   "id": "50031656",
-   "name": "U10G Gold"
-  },
-  {
-   "club": "Central Coast FC",
-   "id": "50001335",
-   "name": "2016-17Girls Black"
-  },
-  {
-   "club": "Valley Wolves Sc",
-   "id": "50001440",
-   "name": "Wolves 16G"
-  },
-  {
-   "club": "Hollister Tremors",
-   "id": "50001323",
-   "name": "Hollister Tremors 2017G Blue"
-  },
-  {
-   "club": "Almaden FC",
-   "id": "50001315",
-   "name": "U10G Quicksilver Black"
+   "club": "Mill Valley Soccer Club",
+   "id": "50001386",
+   "name": "2016/17 Rockers"
   },
   {
    "club": "City SC Santa Clarita",
@@ -1276,9 +1276,24 @@
    "name": "Premier GU10"
   },
   {
-   "club": "Valley Center Hurricanes",
-   "id": "50031495",
-   "name": "GU10"
+   "club": "Central Coast FC",
+   "id": "50001335",
+   "name": "2016-17Girls Black"
+  },
+  {
+   "club": "Hollister Tremors",
+   "id": "50001323",
+   "name": "Hollister Tremors 2017G Blue"
+  },
+  {
+   "club": "Valley Wolves Sc",
+   "id": "50001440",
+   "name": "Wolves 16G"
+  },
+  {
+   "club": "Almaden FC",
+   "id": "50001315",
+   "name": "U10G Quicksilver Black"
   },
   {
    "club": "CV Futbol Academy",
@@ -1286,14 +1301,19 @@
    "name": "CVFA U10G Black"
   },
   {
+   "club": "Santa Cruz City Soccer Club",
+   "id": "50001327",
+   "name": "JAWS U10 BLUE"
+  },
+  {
    "club": "Prospector Soccer Club",
    "id": "50031590",
    "name": "U10G Eagle Fang"
   },
   {
-   "club": "Santa Cruz City Soccer Club",
-   "id": "50001327",
-   "name": "JAWS U10 BLUE"
+   "club": "Oxnard Wave FC",
+   "id": "50057387",
+   "name": "GU10 Paredes"
   },
   {
    "club": "Modesto Youth Soccer Association, INC",
@@ -1321,24 +1341,19 @@
    "name": "NB GU10 Blue"
   },
   {
-   "club": "Santa Clara Youth Soccer League",
-   "id": "50001313",
-   "name": "SC LIONS 16/17G RED"
-  },
-  {
-   "club": "Santa Clara Sporting",
-   "id": "50001503",
-   "name": "SCSC G2016/17 White"
-  },
-  {
    "club": "California Magic Soccer Club",
    "id": "50001505",
    "name": "Cal Magic 2016 - 17G East"
   },
   {
-   "club": "Oxnard Wave FC",
-   "id": "50057387",
-   "name": "GU10 Paredes"
+   "club": "City SC Carlsbad",
+   "id": "50062573",
+   "name": "City SC Carlsbad, GU10, Giurriatti"
+  },
+  {
+   "club": "Santa Clara Youth Soccer League",
+   "id": "50001313",
+   "name": "SC LIONS 16/17G RED"
   },
   {
    "club": "Valley Youth Soccer League",
@@ -1346,14 +1361,9 @@
    "name": "HB FC Elite U10G"
   },
   {
-   "club": "Vaqueros FC",
-   "id": "40002862",
-   "name": "GU10 Premier"
-  },
-  {
-   "club": "California Football Academy",
-   "id": "50025501",
-   "name": "CFA OC SC GU10 Miguel"
+   "club": "Santa Clara Sporting",
+   "id": "50001503",
+   "name": "SCSC G2016/17 White"
   },
   {
    "club": "River Park Soccer Club",
@@ -1361,49 +1371,14 @@
    "name": "Mighty Mermaids"
   },
   {
-   "club": "East Sacramento Youth Soccer Club",
-   "id": "50031647",
-   "name": "East Sac U10 G Nutella Badgers"
+   "club": "La Jolla Impact",
+   "id": "50062560",
+   "name": "La Jolla Impact GU10 Blue Segars"
   },
   {
-   "club": "North Valley Youth Soccer League",
-   "id": "50001494",
-   "name": "NV/SJ United 2016/17G Strikers"
-  },
-  {
-   "club": "Half Moon Bay Soccer Club",
-   "id": "50061222",
-   "name": "HMBSC 16/17G_Black"
-  },
-  {
-   "club": "Athletic Soccer Club",
-   "id": "50025537",
-   "name": "San Diego GU10"
-  },
-  {
-   "club": "FRAM SC",
-   "id": "50025515",
-   "name": "GU10 Pre Academy 2"
-  },
-  {
-   "club": "JSC Soccer Club",
-   "id": "50001395",
-   "name": "JSC 2016/17G Black"
-  },
-  {
-   "club": "Valley United FC",
-   "id": "50001314",
-   "name": "2016/2017 Girls White"
-  },
-  {
-   "club": "FC Scorpions (CA)",
-   "id": "50031566",
-   "name": "FC Scorpions GU10 Academy"
-  },
-  {
-   "club": "Clovis Crossfire",
-   "id": "50001453",
-   "name": "U10G Blue"
+   "club": "California Football Academy",
+   "id": "50025501",
+   "name": "CFA OC SC GU10 Miguel"
   },
   {
    "club": "Boca Orange County",
@@ -1411,9 +1386,39 @@
    "name": "GU10Pre-DPL"
   },
   {
-   "club": "Land Park Soccer",
-   "id": "50031642",
-   "name": "Howling Wolves 2016/2017 - Girls"
+   "club": "East Sacramento Youth Soccer Club",
+   "id": "50031647",
+   "name": "East Sac U10 G Nutella Badgers"
+  },
+  {
+   "club": "Half Moon Bay Soccer Club",
+   "id": "50061222",
+   "name": "HMBSC 16/17G_Black"
+  },
+  {
+   "club": "North Valley Youth Soccer League",
+   "id": "50001494",
+   "name": "NV/SJ United 2016/17G Strikers"
+  },
+  {
+   "club": "FRAM SC",
+   "id": "50025515",
+   "name": "GU10 Pre Academy 2"
+  },
+  {
+   "club": "Valley United FC",
+   "id": "50001314",
+   "name": "2016/2017 Girls White"
+  },
+  {
+   "club": "JSC Soccer Club",
+   "id": "50001395",
+   "name": "JSC 2016/17G Black"
+  },
+  {
+   "club": "FC Scorpions (CA)",
+   "id": "50031566",
+   "name": "FC Scorpions GU10 Academy"
   },
   {
    "club": "California Football Academy",
@@ -1421,9 +1426,24 @@
    "name": "CFA OC SC GU10 Corsey"
   },
   {
+   "club": "Land Park Soccer",
+   "id": "50031642",
+   "name": "Howling Wolves 2016/2017 - Girls"
+  },
+  {
+   "club": "Clovis Crossfire",
+   "id": "50001453",
+   "name": "Clovis Crossfire U10G Blue"
+  },
+  {
    "club": "San Ramon FC",
    "id": "50001378",
    "name": "San Ramon FC U10G Navy"
+  },
+  {
+   "club": "Athletic Soccer Club",
+   "id": "50025537",
+   "name": "San Diego GU10"
   },
   {
    "club": "Palo Cedro Youth Soccer Organization",
@@ -1431,14 +1451,14 @@
    "name": "DRAGONFLIES Fall 2026"
   },
   {
-   "club": "Albion SC San Diego",
-   "id": "40002180",
-   "name": "GU10 Academy I"
-  },
-  {
    "club": "Rangers FC",
    "id": "50025545",
    "name": "South GU10 Blue (Warman/Corpus)"
+  },
+  {
+   "club": "Vaqueros FC",
+   "id": "50062559",
+   "name": "Vaqueros GU10 Premier"
   },
   {
    "club": "Stanford Strikers FC",
@@ -1476,24 +1496,14 @@
    "name": "SFEA 2016/17G Orange"
   },
   {
-   "club": "Prospector Soccer Club",
-   "id": "40069308",
-   "name": "U10G Thorns"
-  },
-  {
    "club": "CV Futbol Academy",
    "id": "50031617",
    "name": "CVFA U10G White"
   },
   {
-   "club": "West Hills United FC",
-   "id": "50001431",
-   "name": "G2016/17 Gold"
-  },
-  {
-   "club": "Alameda Soccer Club",
-   "id": "50001462",
-   "name": "Islanders 2016/17 Girls Red"
+   "club": "Prospector Soccer Club",
+   "id": "40069308",
+   "name": "U10G Thorns"
   },
   {
    "club": "CDA Slammers",
@@ -1501,14 +1511,24 @@
    "name": "Long Beach GU10 Luna"
   },
   {
+   "club": "West Hills United FC",
+   "id": "50001431",
+   "name": "G2016/17 Gold"
+  },
+  {
+   "club": "Albion SC San Diego",
+   "id": "40002180",
+   "name": "GU10 Academy I"
+  },
+  {
+   "club": "Alameda Soccer Club",
+   "id": "50001462",
+   "name": "Islanders 2016/17 Girls Red"
+  },
+  {
    "club": "Davis Legacy Soccer Club",
    "id": "50001394",
    "name": "Davis Legacy G2016/17 White"
-  },
-  {
-   "club": "Athletic Soccer Club",
-   "id": "50031558",
-   "name": "Menifee GU10"
   },
   {
    "club": "Athletic SC Bay Area",
@@ -1521,9 +1541,9 @@
    "name": "JSC 2016/17G White"
   },
   {
-   "club": "La Jolla Impact",
-   "id": "40002977",
-   "name": "GU10 Blue Segars"
+   "club": "Ebbetts Pass FC",
+   "id": "40029003",
+   "name": "Ebbetts Pass FC 2016/2017G"
   },
   {
    "club": "El Dorado Hills Soccer Club",
@@ -1531,24 +1551,14 @@
    "name": "ED U10G5 Dragonflies"
   },
   {
-   "club": "Ebbetts Pass FC",
-   "id": "40029003",
-   "name": "Ebbetts Pass FC 2016/2017G"
-  },
-  {
-   "club": "Legends FC Desert Cities",
-   "id": "50031551",
-   "name": "GU10"
+   "club": "Athletic Soccer Club",
+   "id": "50031558",
+   "name": "Menifee GU10"
   },
   {
    "club": "Slammers FC",
    "id": "50025533",
    "name": "GU10 KM"
-  },
-  {
-   "club": "Castro Valley Soccer Club",
-   "id": "50001398",
-   "name": "16/17G Yellow"
   },
   {
    "club": "Almaden FC",
@@ -1561,9 +1571,19 @@
    "name": "SGSC The Wildflowers"
   },
   {
+   "club": "Legends FC Desert Cities",
+   "id": "50031551",
+   "name": "GU10"
+  },
+  {
    "club": "Fair Oaks SC",
    "id": "40113480",
    "name": "FOSC U10g Hot Shots"
+  },
+  {
+   "club": "Castro Valley Soccer Club",
+   "id": "50001398",
+   "name": "16/17G Yellow"
   },
   {
    "club": "El Dorado Hills Soccer Club",
@@ -1571,44 +1591,14 @@
    "name": "ED U10G7 Red Hawks"
   },
   {
-   "club": "California Magic Soccer Club",
-   "id": "50001506",
-   "name": "Cal Magic 2016 - 17G West"
-  },
-  {
-   "club": "Pateadores Soccer Club",
-   "id": "50001299",
-   "name": "PreECNL GU10"
-  },
-  {
-   "club": "FC Balboa",
-   "id": "50031547",
-   "name": "FCB GU10 Gold"
-  },
-  {
-   "club": "City SC East County",
-   "id": "40002909",
-   "name": "GU10 Academy TS"
-  },
-  {
    "club": "Express Soccer",
    "id": "50025503",
    "name": "GU10 Select Turner"
   },
   {
-   "club": "North Valley Youth Soccer League",
-   "id": "50031610",
-   "name": "NV/SJ United 2016/17G Black"
-  },
-  {
-   "club": "ELI7E FC",
-   "id": "50031583",
-   "name": "LEGACY GU10- Valencia"
-  },
-  {
-   "club": "Greenhaven Soccer Club",
-   "id": "50031646",
-   "name": "26 GH Gold Rush"
+   "club": "California Magic Soccer Club",
+   "id": "50001506",
+   "name": "Cal Magic 2016 - 17G West"
   },
   {
    "club": "Vista Storm Soccer Club",
@@ -1616,9 +1606,44 @@
    "name": "GU10 Black"
   },
   {
+   "club": "FC Balboa",
+   "id": "50031547",
+   "name": "FCB GU10 Gold"
+  },
+  {
+   "club": "Pateadores Soccer Club",
+   "id": "50001299",
+   "name": "PreECNL GU10"
+  },
+  {
+   "club": "City SC East County",
+   "id": "40002909",
+   "name": "GU10 Academy TS"
+  },
+  {
+   "club": "North Valley Youth Soccer League",
+   "id": "50031610",
+   "name": "NV/SJ United 2016/17G Black"
+  },
+  {
+   "club": "Greenhaven Soccer Club",
+   "id": "50031646",
+   "name": "26 GH Gold Rush"
+  },
+  {
+   "club": "LB United",
+   "id": "50059460",
+   "name": "LB United 2017"
+  },
+  {
    "club": "Albion SC Riverside",
    "id": "50059453",
    "name": "GU10 Academy"
+  },
+  {
+   "club": "1974 Newark FC",
+   "id": "50001405",
+   "name": "16/17G WHITE"
   },
   {
    "club": "Modesto Youth Soccer Association, INC",
@@ -1626,14 +1651,9 @@
    "name": "454 FUCHSIA"
   },
   {
-   "club": "Elk Grove Surf",
-   "id": "50001391",
-   "name": "Elk Grove Surf U10G Gold"
-  },
-  {
-   "club": "Los Gatos United Soccer Club",
-   "id": "50001322",
-   "name": "2017/16G Academy III"
+   "club": "Steel United California",
+   "id": "50025535",
+   "name": "GU10 CV Elite"
   },
   {
    "club": "LF Lightning",
@@ -1641,14 +1661,19 @@
    "name": "LF Lightning U10G"
   },
   {
+   "club": "Los Gatos United Soccer Club",
+   "id": "50001322",
+   "name": "2017/16G Academy III"
+  },
+  {
+   "club": "Elk Grove Surf",
+   "id": "50001391",
+   "name": "Elk Grove Surf U10G Gold"
+  },
+  {
    "club": "Modesto Youth Soccer Association, INC",
    "id": "50024828",
    "name": "450 GREEN"
-  },
-  {
-   "club": "1974 Newark FC",
-   "id": "50001405",
-   "name": "16/17G WHITE"
   },
   {
    "club": "Belmont United",
@@ -1661,14 +1686,24 @@
    "name": "Mermaids"
   },
   {
+   "club": "Scripps Ranch SC",
+   "id": "50062567",
+   "name": "Scripps Ranch SC GU10 Matthew"
+  },
+  {
+   "club": "ELI7E FC",
+   "id": "50031583",
+   "name": "LEGACY GU10- Valencia"
+  },
+  {
    "club": "Sierra Gold Soccer Club",
    "id": "50050097",
    "name": "SGSC Reckless Puppies"
   },
   {
-   "club": "Steel United California",
-   "id": "50025535",
-   "name": "GU10 CV Elite"
+   "club": "Tudela FC Los Angeles",
+   "id": "50031541",
+   "name": "LA GU10 Grey"
   },
   {
    "club": "Rancho Cordova Soccer Club",
@@ -1676,19 +1711,9 @@
    "name": "RC U10G Kickin' Kittens"
   },
   {
-   "club": "Surf San Diego North",
-   "id": "50001305",
-   "name": "GU10 Premier"
-  },
-  {
    "club": "City SC Kings County",
    "id": "50001487",
    "name": "U10G White"
-  },
-  {
-   "club": "Sierra Gold Soccer Club",
-   "id": "50050094",
-   "name": "SGSC Yellow Duckies"
   },
   {
    "club": "Pateadores Soccer Club",
@@ -1696,9 +1721,14 @@
    "name": "HB GU10"
   },
   {
-   "club": "Tudela FC Los Angeles",
-   "id": "50031541",
-   "name": "LA GU10 Grey"
+   "club": "Sierra Gold Soccer Club",
+   "id": "50050094",
+   "name": "SGSC Yellow Duckies"
+  },
+  {
+   "club": "Surf San Diego North",
+   "id": "50001305",
+   "name": "GU10 Premier"
   },
   {
    "club": "San Diego FORCE FC",
@@ -1711,14 +1741,19 @@
    "name": "16/17G Blue"
   },
   {
-   "club": "Pajaro Valley Youth Soccer Club",
-   "id": "50001416",
-   "name": "PV United 16/17G"
-  },
-  {
    "club": "FC Black Diamond",
    "id": "50057389",
    "name": "FC Black Diamond"
+  },
+  {
+   "club": "Crusaders Soccer League",
+   "id": "50031571",
+   "name": "Crusaders U10 Academy Meneses"
+  },
+  {
+   "club": "Pajaro Valley Youth Soccer Club",
+   "id": "50001416",
+   "name": "PV United 16/17G"
   },
   {
    "club": "WESCO United",
@@ -1741,9 +1776,9 @@
    "name": "2017 SENTINELS ACADEMY GIRLS"
   },
   {
-   "club": "Empire Surf",
-   "id": "50031567",
-   "name": "GU10 Academy-1"
+   "club": "Newbury Park Elite FC",
+   "id": "50025552",
+   "name": "GU10 Roos"
   },
   {
    "club": "Land Park Soccer",
@@ -1754,6 +1789,11 @@
    "club": "Crusaders Soccer League",
    "id": "50031573",
    "name": "GU10 Select - Giacalone"
+  },
+  {
+   "club": "Empire Surf",
+   "id": "50031567",
+   "name": "GU10 Academy-1"
   },
   {
    "club": "FLYTE SC IE",
@@ -1771,19 +1811,19 @@
    "name": "TFA AV GU10 NAVY"
   },
   {
-   "club": "Empire Surf",
-   "id": "50031569",
-   "name": "GU10 Academy-1 North"
-  },
-  {
    "club": "City SC Southwest",
    "id": "50031534",
    "name": "GU10 MV GOLD"
   },
   {
-   "club": "Newbury Park Elite FC",
-   "id": "50025552",
-   "name": "GU10 Roos"
+   "club": "FC Golden State",
+   "id": "50031562",
+   "name": "GU10 Force Romero"
+  },
+  {
+   "club": "Empire Surf",
+   "id": "50031569",
+   "name": "GU10 Academy-1 North"
   },
   {
    "club": "Beach Futbol Club",
@@ -1801,14 +1841,14 @@
    "name": "Davis Legacy U10G Rising"
   },
   {
-   "club": "San Diego Sockers Youth",
-   "id": "50031557",
-   "name": "GU10 Navy - Riley"
+   "club": "Spartans stars",
+   "id": "50062300",
+   "name": "Spartans stars"
   },
   {
-   "club": "Elk Grove Soccer",
-   "id": "50001449",
-   "name": "U10G Elk Grove Soccer Elite 2"
+   "club": "OV Toros FC",
+   "id": "50001317",
+   "name": "U10G Black"
   },
   {
    "club": "SoCal Reds FC",
@@ -1821,9 +1861,14 @@
    "name": "MUFC 16/17G"
   },
   {
-   "club": "1974 Newark FC",
-   "id": "50001400",
-   "name": "16/17G BLACK"
+   "club": "Elk Grove Soccer",
+   "id": "50001449",
+   "name": "U10G Elk Grove Soccer Elite 2"
+  },
+  {
+   "club": "SDSC Surf Escondido",
+   "id": "50025518",
+   "name": "GU10 BLUE-ESC"
   },
   {
    "club": "Ripon FC",
@@ -1831,9 +1876,19 @@
    "name": "2016/17G Red"
   },
   {
+   "club": "1974 Newark FC",
+   "id": "50001400",
+   "name": "16/17G BLACK"
+  },
+  {
    "club": "Mt Diablo Mustang Soccer",
    "id": "50001361",
    "name": "MDM 16/17G White"
+  },
+  {
+   "club": "San Diego Sockers Youth",
+   "id": "50031557",
+   "name": "San Diego Sockers Youth GU10 Navy - Riley"
   },
   {
    "club": "Football Club Alliance",
@@ -1846,29 +1901,29 @@
    "name": "GU10 Campbell"
   },
   {
-   "club": "Fair Oaks SC",
-   "id": "50054373",
-   "name": "FOSC U10g Pink Pixies"
-  },
-  {
    "club": "Albion SC Antelope Valley",
    "id": "40000640",
    "name": "GU10 Premier"
   },
   {
-   "club": "OV Toros FC",
-   "id": "50001317",
-   "name": "U10G Black"
+   "club": "Fair Oaks SC",
+   "id": "50054373",
+   "name": "FOSC U10g Pink Pixies"
   },
   {
-   "club": "SDSC Surf Escondido",
-   "id": "50025518",
-   "name": "GU10 BLUE-ESC"
+   "club": "La Mirada FC",
+   "id": "50031489",
+   "name": "GU10"
   },
   {
-   "club": "Crusaders Soccer League",
-   "id": "50031571",
-   "name": "GU10 Academy - Meneses"
+   "club": "San Diego Rush Soccer Club",
+   "id": "40002639",
+   "name": "GU10 Elite Connors"
+  },
+  {
+   "club": "Express Soccer",
+   "id": "50025502",
+   "name": "GU10 Premier Schiefer R"
   },
   {
    "club": "Belmont United",
@@ -1881,14 +1936,9 @@
    "name": "East Sac U10 G Coyotes"
   },
   {
-   "club": "Express Soccer",
-   "id": "50025502",
-   "name": "GU10 Premier Schiefer R"
-  },
-  {
-   "club": "La Mirada FC",
-   "id": "50031489",
-   "name": "GU10"
+   "club": "Valley Surf | America",
+   "id": "50001507",
+   "name": "Valley Surf G2016/17 Gold"
   },
   {
    "club": "Almaden FC",
@@ -1899,11 +1949,6 @@
    "club": "Downey United Football Club",
    "id": "50031545",
    "name": "GU10 White"
-  },
-  {
-   "club": "Crusaders Soccer League",
-   "id": "50031572",
-   "name": "GU10 Elite - Benesch"
   },
   {
    "club": "El Dorado Hills Soccer Club",
@@ -1921,29 +1966,19 @@
    "name": "ED U10G9 Lightning Strikers"
   },
   {
+   "club": "FC Man United",
+   "id": "50031508",
+   "name": "GU10"
+  },
+  {
    "club": "City SC",
    "id": "50025509",
    "name": "Carlsbad GU10 White - Giuratti"
   },
   {
-   "club": "FC Golden State",
-   "id": "50031562",
-   "name": "GU10 Force Romero"
-  },
-  {
    "club": "Red Bluff Youth Soccer League",
    "id": "40072041",
    "name": "Xtreme Fall '26"
-  },
-  {
-   "club": "Visalia Surf Soccer Club",
-   "id": "50031620",
-   "name": "Visalia Surf U10 Girls"
-  },
-  {
-   "club": "Valley Surf | America",
-   "id": "50001507",
-   "name": "Valley Surf G2016/17 Gold"
   },
   {
    "club": "City SC",
@@ -1956,9 +1991,9 @@
    "name": "U10G White"
   },
   {
-   "club": "San Diego Rush Soccer Club",
-   "id": "40002638",
-   "name": "GU10 Academy-Foster"
+   "club": "Visalia Surf Soccer Club",
+   "id": "50031620",
+   "name": "Visalia Surf U10 Girls"
   },
   {
    "club": "California Odyssey Soccer Club",
@@ -1971,29 +2006,14 @@
    "name": "GU10 Pink"
   },
   {
+   "club": "Crusaders Soccer League",
+   "id": "50031572",
+   "name": "GU10 Elite - Benesch"
+  },
+  {
    "club": "Atwater Kaos Futbol Club",
    "id": "50001439",
    "name": "2017/16G Blue Silva"
-  },
-  {
-   "club": "Piedmont SC",
-   "id": "50001425",
-   "name": "Highlanders 2016/17 Girls Purple"
-  },
-  {
-   "club": "FC Man United",
-   "id": "50031508",
-   "name": "GU10"
-  },
-  {
-   "club": "San Diego Rush Soccer Club",
-   "id": "40002639",
-   "name": "GU10 Elite Connors"
-  },
-  {
-   "club": "Mt Diablo Mustang Soccer",
-   "id": "50025559",
-   "name": "MDM 16/17G Gray"
   },
   {
    "club": "Coronado FC",
@@ -2001,14 +2021,14 @@
    "name": "GU10 - Friedman"
   },
   {
-   "club": "California Rush Soccer Club",
-   "id": "40003243",
-   "name": "GU10 Cinza - Moreno Valley"
+   "club": "Mt Diablo Mustang Soccer",
+   "id": "50025559",
+   "name": "MDM 16/17G Gray"
   },
   {
-   "club": "Benicia Soccer",
-   "id": "50031602",
-   "name": "BAFC 16/17 Girls Yellow"
+   "club": "Piedmont SC",
+   "id": "50001425",
+   "name": "Highlanders 2016/17 Girls Purple"
   },
   {
    "club": "San Ramon FC",
@@ -2016,9 +2036,24 @@
    "name": "San Ramon FC U10G White"
   },
   {
+   "club": "Burlingame Soccer Club",
+   "id": "50059457",
+   "name": "2016/17G Black"
+  },
+  {
    "club": "PYSL Blast SC",
-   "id": "40001369",
-   "name": "GU10 Nunn"
+   "id": "50062556",
+   "name": "PYSL Blast GU10 Nunn"
+  },
+  {
+   "club": "Benicia Soccer",
+   "id": "50031602",
+   "name": "BAFC 16/17 Girls Yellow"
+  },
+  {
+   "club": "California Rush Soccer Club",
+   "id": "40003243",
+   "name": "GU10 Cinza - Moreno Valley"
   },
   {
    "club": "Central Valley San Jose SC",
@@ -2026,9 +2061,9 @@
    "name": "Lady Venom 16/17G"
   },
   {
-   "club": "Burlingame Soccer Club",
-   "id": "50059457",
-   "name": "2016/17G Black"
+   "club": "La Jolla Impact",
+   "id": "50062574",
+   "name": "La Jolla Impact GU9 Blue Segars"
   },
   {
    "club": "Albion SC San Diego",
@@ -2036,19 +2071,14 @@
    "name": "GU10 Academy II"
   },
   {
-   "club": "Pleasanton Rage",
-   "id": "50001475",
-   "name": "Pleasanton RAGE G2016/17 Premier"
-  },
-  {
    "club": "Modesto Youth Soccer Association, INC",
    "id": "50024833",
    "name": "462 FUCHSIA"
   },
   {
-   "club": "Greenhaven Soccer Club",
-   "id": "50031650",
-   "name": "26 GH Galaxy Rainbow Sharks"
+   "club": "CDA Slammers",
+   "id": "50025523",
+   "name": "NOC GU10 Thomas"
   },
   {
    "club": "Ace Athletics Youth Soccer Academy",
@@ -2056,9 +2086,14 @@
    "name": "AAYSA Jaguars U10 - Girls"
   },
   {
-   "club": "CDA Slammers",
-   "id": "50025523",
-   "name": "NOC GU10 Thomas"
+   "club": "Greenhaven Soccer Club",
+   "id": "50031650",
+   "name": "26 GH Galaxy Rainbow Sharks"
+  },
+  {
+   "club": "San Diego Rush Soccer Club",
+   "id": "40002638",
+   "name": "GU10 Academy-Foster"
   },
   {
    "club": "Central Coast Surf Soccer Club",
@@ -2071,9 +2106,9 @@
    "name": "U10 Girls Unite Storm Black"
   },
   {
-   "club": "Pico F.C.",
-   "id": "50050108",
-   "name": "Pico F.C."
+   "club": "Blast",
+   "id": "50062571",
+   "name": "Blast GU10 Nunn"
   },
   {
    "club": "Dublin United",
@@ -2091,9 +2126,19 @@
    "name": "Wildcats"
   },
   {
+   "club": "Pleasanton Rage",
+   "id": "50001475",
+   "name": "Pleasanton RAGE G2016/17 Premier"
+  },
+  {
    "club": "Hayward Youth Soccer League",
    "id": "50001432",
    "name": "HYSL Premier U10G Rebels"
+  },
+  {
+   "club": "Albion SC San Diego",
+   "id": "50031555",
+   "name": "GU10 Academy"
   },
   {
    "club": "Prospector Soccer Club",
@@ -2111,14 +2156,14 @@
    "name": "G2016/17 Elite"
   },
   {
-   "club": "Peninsula Youth Soccer",
-   "id": "50001349",
-   "name": "Tsunami White"
-  },
-  {
    "club": "LAFC So Cal",
    "id": "50031550",
    "name": "GU10 GRAY"
+  },
+  {
+   "club": "Peninsula Youth Soccer",
+   "id": "50001349",
+   "name": "Tsunami White"
   },
   {
    "club": "Sierra Gold Soccer Club",
@@ -2131,6 +2176,11 @@
    "name": "U10G White"
   },
   {
+   "club": "Livermore Fusion SC",
+   "id": "50001472",
+   "name": "16/17 Girls Gold I"
+  },
+  {
    "club": "Santa Cruz United Football Club",
    "id": "50031608",
    "name": "16/17 Girls Blue"
@@ -2141,24 +2191,14 @@
    "name": "U10G Thunderbolts"
   },
   {
-   "club": "Valley Youth Soccer League",
-   "id": "40115211",
-   "name": "Harvest U10G"
-  },
-  {
    "club": "San Francisco Glens Soccer Club",
    "id": "50001490",
    "name": "SF Glens Academy U10G II"
   },
   {
-   "club": "Albion SC San Diego",
-   "id": "50031555",
-   "name": "GU10 Academy"
-  },
-  {
-   "club": "Modesto Youth Soccer Association, INC",
-   "id": "50024823",
-   "name": "453 BLUE"
+   "club": "Valley Youth Soccer League",
+   "id": "40115211",
+   "name": "Harvest U10G"
   },
   {
    "club": "Land Park Soccer",
@@ -2166,54 +2206,14 @@
    "name": "Ladybugs 2016/2017 - Girls"
   },
   {
+   "club": "Modesto Youth Soccer Association, INC",
+   "id": "50024823",
+   "name": "453 BLUE"
+  },
+  {
    "club": "Sierra Gold Soccer Club",
    "id": "50050095",
    "name": "SGSC Strikers"
-  },
-  {
-   "club": "Albion SC Santa Monica",
-   "id": "50031530",
-   "name": "GU10 Premier"
-  },
-  {
-   "club": "El Dorado Hills Soccer Club",
-   "id": "40084860",
-   "name": "ED U10G8 Tigers"
-  },
-  {
-   "club": "Black Oaks Youth Soccer Club",
-   "id": "50001424",
-   "name": "Pink Thunder - U10G Black"
-  },
-  {
-   "club": "MANTECA FUTBOL CLUB",
-   "id": "50001445",
-   "name": "Manteca Futbol Club U10G Red"
-  },
-  {
-   "club": "Sacramento United",
-   "id": "50001482",
-   "name": "16/17G White"
-  },
-  {
-   "club": "Socal Pride Futbol Club",
-   "id": "50031581",
-   "name": "GU10 Yellow"
-  },
-  {
-   "club": "El Dorado Hills Soccer Club",
-   "id": "50001332",
-   "name": "U10G II"
-  },
-  {
-   "club": "Modesto Youth Soccer Association, INC",
-   "id": "50024830",
-   "name": "456 YELLOW"
-  },
-  {
-   "club": "Palo Alto SC",
-   "id": "40029692",
-   "name": "16/17G White"
   },
   {
    "club": "Simi Valley Soccer Club",
@@ -2221,9 +2221,49 @@
    "name": "GU10"
   },
   {
-   "club": "Livermore Fusion SC",
-   "id": "50001472",
-   "name": "16/17 Girls Gold I"
+   "club": "El Dorado Hills Soccer Club",
+   "id": "40084860",
+   "name": "ED U10G8 Tigers"
+  },
+  {
+   "club": "ALBION SC Santa Monica",
+   "id": "50031530",
+   "name": "ALBION SC Santa Monica GU10 Premier"
+  },
+  {
+   "club": "Black Oaks Youth Soccer Club",
+   "id": "50001424",
+   "name": "Pink Thunder - U10G Black"
+  },
+  {
+   "club": "Socal Pride Futbol Club",
+   "id": "50031581",
+   "name": "GU10 Yellow"
+  },
+  {
+   "club": "Sacramento United",
+   "id": "50001482",
+   "name": "16/17G White"
+  },
+  {
+   "club": "MANTECA FUTBOL CLUB",
+   "id": "50001445",
+   "name": "Manteca Futbol Club U10G Red"
+  },
+  {
+   "club": "Palo Alto SC",
+   "id": "40029692",
+   "name": "16/17G White"
+  },
+  {
+   "club": "Modesto Youth Soccer Association, INC",
+   "id": "50024830",
+   "name": "456 YELLOW"
+  },
+  {
+   "club": "Legends FC - San Diego",
+   "id": "50020405",
+   "name": "Legends FC - San Diego - GU10 Academy II"
   },
   {
    "club": "Central Valley San Jose SC",
@@ -2241,24 +2281,24 @@
    "name": "2016/2017 Girls Hammerheads"
   },
   {
+   "club": "Pico F.C.",
+   "id": "50050108",
+   "name": "Pico F.C."
+  },
+  {
    "club": "East Sacramento Youth Soccer Club",
    "id": "50001497",
    "name": "East Sac 2016/2017 Storm (White)"
   },
   {
-   "club": "Legends FC - San Diego",
-   "id": "50020405",
-   "name": "GU10 Academy II"
+   "club": "Mission Viejo Football Club",
+   "id": "50031491",
+   "name": "GU10 Gold"
   },
   {
    "club": "Long Beach Youth Soccer Org",
    "id": "50031661",
    "name": "LB Storm - G16/17"
-  },
-  {
-   "club": "Mission Viejo Football Club",
-   "id": "50031491",
-   "name": "GU10 Gold"
   },
   {
    "club": "East Sacramento Youth Soccer Club",
@@ -2271,9 +2311,19 @@
    "name": "AYSL PINK PANTHERS"
   },
   {
+   "club": "East Bay Eclipse Soccer Club",
+   "id": "50025562",
+   "name": "16/17 Girls Lunar"
+  },
+  {
    "club": "North Coast Futbol Club",
    "id": "50001379",
    "name": "North Coast FC 16-17G Red"
+  },
+  {
+   "club": "El Dorado Hills Soccer Club",
+   "id": "50001332",
+   "name": "U10G II"
   },
   {
    "club": "Santa Rosa Empire Soccer Club",
@@ -2281,9 +2331,9 @@
    "name": "2016/17G Mustangs"
   },
   {
-   "club": "Butte United Soccer Club",
-   "id": "50031601",
-   "name": "2016/17G Red"
+   "club": "Rangers FC",
+   "id": "50025544",
+   "name": "South GU10 Orange (Warman)"
   },
   {
    "club": "Silicon Valley Alliance",
@@ -2291,29 +2341,19 @@
    "name": "AYSO SVA 2016/17G"
   },
   {
+   "club": "San Diego Sockers Youth",
+   "id": "50025534",
+   "name": "San Diego Sockers Youth GU10 Black - Riley"
+  },
+  {
    "club": "El Dorado Hills Soccer Club",
    "id": "40084849",
    "name": "ED U10G2 Coyotes"
   },
   {
-   "club": "Bay Area Surf",
-   "id": "50001496",
-   "name": "U9G Academy Black"
-  },
-  {
-   "club": "Rangers FC",
-   "id": "50025544",
-   "name": "South GU10 Orange (Warman)"
-  },
-  {
-   "club": "Livermore Fusion SC",
-   "id": "50001473",
-   "name": "16/17 Girls Gold II"
-  },
-  {
-   "club": "South Tahoe FC",
-   "id": "50031619",
-   "name": "South Tahoe FC 16/17 Girls"
+   "club": "Butte United Soccer Club",
+   "id": "50031601",
+   "name": "2016/17G Red"
   },
   {
    "club": "Corte Madera Football Club",
@@ -2321,14 +2361,9 @@
    "name": "2016/17 Girls White1"
   },
   {
-   "club": "Richmond Sol Cobras",
-   "id": "50001414",
-   "name": "RSOLFC U10G Blue CA"
-  },
-  {
-   "club": "Milpitas YSL",
-   "id": "50031593",
-   "name": "FC Milpitas Monsoon 16/17G"
+   "club": "Livermore Fusion SC",
+   "id": "50001473",
+   "name": "16/17 Girls Gold II"
   },
   {
    "club": "Ravenswood Juniors Soccer Club",
@@ -2336,9 +2371,19 @@
    "name": "G-2016/17 Stingrays"
   },
   {
-   "club": "East Bay Eclipse Soccer Club",
-   "id": "50025562",
-   "name": "16/17 Girls Lunar"
+   "club": "South Tahoe FC",
+   "id": "50031619",
+   "name": "South Tahoe FC 16/17 Girls"
+  },
+  {
+   "club": "Richmond Sol Cobras",
+   "id": "50001414",
+   "name": "RSOLFC U10G Blue CA"
+  },
+  {
+   "club": "Bay Area Surf",
+   "id": "50001496",
+   "name": "U9G Academy Black"
   },
   {
    "club": "MVLA",
@@ -2356,14 +2401,19 @@
    "name": "Liddell U10G GOAL GETTERS"
   },
   {
+   "club": "Progressive Soccer Ozzy",
+   "id": "50025527",
+   "name": "GU10 Yellow"
+  },
+  {
+   "club": "Milpitas YSL",
+   "id": "50031593",
+   "name": "FC Milpitas Monsoon 16/17G"
+  },
+  {
    "club": "Prospector Soccer Club",
    "id": "40069343",
    "name": "U10G Cheetah Girls"
-  },
-  {
-   "club": "Roseville Youth Soccer Club",
-   "id": "50001346",
-   "name": "Roseville SC U10G White"
   },
   {
    "club": "Turlock Academica Jrs",
@@ -2371,9 +2421,9 @@
    "name": "Academica Jrs U10G Black"
   },
   {
-   "club": "East Sacramento Youth Soccer Club",
-   "id": "50031645",
-   "name": "East Sac U9 G Unicorns"
+   "club": "Roseville Youth Soccer Club",
+   "id": "50001346",
+   "name": "Roseville SC U10G White"
   },
   {
    "club": "Athletic Soccer Club",
@@ -2381,14 +2431,24 @@
    "name": "Burbank GU10"
   },
   {
-   "club": "East Sacramento Youth Soccer Club",
-   "id": "50031651",
-   "name": "East Sac U9 G Strikers"
-  },
-  {
    "club": "Peninsula Youth Soccer",
    "id": "50031599",
    "name": "Tsunami Red"
+  },
+  {
+   "club": "East Sacramento Youth Soccer Club",
+   "id": "50031645",
+   "name": "East Sac U9 G Unicorns"
+  },
+  {
+   "club": "Boca juniors",
+   "id": "50057390",
+   "name": "Boca juniors"
+  },
+  {
+   "club": "East Sacramento Youth Soccer Club",
+   "id": "50031651",
+   "name": "East Sac U9 G Strikers"
   },
   {
    "club": "CDA Slammers",
@@ -2396,24 +2456,14 @@
    "name": "HB GU10 Ortiz"
   },
   {
-   "club": "Progressive Soccer Ozzy",
-   "id": "50025527",
-   "name": "GU10 Yellow"
+   "club": "San Diego Sockers Youth",
+   "id": "50062557",
+   "name": "San Diego Sockers Youth GU10 Yellow - Pilarski"
   },
   {
    "club": "San Diego Sockers Youth",
-   "id": "40002283",
-   "name": "GU10 White - Dillon"
-  },
-  {
-   "club": "San Diego Sockers Youth",
-   "id": "50025534",
-   "name": "GU10 Black - Riley"
-  },
-  {
-   "club": "Athletic SC Bay Area",
-   "id": "50001324",
-   "name": "16/17 Girls Teal"
+   "id": "50062558",
+   "name": "San Diego Sockers Youth GU10 White - Dillon"
   },
   {
    "club": "LA Surf Soccer Club",
@@ -2421,9 +2471,9 @@
    "name": "HW GU10 Black - SOCAL"
   },
   {
-   "club": "Force",
-   "id": "40031583",
-   "name": "G2016/17 Elite (CA)"
+   "club": "Athletic SC Bay Area",
+   "id": "50001324",
+   "name": "16/17 Girls Teal"
   },
   {
    "club": "Valley United FC",
@@ -2431,9 +2481,19 @@
    "name": "GU10 Pre DPL"
   },
   {
+   "club": "Santa Barbara Soccer Club",
+   "id": "50057388",
+   "name": "Girls U10 White"
+  },
+  {
    "club": "Orangevale SC",
    "id": "40113499",
    "name": "Honey Badgers"
+  },
+  {
+   "club": "Force",
+   "id": "40031583",
+   "name": "G2016/17 Elite (CA)"
   },
   {
    "club": "Pateadores Soccer Club",
@@ -2444,11 +2504,6 @@
    "club": "Corte Madera Football Club",
    "id": "50025560",
    "name": "2016/17 Girls White2"
-  },
-  {
-   "club": "Santa Barbara Soccer Club",
-   "id": "50057388",
-   "name": "Girls U10 White"
   },
   {
    "club": "Beach Futbol Club",
@@ -2476,14 +2531,19 @@
    "name": "26 GH The Fawns"
   },
   {
+   "club": "Rancho Cordova Soccer Club",
+   "id": "40113547",
+   "name": "RC U10G Monarchs"
+  },
+  {
    "club": "Sierra Gold Soccer Club",
    "id": "50050093",
    "name": "SGSC Shooting Stars"
   },
   {
-   "club": "Rancho Cordova Soccer Club",
-   "id": "40113547",
-   "name": "RC U10G Monarchs"
+   "club": "Chelsea OC",
+   "id": "50031515",
+   "name": "GU10-CJ"
   },
   {
    "club": "San Carlos United Soccer Club",
@@ -2491,9 +2551,9 @@
    "name": "San Carlos United SC 16/17G Black"
   },
   {
-   "club": "San Diego Sockers Youth",
-   "id": "40002262",
-   "name": "GU10 Yellow - Pilarski"
+   "club": "Los Angeles SC",
+   "id": "50025541",
+   "name": "GU10 Black"
   },
   {
    "club": "Walnut Creek Surf Soccer Club",
@@ -2511,14 +2571,9 @@
    "name": "GU10 black"
   },
   {
-   "club": "Los Angeles SC",
-   "id": "50025541",
-   "name": "GU10 Black"
-  },
-  {
-   "club": "Chelsea OC",
-   "id": "50031515",
-   "name": "GU10-CJ"
+   "club": "Vista Storm Soccer Club",
+   "id": "50062572",
+   "name": "Vista Storm U10 Black, Van Slyke"
   },
   {
    "club": "Ventura Surf Soccer Club",
@@ -2551,14 +2606,14 @@
    "name": "Lightning Leopards 2016/2017 - Girls"
   },
   {
-   "club": "Legends FC (CA)",
-   "id": "40000855",
-   "name": "SB GU10"
-  },
-  {
    "club": "Elk Grove Soccer",
    "id": "50001450",
    "name": "U10G Elk Grove Soccer Elite 3"
+  },
+  {
+   "club": "Legends FC (CA)",
+   "id": "40000855",
+   "name": "SB GU10"
   },
   {
    "club": "Sunnyvale Alliance SC",
@@ -2566,14 +2621,14 @@
    "name": "Sunnyvale U10G White 16/17"
   },
   {
-   "club": "Legends FC (CA)",
-   "id": "50001300",
-   "name": "GU10 White"
-  },
-  {
    "club": "Clippers FC",
    "id": "50001419",
    "name": "2016/17 Girls Blue"
+  },
+  {
+   "club": "Legends FC (CA)",
+   "id": "50001300",
+   "name": "GU10 White"
   },
   {
    "club": "Natomas Rush FC",
@@ -2586,24 +2641,24 @@
    "name": "2017/16G Academy IV"
   },
   {
+   "club": "City SC - San Marcos",
+   "id": "40002935",
+   "name": "GU10 Gold Jara"
+  },
+  {
    "club": "SF Aftershocks FC",
    "id": "40029697",
    "name": "U10G Black"
   },
   {
-   "club": "Legends FC - Del Mar",
-   "id": "50031535",
-   "name": "GU10 Black"
-  },
-  {
-   "club": "MVLA San Jose",
-   "id": "40030931",
-   "name": "2016/17 Girls Blue"
-  },
-  {
    "club": "Eastshore Alliance FC",
    "id": "50001376",
    "name": "U10G Orange"
+  },
+  {
+   "club": "Legends FC - Del Mar",
+   "id": "50031535",
+   "name": "GU10 Black"
   },
   {
    "club": "One United Academy",
@@ -2616,11 +2671,6 @@
    "name": "2016/2017 Girls Maroon"
   },
   {
-   "club": "City SC - San Marcos",
-   "id": "40002935",
-   "name": "GU10 Gold Jara"
-  },
-  {
    "club": "Greenhaven Soccer Club",
    "id": "50001410",
    "name": "U10G Green"
@@ -2629,6 +2679,11 @@
    "club": "Valley Youth Soccer League",
    "id": "40115223",
    "name": "Teague Fusion U10 G"
+  },
+  {
+   "club": "Santa Cruz United Football Club",
+   "id": "40030061",
+   "name": "16/17 Girls Gray"
   },
   {
    "club": "Diablo Valley Futbol Club",
@@ -2666,19 +2721,9 @@
    "name": "East Valley GU10"
   },
   {
-   "club": "Santa Cruz United Football Club",
-   "id": "40030061",
-   "name": "16/17 Girls Gray"
-  },
-  {
    "club": "Land Park Soccer",
    "id": "50031643",
    "name": "Tigers 2016/2017 - Girls"
-  },
-  {
-   "club": "La Jolla Impact",
-   "id": "40003000",
-   "name": "GU10 White Brown"
   },
   {
    "club": "San Carlos United Soccer Club",
@@ -2686,9 +2731,24 @@
    "name": "San Carlos United SC 16/17G White"
   },
   {
+   "club": "MVLA San Jose",
+   "id": "40030931",
+   "name": "2016/17 Girls Blue"
+  },
+  {
+   "club": "Yuba Elite FC",
+   "id": "50001443",
+   "name": "U10G"
+  },
+  {
    "club": "Sporting California USA",
    "id": "40003651",
    "name": "Corona GU10 Thomas"
+  },
+  {
+   "club": "La Jolla Impact",
+   "id": "40003000",
+   "name": "GU10 White Brown"
   },
   {
    "club": "Delta United of Clarksburg",
@@ -2696,19 +2756,24 @@
    "name": "Clarksburg Girls U10 - Delta Divas"
   },
   {
-   "club": "Gladiators Football Academy",
-   "id": "50031662",
-   "name": "Gladiators FC GU10"
-  },
-  {
    "club": "City SC Chula Vista",
    "id": "40000758",
    "name": "GU10 Rodriguez"
   },
   {
+   "club": "Gladiators Football Academy",
+   "id": "50031662",
+   "name": "Gladiators FC GU10"
+  },
+  {
    "club": "Mt Diablo Mustang Soccer",
    "id": "50001362",
    "name": "MDM 16/17G White II"
+  },
+  {
+   "club": "East Bay Eclipse Soccer Club",
+   "id": "50025563",
+   "name": "16/17 Girls Solar"
   },
   {
    "club": "California Football Academy",
@@ -2721,11 +2786,6 @@
    "name": "Highlanders 2016/17 Girls White"
   },
   {
-   "club": "East Bay Eclipse Soccer Club",
-   "id": "50025563",
-   "name": "16/17 Girls Solar"
-  },
-  {
    "club": "Chula Vista FC",
    "id": "50031580",
    "name": "GU10 Navy"
@@ -2736,9 +2796,9 @@
    "name": "GU10 Academy"
   },
   {
-   "club": "Yuba Elite FC",
-   "id": "50001443",
-   "name": "U10G"
+   "club": "Coronado FC",
+   "id": "50062570",
+   "name": "Coronado FC G10"
   },
   {
    "club": "Anderson Youth Soccer League",
@@ -2746,14 +2806,14 @@
    "name": "AYSL AVALANCHE"
   },
   {
-   "club": "Santa Cruz City Soccer Club",
-   "id": "50001326",
-   "name": "JAWS U10 WHITE"
-  },
-  {
    "club": "LA Surf Soccer Club",
    "id": "50031506",
    "name": "SM GU10 Black - SOCAL"
+  },
+  {
+   "club": "Santa Cruz City Soccer Club",
+   "id": "50001326",
+   "name": "JAWS U10 WHITE"
   },
   {
    "club": "Sonoma Valley United",
@@ -2771,14 +2831,9 @@
    "name": "TRUFC 2035 Girls - U10G"
   },
   {
-   "club": "East Bay United",
-   "id": "50001444",
-   "name": "Bay Oaks 16/17G Premier"
-  },
-  {
-   "club": "Empire Surf",
-   "id": "50025547",
-   "name": "GU10 Academy North"
+   "club": "Ventura Surf Soccer Club",
+   "id": "50025570",
+   "name": "GU10 White"
   },
   {
    "club": "Slammers FC Newport Mesa",
@@ -2786,19 +2841,14 @@
    "name": "GU10 CL"
   },
   {
-   "club": "Ventura Surf Soccer Club",
-   "id": "50025570",
-   "name": "GU10 White"
+   "club": "Empire Surf",
+   "id": "50025547",
+   "name": "GU10 Academy North"
   },
   {
    "club": "Alameda Soccer Club",
    "id": "50001460",
    "name": "Islanders 2016/17 Girls Blue"
-  },
-  {
-   "club": "MV PHOENIX FC",
-   "id": "40088463",
-   "name": "MV PHOENIX FC"
   },
   {
    "club": "FC Premier (CA)",
@@ -2811,24 +2861,19 @@
    "name": "2016/17G White"
   },
   {
+   "club": "East Bay United",
+   "id": "50001444",
+   "name": "Bay Oaks 16/17G Premier"
+  },
+  {
    "club": "Girls Unite",
    "id": "50031591",
    "name": "U10 Girls Unite Synergy White"
   },
   {
-   "club": "La Academia SC",
-   "id": "50001308",
-   "name": "Kicks GU10 Select Sierra"
-  },
-  {
-   "club": "La Academia SC",
-   "id": "40003408",
-   "name": "KICKS GU10 - Adame"
-  },
-  {
-   "club": "San Diego Rush Soccer Club",
-   "id": "40002640",
-   "name": "GU10 Premier Gomez"
+   "club": "MV PHOENIX FC",
+   "id": "40088463",
+   "name": "MV PHOENIX FC"
   },
   {
    "club": "SoCal Reds FC",
@@ -2836,14 +2881,14 @@
    "name": "GU10-WHITE II JM*"
   },
   {
-   "club": "Sporting San Diego",
-   "id": "40002965",
-   "name": "GU10 Green"
+   "club": "La Academia SC",
+   "id": "40003408",
+   "name": "KICKS GU10 - Adame"
   },
   {
-   "club": "Vacaville United Soccer Club",
-   "id": "50001365",
-   "name": "VUSC 16/17 Girls Elite"
+   "club": "La Academia SC",
+   "id": "50001308",
+   "name": "Kicks GU10 Select Sierra"
   },
   {
    "club": "City SC",
@@ -2851,14 +2896,19 @@
    "name": "Carlsbad GU10 White - Feske"
   },
   {
+   "club": "San Diego Rush Soccer Club",
+   "id": "40002640",
+   "name": "GU10 Premier Gomez"
+  },
+  {
+   "club": "Vacaville United Soccer Club",
+   "id": "50001365",
+   "name": "VUSC 16/17 Girls Elite"
+  },
+  {
    "club": "Atletico Santa Rosa",
    "id": "50031606",
    "name": "U10G ASR Centellas"
-  },
-  {
-   "club": "Alliance FC",
-   "id": "40030281",
-   "name": "Wolfpack FC Girls 2017"
   },
   {
    "club": "South Valley United Soccer Club",
@@ -2866,14 +2916,29 @@
    "name": "SVU G2016/17 White"
   },
   {
+   "club": "Alliance FC",
+   "id": "40030281",
+   "name": "Wolfpack FC Girls 2017"
+  },
+  {
    "club": "Capital Valley Futbol Club",
    "id": "50031611",
    "name": "Crossfire 16/17"
   },
   {
+   "club": "Chula Vista FC",
+   "id": "50062569",
+   "name": "Chula Vista FC GU10 Navy, Lizaola"
+  },
+  {
    "club": "Sunnyvale Alliance SC",
    "id": "50031612",
    "name": "Sunnyvale U10G Black 16/17"
+  },
+  {
+   "club": "Sporting San Diego",
+   "id": "40002965",
+   "name": "GU10 Green"
   },
   {
    "club": "Alameda Soccer Club",
@@ -2901,9 +2966,9 @@
    "name": "2017/18 Girls Vieira"
   },
   {
-   "club": "Albany Berkeley Soccer Club",
-   "id": "50059459",
-   "name": "ABSC AV U9G"
+   "club": "Newbury Park Elite FC",
+   "id": "40003683",
+   "name": "GU10 Wrigley"
   },
   {
    "club": "East Sacramento Youth Soccer Club",
@@ -2911,14 +2976,24 @@
    "name": "East Sac 2016/2017 Storm"
   },
   {
-   "club": "Newbury Park Elite FC",
-   "id": "40003683",
-   "name": "GU10 Wrigley"
+   "club": "Albany Berkeley Soccer Club",
+   "id": "50059459",
+   "name": "ABSC AV U9G"
   },
   {
    "club": "JUSA Select Sanchez (",
    "id": "50031665",
    "name": "JUSA Select - Sanchez (2017)"
+  },
+  {
+   "club": "San Mateo County FC",
+   "id": "50001488",
+   "name": "Seals G16/17 Red"
+  },
+  {
+   "club": "Girls Unite",
+   "id": "50031592",
+   "name": "U10 Girls Unite Ignite Coral"
   },
   {
    "club": "Crusaders Soccer League",
@@ -2929,11 +3004,6 @@
    "club": "FRAM SC",
    "id": "50031527",
    "name": "GU10 Elite"
-  },
-  {
-   "club": "Girls Unite",
-   "id": "50031592",
-   "name": "U10 Girls Unite Ignite Coral"
   },
   {
    "club": "Culture FC",
@@ -2951,11 +3021,6 @@
    "name": "Unicorns 2016/2017 - Girls"
   },
   {
-   "club": "San Mateo County FC",
-   "id": "50001488",
-   "name": "Seals G16/17 Red"
-  },
-  {
    "club": "Livermore Fusion SC",
    "id": "50031607",
    "name": "16/17 Girls Evo"
@@ -2966,14 +3031,14 @@
    "name": "Pleasanton RAGE G2016/17 Select II"
   },
   {
-   "club": "WSC Crush",
-   "id": "50031615",
-   "name": "WSC Crush U10 Girls Black"
-  },
-  {
    "club": "Strikers FC Orange",
    "id": "40000744",
    "name": "GU10-RT"
+  },
+  {
+   "club": "WSC Crush",
+   "id": "50031615",
+   "name": "WSC Crush U10 Girls Black"
   },
   {
    "club": "Veritas FC",
@@ -2986,14 +3051,14 @@
    "name": "Lake Forest Lightning - R85-Zarvos"
   },
   {
-   "club": "Belmont United",
-   "id": "50025569",
-   "name": "Current Black 16/17G"
-  },
-  {
    "club": "Rangers FC",
    "id": "40002557",
    "name": "Sig GU10 Roberto"
+  },
+  {
+   "club": "Belmont United",
+   "id": "50025569",
+   "name": "Current Black 16/17G"
   },
   {
    "club": "LA Breakers FC",
@@ -3836,11 +3901,6 @@
    "name": "S1 Alliance Glamours"
   },
   {
-   "club": "LB United",
-   "id": "50059460",
-   "name": "LB United 2017"
-  },
-  {
    "club": "La Academia KICKS FC Purple G",
    "id": "40159720",
    "name": "La Academia KICKS FC Purple GU9"
@@ -3901,11 +3961,6 @@
    "name": "FC California Velocity G2016/17"
   },
   {
-   "club": "Boca juniors",
-   "id": "50057390",
-   "name": "Boca juniors"
-  },
-  {
    "club": "Stockton Youth Soccer Association",
    "id": "50050109",
    "name": "Fall U10 Girls- Regalia"
@@ -3947,8 +4002,8 @@
   },
   {
    "club": "Cardiff Sockers",
-   "id": "40190917",
-   "name": "GU10 - Baker"
+   "id": "50062561",
+   "name": "Cardiff Sockers GU10 - Baker"
   },
   {
    "club": "Cardiff Sockers",
@@ -4151,24 +4206,9 @@
    "name": "Blue 16/17"
   },
   {
-   "club": "Eagles SC",
-   "id": "40215283",
-   "name": "Eagles GU10"
-  },
-  {
-   "club": "Eagles SC",
-   "id": "40215284",
-   "name": "Eagles U10-White"
-  },
-  {
    "club": "CC Dynasty FC",
    "id": "40223011",
    "name": "Dynasty U10"
-  },
-  {
-   "club": "Spartans stars",
-   "id": "40224050",
-   "name": "Spartans stars"
   },
   {
    "club": "AYSO Lightning",
@@ -4184,6 +4224,471 @@
    "club": "MVLA East",
    "id": "40231905",
    "name": "MVLA East 2017/2016G Blue"
+  },
+  {
+   "club": "Oceanside",
+   "id": "40237366",
+   "name": "Breakers GU10 (2016-18) Black"
+  },
+  {
+   "club": "Oceanside",
+   "id": "40237367",
+   "name": "Breakers GU10 (2016-18) Blue"
+  },
+  {
+   "club": "PYSL Blast SC",
+   "id": "40237378",
+   "name": "PYSL All Star GU10 Canady"
+  },
+  {
+   "club": "TVSA Penny",
+   "id": "40237381",
+   "name": "TVSA Penny"
+  },
+  {
+   "club": "PYSL Blast SC",
+   "id": "40237385",
+   "name": "PYSL All Star GU10 Boyle"
+  },
+  {
+   "club": "Vista Storm Soccer Club",
+   "id": "40237393",
+   "name": "VSSC All Stars GU10"
+  },
+  {
+   "club": "Scripps Ranch SC",
+   "id": "40237398",
+   "name": "Scripps Ranch SC All Stars GU9/10 Red Losey"
+  },
+  {
+   "club": "Scripps Ranch SC",
+   "id": "40237399",
+   "name": "Scripps Ranch SC All Stars GU9/10 White Taheri"
+  },
+  {
+   "club": "City SC - San Marcos",
+   "id": "40237404",
+   "name": "All-Stars GU9/U10 Gold"
+  },
+  {
+   "club": "City SC - San Marcos",
+   "id": "40237405",
+   "name": "All-Stars GU9/U10 Silver"
+  },
+  {
+   "club": "Escondido Soccer Club",
+   "id": "40237416",
+   "name": "GU10 ESC - Schmitt"
+  },
+  {
+   "club": "City SC Southwest",
+   "id": "40237427",
+   "name": "City SC SW GU10 - Jeffery"
+  },
+  {
+   "club": "City SC",
+   "id": "40237440",
+   "name": "Carlsbad All-Stars - GU10 Green"
+  },
+  {
+   "club": "City SC",
+   "id": "40237441",
+   "name": "Carlsbad All-Stars - GU10 Purple"
+  },
+  {
+   "club": "City SC",
+   "id": "40237442",
+   "name": "Carlsbad All-Stars - GU10 Red"
+  },
+  {
+   "club": "City SC",
+   "id": "40237443",
+   "name": "Carlsbad All-Stars - GU10 Yellow"
+  },
+  {
+   "club": "SDSC Surf",
+   "id": "40237450",
+   "name": "PQ All Stars GU10 Ho"
+  },
+  {
+   "club": "SDSC Surf",
+   "id": "40237451",
+   "name": "PQ All Stars GU9/U10 Schwitkis"
+  },
+  {
+   "club": "SDSC Surf",
+   "id": "40237455",
+   "name": "RB All Stars GU10 Garcia"
+  },
+  {
+   "club": "SDSC Surf",
+   "id": "40237456",
+   "name": "RB All Stars GU9/U10 Marino"
+  },
+  {
+   "club": "AYSO Region",
+   "id": "40237458",
+   "name": "AYSO Region 295 All Stars"
+  },
+  {
+   "club": "CFA OC",
+   "id": "40238323",
+   "name": "CFA OC GU10 Sanchez"
+  },
+  {
+   "club": "G Black",
+   "id": "40238327",
+   "name": "GU10 Black"
+  },
+  {
+   "club": "ALBION SC",
+   "id": "40238382",
+   "name": "Albion GU10 Academy II"
+  },
+  {
+   "club": "Rebels Carlsbad",
+   "id": "40238383",
+   "name": "Rebels Carlsbad GU10"
+  },
+  {
+   "club": "Rebels SC, Gold",
+   "id": "40238403",
+   "name": "Rebels SC, Gold U10, Sanchez Jr."
+  },
+  {
+   "club": "City SC Carlsbad",
+   "id": "40238430",
+   "name": "City SC Carlsbad GU10 Cordeiro"
+  },
+  {
+   "club": "Capo FC",
+   "id": "40238431",
+   "name": "Capo FC"
+  },
+  {
+   "club": "Empire SC",
+   "id": "40238432",
+   "name": "Empire U10, Cordoba"
+  },
+  {
+   "club": "Express SC",
+   "id": "40238467",
+   "name": "Express GU10 Turner"
+  },
+  {
+   "club": "Albion SC San Diego",
+   "id": "40238472",
+   "name": "Albion SC San Diego, GU10 Academy, Fenton"
+  },
+  {
+   "club": "Breakers",
+   "id": "40238485",
+   "name": "Breakers GU10 blue Ramirez"
+  },
+  {
+   "club": "Mustang SC",
+   "id": "40238498",
+   "name": "Mustang U9 preECNL"
+  },
+  {
+   "club": "MVLA",
+   "id": "40238501",
+   "name": "MVLA 17/18G Lyon Blue"
+  },
+  {
+   "club": "Walnut Creek",
+   "id": "50062562",
+   "name": "Walnut Creek U10G Blue"
+  },
+  {
+   "club": "Mustang SC",
+   "id": "40238503",
+   "name": "Mustang U10 Elite I G2016/17"
+  },
+  {
+   "club": "City SC South Bay, PreAcademy",
+   "id": "40238616",
+   "name": "City SC South Bay, Pre-Academy, GU10, Alkaysi"
+  },
+  {
+   "club": "City SC Southwest",
+   "id": "40238712",
+   "name": "City SC Southwest GU10 Jeffery"
+  },
+  {
+   "club": "Surf Select",
+   "id": "40238743",
+   "name": "Surf Select G2017 White"
+  },
+  {
+   "club": "SD Surf Academy",
+   "id": "40238789",
+   "name": "SD Surf Academy Girls U9 (Darby)"
+  },
+  {
+   "club": "SD Surf Academy",
+   "id": "40238836",
+   "name": "SD Surf Academy Girls U9 (Brookfield)"
+  },
+  {
+   "club": "San Diego Surf Soccer Club",
+   "id": "50062563",
+   "name": "Surf San Diego GU10 Jay Esparza (Team C)"
+  },
+  {
+   "club": "SD Surf Academy Esparza",
+   "id": "50062564",
+   "name": "SD Surf Academy Girls Esparza U10"
+  },
+  {
+   "club": "IRV",
+   "id": "40238889",
+   "name": "IRV GU10"
+  },
+  {
+   "club": "Pateadores PreECNL",
+   "id": "40238997",
+   "name": "Pateadores PreECNL GU10"
+  },
+  {
+   "club": "G Gonzalez",
+   "id": "40239037",
+   "name": "GU10 Gonzalez"
+  },
+  {
+   "club": "Strikers FC",
+   "id": "40239956",
+   "name": "Strikers FC GU10 - DL Lentini"
+  },
+  {
+   "club": "Strikers Fc",
+   "id": "40239957",
+   "name": "Strikers Fc - 0range GU10 BH Herrera"
+  },
+  {
+   "club": "FC Balboa",
+   "id": "40239961",
+   "name": "FC Balboa FCB GU10 Gold"
+  },
+  {
+   "club": "Athletic Soccer Club",
+   "id": "40239979",
+   "name": "Athletic SC, GU10, Church"
+  },
+  {
+   "club": "Pateadores IRV",
+   "id": "40239988",
+   "name": "Pateadores IRV GU10 Blue"
+  },
+  {
+   "club": "Crusaders Soccer League",
+   "id": "40239995",
+   "name": "Crusaders GU10 | Giacalone/Nosiglia"
+  },
+  {
+   "club": "Rebels Soccer Club",
+   "id": "40240012",
+   "name": "Rebels GU10 Academy- Lopez"
+  },
+  {
+   "club": "Crusaders Soccer League",
+   "id": "40240017",
+   "name": "Crusaders SC GU10 Acad., Meneses"
+  },
+  {
+   "club": "G Elite Meneses",
+   "id": "40240018",
+   "name": "GU10 Elite Meneses"
+  },
+  {
+   "club": "Rebels Carlsbad",
+   "id": "40240024",
+   "name": "Rebels Carlsbad, GU10, Cobi"
+  },
+  {
+   "club": "Legends San Diego academy",
+   "id": "40240037",
+   "name": "Legends San Diego academy 1"
+  },
+  {
+   "club": "City SC - San Marcos",
+   "id": "40240043",
+   "name": "City SC San Marcos GU9/U10 Acad. Carter"
+  },
+  {
+   "club": "La Jolla Impact",
+   "id": "40240094",
+   "name": "La Jolla Impact U10 White"
+  },
+  {
+   "club": "SDSC SURF",
+   "id": "40240174",
+   "name": "SDSC SURF GU10 WHITE- MARINO"
+  },
+  {
+   "club": "City SC Carlsbad PremCordeiro",
+   "id": "40240176",
+   "name": "City SC Carlsbad Prem-Cordeiro GU10"
+  },
+  {
+   "club": "La Jolla All Stars",
+   "id": "40240245",
+   "name": "La Jolla All Stars GU10 White Gibbs"
+  },
+  {
+   "club": "Lake SC",
+   "id": "40240250",
+   "name": "Lake SC GU10 Shaw"
+  },
+  {
+   "club": "Lake SC",
+   "id": "40240251",
+   "name": "Lake SC GU10 Villela"
+  },
+  {
+   "club": "Breakers",
+   "id": "40240257",
+   "name": "Breakers GU10 (2016/2018) Black Gutierrez"
+  },
+  {
+   "club": "Breakers",
+   "id": "40240258",
+   "name": "Breakers GU10 (2016-18) Blue Garcia"
+  },
+  {
+   "club": "PYSL All Star",
+   "id": "40240276",
+   "name": "PYSL All Star GU10 Lynch"
+  },
+  {
+   "club": "SBSC",
+   "id": "40240277",
+   "name": "SBSC GU10 Callahan"
+  },
+  {
+   "club": "La Jolla Blue",
+   "id": "40240279",
+   "name": "La Jolla Blue GU10, Brayley"
+  },
+  {
+   "club": "Crusaders SC Shooting Stars",
+   "id": "40240282",
+   "name": "Crusaders SC - Shooting Stars"
+  },
+  {
+   "club": "Coronado FC",
+   "id": "40240289",
+   "name": "Coronado FC GU10 - Lisa"
+  },
+  {
+   "club": "Force Rec AllStars",
+   "id": "40240292",
+   "name": "Force Rec All-Stars GU10 - Fountain"
+  },
+  {
+   "club": "Force Rec AllStars",
+   "id": "40240293",
+   "name": "Force Rec All-Stars GU10 - Alyssa"
+  },
+  {
+   "club": "Legends FC (CA)",
+   "id": "40240306",
+   "name": "Legends FC GU10 Scott"
+  },
+  {
+   "club": "PYSL All Stars Boyle",
+   "id": "40240308",
+   "name": "PYSL All Stars Boyle"
+  },
+  {
+   "club": "Poway Youth Soccer League AllStars",
+   "id": "40240311",
+   "name": "Poway Youth Soccer League All-Stars GU10"
+  },
+  {
+   "club": "MVFC",
+   "id": "40240318",
+   "name": "MVFC, GU10 Gold, Peters"
+  },
+  {
+   "club": "SD Pink Panthers FC",
+   "id": "40240334",
+   "name": "SD Pink Panthers FC GU10"
+  },
+  {
+   "club": "SD Surf Del Mar",
+   "id": "40240350",
+   "name": "Surf SD Del Mar GU09 -Cuellar"
+  },
+  {
+   "club": "City SC Carlsbad",
+   "id": "40240362",
+   "name": "City SC Carlsbad GU10 White - Davidson"
+  },
+  {
+   "club": "CFA OC",
+   "id": "40240369",
+   "name": "CFA OC SC GU10 Corsey"
+  },
+  {
+   "club": "City SC Carlsbad",
+   "id": "40240383",
+   "name": "City SC Carlsbad GU9 Pre-Acad II - Sanger"
+  },
+  {
+   "club": "City SC Carlsbad",
+   "id": "40240385",
+   "name": "City SC Carlsbad, GU10 Gold, Bragg"
+  },
+  {
+   "club": "CCFC",
+   "id": "40240392",
+   "name": "CCFC GU10"
+  },
+  {
+   "club": "Rebels SD",
+   "id": "40240398",
+   "name": "Rebels SD GU10 Acad. Lopez"
+  },
+  {
+   "club": "Long Beach Waves, Extra",
+   "id": "40240431",
+   "name": "Long Beach Waves, Extra, GU10, Quintero"
+  },
+  {
+   "club": "FC Balboa Gold",
+   "id": "40240432",
+   "name": "FC Balboa, Gold GU10, Moore"
+  },
+  {
+   "club": "Legends FC - San Diego",
+   "id": "40240441",
+   "name": "Legends San Diego GU10 Academy 1"
+  },
+  {
+   "club": "Crusaders SC, Elite",
+   "id": "40240442",
+   "name": "Crusaders SC, Elite GU10, Benesch"
+  },
+  {
+   "club": "ELI",
+   "id": "40240451",
+   "name": "ELI7E FC U10g LEGACY"
+  },
+  {
+   "club": "City SC Carlsbad",
+   "id": "40240462",
+   "name": "City SC Carlsbad U10 Pre Academy II - Sanger"
+  },
+  {
+   "club": "Rebels San Diego",
+   "id": "40240463",
+   "name": "Rebels San Diego GU10 Ruiz"
+  },
+  {
+   "club": "City SC Carlsbad",
+   "id": "40240464",
+   "name": "City SC Carlsbad GU9 Pre-Academy Loyola"
   }
  ]
 }

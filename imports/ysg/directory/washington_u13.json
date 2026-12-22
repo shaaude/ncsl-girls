@@ -1,7 +1,7 @@
 {
  "age": "GU13",
  "age_slug": "u13",
- "fetched_at": "2026-12-16T03:56:07.164111+00:00",
+ "fetched_at": "2026-12-22T15:50:43.464470+00:00",
  "state": "WA",
  "state_slug": "washington",
  "teams": [
@@ -51,14 +51,14 @@
    "name": "Seattle United ECNL G2013/14"
   },
   {
-   "club": "Crossfire Premier",
-   "id": "40092869",
-   "name": "XF ECNL RL G2013/14"
-  },
-  {
    "club": "Fife-Milton-Edgewood Soccer Club",
    "id": "40205180",
    "name": "FME SC GU13 Blue"
+  },
+  {
+   "club": "Crossfire Premier",
+   "id": "40092869",
+   "name": "XF ECNL RL G2013/14"
   },
   {
    "club": "Whatcom County Select",
@@ -86,14 +86,14 @@
    "name": "GA 13/14"
   },
   {
-   "club": "North Whidbey SC",
-   "id": "40205084",
-   "name": "NWSC Deception FC GU13"
-  },
-  {
    "club": "South Whidbey",
    "id": "40205112",
    "name": "South Whidbey Riptide GU13"
+  },
+  {
+   "club": "Club America Nido Aguila",
+   "id": "40047805",
+   "name": "Tri-Cities G13/14"
   },
   {
    "club": "Crossfire Select",
@@ -101,9 +101,9 @@
    "name": "Crossfire Select GU13 A"
   },
   {
-   "club": "Club America Nido Aguila",
-   "id": "40047805",
-   "name": "Tri-Cities G13/14"
+   "club": "North Whidbey SC",
+   "id": "40205084",
+   "name": "NWSC Deception FC GU13"
   },
   {
    "club": "Spokane Shadow",
@@ -156,14 +156,14 @@
    "name": "Aspire 13/14"
   },
   {
-   "club": "NPSA",
-   "id": "40070579",
-   "name": "WW SURF GA 13/14"
-  },
-  {
    "club": "HSA Select",
    "id": "40205276",
    "name": "HSA Select GU13 Shelland"
+  },
+  {
+   "club": "NPSA",
+   "id": "40070579",
+   "name": "WW SURF GA 13/14"
   },
   {
    "club": "Albion SC Washington",
@@ -266,14 +266,14 @@
    "name": "Pacific FC N1 G2013/14 Cyclones (OR)"
   },
   {
-   "club": "Blackhills FC",
-   "id": "40019855",
-   "name": "Blackhills FC GU13 Black"
-  },
-  {
    "club": "Washington East Surf Soccer Club",
    "id": "40047961",
    "name": "RIVER VALLEY G13-14 BLACK"
+  },
+  {
+   "club": "Blackhills FC",
+   "id": "40019855",
+   "name": "Blackhills FC GU13 Black"
   },
   {
    "club": "West Sound Soccer Academy",
@@ -361,9 +361,9 @@
    "name": "Aspire 13/14"
   },
   {
-   "club": "Seattle United",
-   "id": "50054761",
-   "name": "Seattle United NW G13 Blue"
+   "club": "Pilchuck Soccer Alliance",
+   "id": "40205030",
+   "name": "PSA Pilchuck Force GU13"
   },
   {
    "club": "Sno-King Youth Club",
@@ -371,19 +371,24 @@
    "name": "G2013-14 - Blessing"
   },
   {
-   "club": "Pilchuck Soccer Alliance",
-   "id": "40205030",
-   "name": "PSA Pilchuck Force GU13"
+   "club": "Seattle United",
+   "id": "50054761",
+   "name": "Seattle United NW G13 Blue"
   },
   {
-   "club": "Sound FC",
-   "id": "50019593",
-   "name": "Aspire 13/14"
+   "club": "Tracyton SC",
+   "id": "50054760",
+   "name": "Tracyton SC GU13 Orange"
   },
   {
    "club": "Cascade FC",
    "id": "40019891",
    "name": "Cascade FC N1 G2013/14 Green"
+  },
+  {
+   "club": "Sound FC",
+   "id": "50019593",
+   "name": "Aspire 13/14"
   },
   {
    "club": "NCW United FC",
@@ -394,16 +399,6 @@
    "club": "Eastside FC (WA)",
    "id": "40092873",
    "name": "Eastside FC ECNL RL G2013/14"
-  },
-  {
-   "club": "Tracyton SC",
-   "id": "50054760",
-   "name": "Tracyton SC GU13 Orange"
-  },
-  {
-   "club": "Washington Premier FC",
-   "id": "40205123",
-   "name": "WPFC WU South G13 (Nelson)--U13"
   },
   {
    "club": "Mukilteo Youth SC",
@@ -419,6 +414,11 @@
    "club": "Dragons FC",
    "id": "40021273",
    "name": "DragonsFC N1 G13-14"
+  },
+  {
+   "club": "Washington Premier FC",
+   "id": "40205123",
+   "name": "WPFC WU South G13 (Nelson)--U13"
   },
   {
    "club": "Columbia Premier Soccer Club",
@@ -582,8 +582,8 @@
   },
   {
    "club": "Seattle Celtic",
-   "id": "40091747",
-   "name": "SC - G13 GA"
+   "id": "50062892",
+   "name": "Seattle Celtic G13 GA"
   },
   {
    "club": "Washington Rush",
@@ -734,6 +734,31 @@
    "club": "PSA Bianchi Dragons",
    "id": "40208853",
    "name": "PSA Bianchi Dragons"
+  },
+  {
+   "club": "Seattle United",
+   "id": "40240675",
+   "name": "Seattle United GU13 ECNL James-Turner"
+  },
+  {
+   "club": "WW Surf Academy",
+   "id": "40240691",
+   "name": "WW Surf Academy GU13 GA"
+  },
+  {
+   "club": "XF Academy ECNL",
+   "id": "40240751",
+   "name": "XF Academy ECNL GU13"
+  },
+  {
+   "club": "PacNW",
+   "id": "40240850",
+   "name": "PacNW U13 ECNL"
+  },
+  {
+   "club": "XF Crossfire Premier",
+   "id": "40241018",
+   "name": "XF Crossfire Premier GU13 G13-14 ECNL-RL"
   }
  ]
 }

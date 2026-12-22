@@ -1,7 +1,7 @@
 {
  "age": "GU13",
  "age_slug": "u13",
- "fetched_at": "2026-12-16T02:39:06.751584+00:00",
+ "fetched_at": "2026-12-22T14:33:43.481562+00:00",
  "state": "AZ",
  "state_slug": "arizona",
  "teams": [
@@ -36,11 +36,6 @@
    "name": "13/14 GA"
   },
   {
-   "club": "NOS Santos SC",
-   "id": "50000455",
-   "name": "U13 Girls Blue"
-  },
-  {
    "club": "Arizona Arsenal Soccer Club",
    "id": "50030957",
    "name": "AZ Arsenal ECNL RL G2013/14"
@@ -49,6 +44,11 @@
    "club": "RSL-AZ Southern AZ",
    "id": "50030951",
    "name": "U13 DPL"
+  },
+  {
+   "club": "NOS Santos SC",
+   "id": "50000455",
+   "name": "Nos Santos U13 Girls Blue"
   },
   {
    "club": "Phoenix Rising FC",
@@ -66,6 +66,11 @@
    "name": "Southeast 13/14 Girls Black"
   },
   {
+   "club": "Arizona Arsenal Soccer Club",
+   "id": "40093129",
+   "name": "Arizona Arsenal ECNL RL G2013/14"
+  },
+  {
    "club": "Phoenix Premier FC",
    "id": "50000461",
    "name": "Aspire 13/14"
@@ -76,24 +81,19 @@
    "name": "VSC U13 Girls Green"
   },
   {
-   "club": "Arizona Arsenal Soccer Club",
-   "id": "40093129",
-   "name": "Arizona Arsenal ECNL RL G2013/14"
-  },
-  {
    "club": "Amore Soccer",
    "id": "50020278",
    "name": "Amore U13 Girls"
   },
   {
-   "club": "CCV STARS",
-   "id": "50000456",
-   "name": "CCV Stars U13 Girls Peoria N2"
-  },
-  {
    "club": "Utah Royals FC - AZ",
    "id": "50000466",
    "name": "Utah Royals FC-AZ ECNL RL G2013/14"
+  },
+  {
+   "club": "CCV STARS",
+   "id": "50000456",
+   "name": "CCV Stars U13 Girls Peoria N2"
   },
   {
    "club": "SC del Sol",
@@ -146,14 +146,14 @@
    "name": "Scottsdale N1 G2013/14 AZ"
   },
   {
-   "club": "Arizona Surf Soccer Club",
-   "id": "50054364",
-   "name": "East Valley Surf 14/13G N1"
-  },
-  {
    "club": "CCV STARS",
    "id": "50020280",
    "name": "CCV Stars U13 Girls Laveen"
+  },
+  {
+   "club": "Arizona Surf Soccer Club",
+   "id": "50054364",
+   "name": "East Valley Surf 14/13G N1"
   },
   {
    "club": "Phoenix Rising FC",
@@ -319,6 +319,41 @@
    "club": "Arizona Arsenal Soccer Club",
    "id": "50049994",
    "name": "AZ Arsenal ECNL G2013/14"
+  },
+  {
+   "club": "FC Batavia Navy",
+   "id": "40240097",
+   "name": "FC Batavia Navy U13 Tilmans"
+  },
+  {
+   "club": "Arizona SC PreECNL",
+   "id": "40240108",
+   "name": "Arizona SC Pre-ECNL G2014-15"
+  },
+  {
+   "club": "Arizona Arsenal Soccer Club",
+   "id": "40240114",
+   "name": "Arizona Arsenal SC GU13 - Richey"
+  },
+  {
+   "club": "Pima SURF",
+   "id": "40240205",
+   "name": "Pima SURF U13G DPL"
+  },
+  {
+   "club": "East Valley/NSFC",
+   "id": "40240233",
+   "name": "EAST VALLEY NSFC U13G Garwood"
+  },
+  {
+   "club": "East Valley Surf",
+   "id": "40241074",
+   "name": "East Valley Surf U13G N1 Olson"
+  },
+  {
+   "club": "Royals AZ ECNL",
+   "id": "40241421",
+   "name": "Royals AZ ECNL"
   }
  ]
 }

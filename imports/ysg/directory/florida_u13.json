@@ -1,7 +1,7 @@
 {
  "age": "GU13",
  "age_slug": "u13",
- "fetched_at": "2026-12-16T02:50:06.786397+00:00",
+ "fetched_at": "2026-12-22T14:44:43.404125+00:00",
  "state": "FL",
  "state_slug": "florida",
  "teams": [
@@ -96,14 +96,14 @@
    "name": "U13 Girls Central Murray"
   },
   {
-   "club": "Palm Beach Kicks",
-   "id": "50050820",
-   "name": "PBU ASPIRE 13/14"
-  },
-  {
    "club": "Sporting SA",
    "id": "50006948",
    "name": "GNV N1 G2013/14 (FL)"
+  },
+  {
+   "club": "Palm Beach Kicks",
+   "id": "50050820",
+   "name": "PBU ASPIRE 13/14"
   },
   {
    "club": "Florida United",
@@ -161,9 +161,9 @@
    "name": "Lancers U13G Premier N1 G2013/2014 (FL)"
   },
   {
-   "club": "St. Petersburg Football Club",
-   "id": "40226524",
-   "name": "St. Petersburg FC ECNL RL G2013/14"
+   "club": "Weston FC",
+   "id": "50036178",
+   "name": "Weston FC N1 G 2013-14 Elite (FL)"
   },
   {
    "club": "Orlando City Soccer School Lake Nona",
@@ -171,9 +171,9 @@
    "name": "Aspire 13/14"
   },
   {
-   "club": "Weston FC",
-   "id": "50036178",
-   "name": "Weston FC N1 G 2013-14 Elite (FL)"
+   "club": "St. Petersburg Football Club",
+   "id": "40226524",
+   "name": "St. Petersburg FC ECNL RL G2013/14"
   },
   {
    "club": "Montverde Soccer Club",
@@ -186,14 +186,14 @@
    "name": "N1 G2013/14"
   },
   {
-   "club": "Florida Kraze Krush",
-   "id": "50050822",
-   "name": "ECNL RL G2013/14"
-  },
-  {
    "club": "Florida Premier FC",
    "id": "50020790",
    "name": "SWFL ECNL RL G2013/14"
+  },
+  {
+   "club": "Florida Kraze Krush",
+   "id": "50050822",
+   "name": "ECNL RL G2013/14"
   },
   {
    "club": "Fort Lauderdale United FC",
@@ -221,14 +221,14 @@
    "name": "N1 G2013/14 Premier (FL)"
   },
   {
-   "club": "Tampa Dynamo FC",
-   "id": "50050816",
-   "name": "WFPL G2013/14 White U13"
-  },
-  {
    "club": "Space Coast United",
    "id": "50006967",
    "name": "GA 13/14"
+  },
+  {
+   "club": "Tampa Dynamo FC",
+   "id": "50050816",
+   "name": "WFPL G2013/14 White U13"
   },
   {
    "club": "FC America",
@@ -241,19 +241,14 @@
    "name": "Iconz Elite U13 PRO"
   },
   {
-   "club": "Warner Soccer Club",
-   "id": "50036188",
-   "name": "ASG U13 Girls"
-  },
-  {
    "club": "Sporting SA",
    "id": "50006962",
    "name": "PC N1 G2013/14 (FL)"
   },
   {
-   "club": "Team Boca",
-   "id": "40226507",
-   "name": "ECNL RL G2013/14"
+   "club": "Warner Soccer Club",
+   "id": "50036188",
+   "name": "ASG U13 Girls"
   },
   {
    "club": "South Miami United FC",
@@ -261,18 +256,23 @@
    "name": "U13G N1 G2013/14 Black (FL)"
   },
   {
-   "club": "Naples Elite Soccer Club",
-   "id": "50006956",
-   "name": "NESC N1 G2013/14 Premier"
-  },
-  {
    "club": "Wellington SC",
    "id": "50006951",
    "name": "WSC N1 G2013/14 Elite (FL)"
   },
   {
+   "club": "Naples Elite Soccer Club",
+   "id": "50006956",
+   "name": "NESC N1 G2013/14 Premier"
+  },
+  {
    "club": "Seminole United",
    "id": "50036191",
+   "name": "ECNL RL G2013/14"
+  },
+  {
+   "club": "Team Boca",
+   "id": "40226507",
    "name": "ECNL RL G2013/14"
   },
   {
@@ -326,14 +326,14 @@
    "name": "HPFC U13G ELITE"
   },
   {
-   "club": "Sporting SA",
-   "id": "40111613",
-   "name": "U13 Girls Central Prince"
-  },
-  {
    "club": "Ancient City SC",
    "id": "50036175",
    "name": "Ancient City SC U13G Brunner N1 (FL)"
+  },
+  {
+   "club": "Sporting SA",
+   "id": "40111613",
+   "name": "U13 Girls Central Prince"
   },
   {
    "club": "Florida Premier FC",
@@ -346,14 +346,19 @@
    "name": "U13G Brandon N1 (FL)"
   },
   {
-   "club": "Tampa Bay United",
-   "id": "50020789",
-   "name": "ECNL RL G2013/14"
-  },
-  {
    "club": "South Florida Football Academy",
    "id": "50060451",
    "name": "SFFA ECNL RL G2013/14"
+  },
+  {
+   "club": "Nature Coast Soccer Club, Inc.",
+   "id": "40241590",
+   "name": "Inter Miami CF - Velocity Division"
+  },
+  {
+   "club": "Tampa Bay United",
+   "id": "50020789",
+   "name": "ECNL RL G2013/14"
   },
   {
    "club": "Coerfontaine FC",
@@ -389,6 +394,11 @@
    "club": "Coastal Rush",
    "id": "50050815",
    "name": "Emerald Coast Rush N1 Girls 2013-2014 Blue FL"
+  },
+  {
+   "club": "Nature Coast Soccer Club, Inc.",
+   "id": "40241468",
+   "name": "Orlando City - Velocity Division"
   },
   {
    "club": "AC Florida West",
@@ -441,6 +451,11 @@
    "name": "TLH Reckoning U13"
   },
   {
+   "club": "Sporting SA",
+   "id": "50006957",
+   "name": "JAX N1 G2013/14 ELITE (FL)"
+  },
+  {
    "club": "Cape Coral Soccer",
    "id": "50026968",
    "name": "Cape Coral SA - ECNL RL G2013/14"
@@ -466,11 +481,6 @@
    "name": "FPFC N1 G2013/14 WC (FL)"
   },
   {
-   "club": "Sporting SA",
-   "id": "50006957",
-   "name": "JAX N1 G2013/14 ELITE (FL)"
-  },
-  {
    "club": "ALBION SC Miami",
    "id": "50036182",
    "name": "ALBION SC Miami GU12-13 Academy"
@@ -486,9 +496,9 @@
    "name": "OPLN N1 G2013/14 (FL)"
   },
   {
-   "club": "Bold and Gold Sports International",
-   "id": "50036187",
-   "name": "BG U13 Girls"
+   "club": "Davie United SC",
+   "id": "50006949",
+   "name": "U13G N1 FL"
   },
   {
    "club": "RONALDO ACADEMY TAMPA BAY",
@@ -496,9 +506,14 @@
    "name": "R9 U13G (2013/2014) WFPL (FL)"
   },
   {
-   "club": "Davie United SC",
-   "id": "50006949",
-   "name": "U13G N1 FL"
+   "club": "Bold and Gold Sports International",
+   "id": "50036187",
+   "name": "BG U13 Girls"
+  },
+  {
+   "club": "Nature Coast Soccer Club, Inc.",
+   "id": "40115628",
+   "name": "New England Revolution - Velocity Division"
   },
   {
    "club": "West Pines United FC",
@@ -606,11 +621,6 @@
    "name": "U13 Girls South Tsunemori"
   },
   {
-   "club": "Orlando City Soccer School Lake Nona",
-   "id": "50036180",
-   "name": "OPLN N1 G2014/15 Pre-GA (FL)"
-  },
-  {
    "club": "Impact City FC",
    "id": "50026964",
    "name": "Impact City FC U13G"
@@ -624,6 +634,11 @@
    "club": "Florida Premier FC",
    "id": "50020768",
    "name": "FHPFC Fishhawk N1 G2013/14 (FL)"
+  },
+  {
+   "club": "Orlando City Soccer School Lake Nona",
+   "id": "50036180",
+   "name": "OPLN N1 G2014/15 Pre-GA (FL)"
   },
   {
    "club": "West Florida Flames",

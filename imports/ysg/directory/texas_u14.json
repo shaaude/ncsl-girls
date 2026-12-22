@@ -1,7 +1,7 @@
 {
  "age": "GU14",
  "age_slug": "u14",
- "fetched_at": "2026-12-16T03:50:47.181297+00:00",
+ "fetched_at": "2026-12-22T15:45:23.527613+00:00",
  "state": "TX",
  "state_slug": "texas",
  "teams": [
@@ -131,14 +131,14 @@
    "name": "Sting Royal ECNL RL G2012/13"
   },
   {
-   "club": "San Angelo SA",
-   "id": "40087433",
-   "name": "Galaxy 12/13G SA"
-  },
-  {
    "club": "McKinney Soccer",
    "id": "50023070",
    "name": "MKY Heelers FC 13/14G (Dyer)"
+  },
+  {
+   "club": "San Angelo SA",
+   "id": "40087433",
+   "name": "Galaxy 12/13G SA"
   },
   {
    "club": "El Paso Locomotive FC",
@@ -156,14 +156,14 @@
    "name": "Sting WTX N1 G2012/13 Leyva (TX)"
   },
   {
-   "club": "Midlothian SA",
-   "id": "50058869",
-   "name": "Midlothian Trinity"
-  },
-  {
    "club": "Heir FC",
    "id": "50029940",
    "name": "GA 12/13"
+  },
+  {
+   "club": "Midlothian SA",
+   "id": "50058869",
+   "name": "Midlothian Trinity"
   },
   {
    "club": "Houston Rangers",
@@ -186,14 +186,14 @@
    "name": "DPSFC Lady Deer U14G Gold"
   },
   {
-   "club": "HTX",
-   "id": "50018220",
-   "name": "Aspire 12/13"
-  },
-  {
    "club": "Lubbock Soccer",
    "id": "40109236",
    "name": "Chivas"
+  },
+  {
+   "club": "HTX",
+   "id": "50018220",
+   "name": "Aspire 12/13"
   },
   {
    "club": "Liberty Hill Youth Soccer Association",
@@ -214,11 +214,6 @@
    "club": "Brazos Valley Futbol Club",
    "id": "50047583",
    "name": "BVFC Champions 2013G"
-  },
-  {
-   "club": "Midlothian SA",
-   "id": "40236282",
-   "name": "Midlothian KCFC-Woods"
   },
   {
    "club": "Arlington SA",
@@ -244,6 +239,11 @@
    "club": "Keller Soccer Association",
    "id": "50058873",
    "name": "Keller Kangaroos"
+  },
+  {
+   "club": "Midlothian SA",
+   "id": "50062168",
+   "name": "Midlothian KCFC-Woods"
   },
   {
    "club": "BVB International Academy DFW",
@@ -296,9 +296,9 @@
    "name": "Lonestar ATX Royal ECNL RL G2012/13"
   },
   {
-   "club": "El Paso Surf Soccer Club",
-   "id": "50018211",
-   "name": "El Paso Surf SC N1 G2012/13 DPL OBrien (TX)"
+   "club": "SGA",
+   "id": "50047574",
+   "name": "SGA N1 G2012/13 (TX)"
   },
   {
    "club": "Falls Town FC",
@@ -306,24 +306,19 @@
    "name": "Falls Town FC 2012/13G"
   },
   {
-   "club": "SGA",
-   "id": "50047574",
-   "name": "SGA N1 G2012/13 (TX)"
-  },
-  {
    "club": "Inwood Soccer Club",
    "id": "50047585",
    "name": "ID Rayadas Houston FC G2012/13 Platinum"
   },
   {
-   "club": "Lonestar SAT",
-   "id": "50018254",
-   "name": "ECNL RL G2012/13"
-  },
-  {
    "club": "Coastal Premier Alliance FC",
    "id": "50047572",
    "name": "Coastal Premier N1 G2012/13 TX-S"
+  },
+  {
+   "club": "Lonestar SAT",
+   "id": "50018254",
+   "name": "ECNL RL G2012/13"
   },
   {
    "club": "Alvin Youth Soccer Club",
@@ -336,19 +331,24 @@
    "name": "Sting Black ECNL RL NTX G2012/13"
   },
   {
-   "club": "Boerne SC",
-   "id": "40089968",
-   "name": "Boerne Soccer Club - ECNL RL STXCL G2012/13 Red"
-  },
-  {
    "club": "Sting Soccer Club",
    "id": "50029926",
    "name": "Sting Black N1 G2012/13 O Reyes (TX)"
   },
   {
+   "club": "El Paso Surf Soccer Club",
+   "id": "50018211",
+   "name": "El Paso Surf SC N1 G2012/13 DPL OBrien (TX)"
+  },
+  {
    "club": "FC Westlake",
    "id": "40044195",
    "name": "FC Westlake Blue STXCL WC GU14"
+  },
+  {
+   "club": "Boerne SC",
+   "id": "40089968",
+   "name": "Boerne Soccer Club - ECNL RL STXCL G2012/13 Red"
   },
   {
    "club": "Lions FC",
@@ -361,14 +361,24 @@
    "name": "Kernow Storm FC N1 NTX G2012/13 Waggoner (TX)"
   },
   {
-   "club": "San Antonio City SC",
-   "id": "50018224",
-   "name": "Aspire 12/13"
+   "club": "FWYSA",
+   "id": "50023072",
+   "name": "Soccer Sisters"
   },
   {
    "club": "Solar SC",
    "id": "50047648",
    "name": "SOLAR BLUE ECNL RL NTX G2012/13"
+  },
+  {
+   "club": "Burleson",
+   "id": "40062675",
+   "name": "Burleson Pumas 13"
+  },
+  {
+   "club": "San Antonio City SC",
+   "id": "50018224",
+   "name": "Aspire 12/13"
   },
   {
    "club": "NTX Celtic FC",
@@ -381,11 +391,6 @@
    "name": "Leander FC Rattlers 2012/13 G Green"
   },
   {
-   "club": "FWYSA",
-   "id": "50023072",
-   "name": "Soccer Sisters"
-  },
-  {
    "club": "Houston Futsal Soccer Club",
    "id": "50047557",
    "name": "U14G DPL"
@@ -396,19 +401,14 @@
    "name": "DKSC 2012/13G WTX GARCIA"
   },
   {
-   "club": "Burleson",
-   "id": "40062675",
-   "name": "Burleson Pumas 13"
+   "club": "FC Dallas High Plains",
+   "id": "50054236",
+   "name": "FCD-HP N1 G2012/13 (TX)"
   },
   {
    "club": "Albion Hurricanes FC",
    "id": "50018235",
    "name": "AHFC EAST ECNL RL STXCL G2012/13"
-  },
-  {
-   "club": "FC Dallas High Plains",
-   "id": "50054236",
-   "name": "FCD-HP N1 G2012/13 (TX)"
   },
   {
    "club": "Coastal Premier Alliance FC",
@@ -421,9 +421,9 @@
    "name": "BVFC Aggieland United"
   },
   {
-   "club": "Albion Hurricanes FC",
-   "id": "50018234",
-   "name": "AHFC CENTRAL ECNL RL STXCL G2013/12 1"
+   "club": "El Paso Surf Soccer Club",
+   "id": "50053445",
+   "name": "El Paso Surf U14G DPL"
   },
   {
    "club": "Flour Bluff Soccer Club",
@@ -441,9 +441,9 @@
    "name": "Dallas Surf N1 G2012/2013 North (TX)"
   },
   {
-   "club": "Solar SC",
-   "id": "40235434",
-   "name": "SOLAR RED ECNL RL NTX G2012/13"
+   "club": "Albion Hurricanes FC",
+   "id": "50018234",
+   "name": "AHFC CENTRAL ECNL RL STXCL G2013/12 1"
   },
   {
    "club": "Dallas Texans",
@@ -451,9 +451,9 @@
    "name": "ECNL RL NTX G2012/13"
   },
   {
-   "club": "Statik Futbol Club",
-   "id": "50047652",
-   "name": "Vortex '12 Girls"
+   "club": "Solar SC",
+   "id": "40235434",
+   "name": "SOLAR RED ECNL RL NTX G2012/13"
   },
   {
    "club": "Fever United",
@@ -461,14 +461,19 @@
    "name": "FC ECNL RL NTX G2012/13"
   },
   {
-   "club": "Lonestar ATX",
-   "id": "50018233",
-   "name": "Lonestar ATX ECNL RL STXCL G2012/13 White"
+   "club": "Statik Futbol Club",
+   "id": "50047652",
+   "name": "Vortex '12 Girls"
   },
   {
    "club": "Houston Futsal Soccer Club",
    "id": "50047594",
    "name": "Houston Futsal SC U14G EDPL"
+  },
+  {
+   "club": "Lonestar ATX",
+   "id": "50018233",
+   "name": "Lonestar ATX ECNL RL STXCL G2012/13 White"
   },
   {
    "club": "Hill Country United",
@@ -496,19 +501,24 @@
    "name": "U14G DPL"
   },
   {
-   "club": "LTFC",
-   "id": "50047662",
-   "name": "LTFC ECNL RL STXCL G2012/13"
-  },
-  {
    "club": "Town & Country Optimist Club",
    "id": "50047609",
    "name": "TC PREMIER SC STXCL WC GU14"
   },
   {
+   "club": "LTFC",
+   "id": "50047662",
+   "name": "LTFC ECNL RL STXCL G2012/13"
+  },
+  {
    "club": "Villarreal NTX",
    "id": "50018210",
    "name": "Villarreal NTX 2013G"
+  },
+  {
+   "club": "GLASA",
+   "id": "50023074",
+   "name": "GLASA Kraken 13G"
   },
   {
    "club": "Triumph FC",
@@ -519,11 +529,6 @@
    "club": "Lonestar ATX",
    "id": "50020018",
    "name": "Lonestar ATX N1 G2012/13 Red NTH (TX)"
-  },
-  {
-   "club": "GLASA",
-   "id": "50023074",
-   "name": "GLASA Kraken 13G"
   },
   {
    "club": "Coppell FC",
@@ -541,14 +546,14 @@
    "name": "Coppell FC 2012/13G Oland Red"
   },
   {
-   "club": "FC Dallas Youth",
-   "id": "50047650",
-   "name": "Red ECNL RL NTX G2012/13"
-  },
-  {
    "club": "Challenge SC",
    "id": "40040813",
    "name": "Challenge STXCL EC GU14"
+  },
+  {
+   "club": "FC Dallas Youth",
+   "id": "50047650",
+   "name": "Red ECNL RL NTX G2012/13"
   },
   {
    "club": "Leander YSA",
@@ -556,14 +561,14 @@
    "name": "Leander FC Rattlers 2012/13 G Gray"
   },
   {
-   "club": "FC Westlake",
-   "id": "50018253",
-   "name": "White ECNL RL G2012/13"
-  },
-  {
    "club": "Kernow Storm FC",
    "id": "50047568",
    "name": "Kernow Storm FC N1 NTX G2012/13 Lynch (TX)"
+  },
+  {
+   "club": "FC Westlake",
+   "id": "50018253",
+   "name": "White ECNL RL G2012/13"
   },
   {
    "club": "Villarreal Houston Soccer Academy",
@@ -571,14 +576,14 @@
    "name": "14U Villarreal Girls Houston Academy"
   },
   {
-   "club": "Albion Hurricanes FC",
-   "id": "40089927",
-   "name": "AHFC WEST ECNL RL STXCL G2012/13"
-  },
-  {
    "club": "FC Bastrop",
    "id": "40050141",
    "name": "FC Bastrop-Bray U14G"
+  },
+  {
+   "club": "Albion Hurricanes FC",
+   "id": "40089927",
+   "name": "AHFC WEST ECNL RL STXCL G2012/13"
   },
   {
    "club": "LTFC",
@@ -586,19 +591,24 @@
    "name": "LTFC Premier II STXCL WC GU14"
   },
   {
-   "club": "Capital City SC",
-   "id": "50047550",
-   "name": "Capital City SC U14G DPL"
-  },
-  {
    "club": "Hurst United SA",
    "id": "50055767",
    "name": "HUSA Panthers"
   },
   {
+   "club": "Capital City SC",
+   "id": "50047550",
+   "name": "Capital City SC U14G DPL"
+  },
+  {
    "club": "Independent Teams - NTX",
    "id": "50047630",
    "name": "Stronger FC 13G"
+  },
+  {
+   "club": "Cleburne",
+   "id": "50058868",
+   "name": "Lady Longhorns"
   },
   {
    "club": "Albion Hurricanes FC",
@@ -631,14 +641,9 @@
    "name": "Aspire 12/13"
   },
   {
-   "club": "FC Westlake",
-   "id": "50018236",
-   "name": "ECNL RL STXCL G2012/13"
-  },
-  {
-   "club": "Cleburne",
-   "id": "50058868",
-   "name": "Lady Longhorns"
+   "club": "Bedford-Euless Soccer",
+   "id": "40086590",
+   "name": "BESA Wave (fka Spirit)"
   },
   {
    "club": "NTX United FC",
@@ -646,9 +651,9 @@
    "name": "NTX United FC N1 G2012/13 Little TX"
   },
   {
-   "club": "Bedford-Euless Soccer",
-   "id": "40086590",
-   "name": "BESA Wave (fka Spirit)"
+   "club": "FC Westlake",
+   "id": "50018236",
+   "name": "ECNL RL STXCL G2012/13"
   },
   {
    "club": "RISE Soccer Club",
@@ -671,14 +676,14 @@
    "name": "BVBIA DFW N1 G2012/13 Yellow (TX)"
   },
   {
-   "club": "Albion Hurricanes FC",
-   "id": "50047658",
-   "name": "AHFC NW ECNL RL STXCL G2012/13"
-  },
-  {
    "club": "Midlothian Premier FC",
    "id": "50047619",
    "name": "Midlothian Premier FC 2013 Girls"
+  },
+  {
+   "club": "Albion Hurricanes FC",
+   "id": "50047658",
+   "name": "AHFC NW ECNL RL STXCL G2012/13"
   },
   {
    "club": "Fort Worth All Stars FC",
@@ -686,14 +691,19 @@
    "name": "FW All Stars FC u14G"
   },
   {
+   "club": "Irving Soccer Association",
+   "id": "50018226",
+   "name": "IRVING LADY DRAGONS U14 GR"
+  },
+  {
    "club": "Dallas Legends",
    "id": "50047558",
    "name": "Dallas Legends N1 G2012/13 Woodberry (TX)"
   },
   {
-   "club": "Irving Soccer Association",
-   "id": "50018226",
-   "name": "IRVING LADY DRAGONS U14 GR"
+   "club": "Dynamos Soccer Club",
+   "id": "50062172",
+   "name": "Dynamos N1 STXCL EC G2012/13"
   },
   {
    "club": "Paso Del Norte SA",
@@ -731,19 +741,14 @@
    "name": "Nido Dallas ECNL RL NTX G2012/13"
   },
   {
-   "club": "Sting Soccer Club",
-   "id": "50020015",
-   "name": "Sting WTX N1 G2012/13 Fernandez/Salazar (TX)"
-  },
-  {
    "club": "Atletico Dallas Youth",
    "id": "50018209",
    "name": "ADY N1 G2012/13 Colon (TX)"
   },
   {
-   "club": "Dynamos Soccer Club",
-   "id": "40022631",
-   "name": "Dynamos N1 STXCL G2012/13"
+   "club": "Sting Soccer Club",
+   "id": "50020015",
+   "name": "Sting WTX N1 G2012/13 Fernandez/Salazar (TX)"
   },
   {
    "club": "HTX",
@@ -761,9 +766,9 @@
    "name": "HTX Woodlands Gold STXCL EC GU14"
   },
   {
-   "club": "Albion Hurricanes FC",
-   "id": "50047659",
-   "name": "AHFC CENTRAL ECNL RL STXCL G2012/13 II"
+   "club": "DKSC",
+   "id": "50047622",
+   "name": "WHITE ECNL RL NTX G2012/13"
   },
   {
    "club": "DKSC",
@@ -771,9 +776,14 @@
    "name": "DKSC ECNL RL G2012/13"
   },
   {
-   "club": "DKSC",
-   "id": "50047622",
-   "name": "WHITE ECNL RL NTX G2012/13"
+   "club": "GFI Academy",
+   "id": "50047553",
+   "name": "U14G DPL"
+  },
+  {
+   "club": "Albion Hurricanes FC",
+   "id": "50047659",
+   "name": "AHFC CENTRAL ECNL RL STXCL G2012/13 II"
   },
   {
    "club": "Capital City SC",
@@ -781,14 +791,14 @@
    "name": "Aspire 12/13"
   },
   {
-   "club": "GFI Academy",
-   "id": "50047553",
-   "name": "U14G DPL"
-  },
-  {
    "club": "College Station SC",
    "id": "50053451",
    "name": "U14G Watson"
+  },
+  {
+   "club": "Greater NW Soccer Association",
+   "id": "50058872",
+   "name": "AUS Pumas F26"
   },
   {
    "club": "Dallas Surf",
@@ -806,24 +816,9 @@
    "name": "Revolution Premier SC U14G Blue"
   },
   {
-   "club": "Greater NW Soccer Association",
-   "id": "50058872",
-   "name": "AUS Pumas F26"
-  },
-  {
    "club": "Leander YSA",
    "id": "40053152",
    "name": "Leander FC 2012/13 G (Neal)"
-  },
-  {
-   "club": "Victory SC",
-   "id": "50024547",
-   "name": "Victory SC 12/13 Girls Fort Worth"
-  },
-  {
-   "club": "Coyotes FC Academy",
-   "id": "50047612",
-   "name": "Coyotes FC STXCL WC GU14"
   },
   {
    "club": "HTX",
@@ -836,14 +831,19 @@
    "name": "N1 G2012/13 South Gold (TX)"
   },
   {
-   "club": "Sting Corpus Christi",
-   "id": "50047660",
-   "name": "Sting CC ECNL RL STXCL G2012/13 Martinez"
+   "club": "Victory SC",
+   "id": "50024547",
+   "name": "Victory SC 12/13 Girls Fort Worth"
   },
   {
-   "club": "Challenge SC",
-   "id": "50018230",
-   "name": "Challenge ECNL RL STXCL G2012/13"
+   "club": "Imperial Soccer Club",
+   "id": "50047580",
+   "name": "Imperial SC N1 G2012/13 Red"
+  },
+  {
+   "club": "Coyotes FC Academy",
+   "id": "50047612",
+   "name": "Coyotes FC STXCL WC GU14"
   },
   {
    "club": "Soccer Central/AC River/SA Athenians",
@@ -851,9 +851,9 @@
    "name": "SA Athenians 12/13 Girls"
   },
   {
-   "club": "Imperial Soccer Club",
-   "id": "50047580",
-   "name": "Imperial SC N1 G2012/13 Red"
+   "club": "Sting Corpus Christi",
+   "id": "50047660",
+   "name": "Sting CC ECNL RL STXCL G2012/13 Martinez"
   },
   {
    "club": "HTX",
@@ -866,24 +866,24 @@
    "name": "NTX Celtic FC East G2012/13 Hall"
   },
   {
+   "club": "Challenge SC",
+   "id": "50018230",
+   "name": "Challenge ECNL RL STXCL G2012/13"
+  },
+  {
    "club": "Sting Soccer Club",
    "id": "40044570",
    "name": "Sting WTX G2012/13 von Ende Becker"
   },
   {
-   "club": "Georgetown Soccer Association",
-   "id": "50029928",
-   "name": "Force FC N1 G2012/13 White (TX)"
-  },
-  {
-   "club": "Lonestar ATX",
-   "id": "50018232",
-   "name": "Lonestar ATX STH ECNL RL STXCL G2012/13 Gold"
-  },
-  {
    "club": "Midland SA",
    "id": "50053998",
    "name": "Toucans -12/13"
+  },
+  {
+   "club": "Georgetown Soccer Association",
+   "id": "50029928",
+   "name": "Force FC N1 G2012/13 White (TX)"
   },
   {
    "club": "Centex Soccer Association",
@@ -894,6 +894,11 @@
    "club": "North Shore FC",
    "id": "40040611",
    "name": "North Shore FC STXCL EC Red GU14"
+  },
+  {
+   "club": "Lonestar ATX",
+   "id": "50018232",
+   "name": "Lonestar ATX STH ECNL RL STXCL G2012/13 Gold"
   },
   {
    "club": "Brazosport Youth Soccer Assn.",
@@ -916,19 +921,14 @@
    "name": "Houston Rangers U14 Aspire 2"
   },
   {
-   "club": "WTX Lightning SC",
-   "id": "50047653",
-   "name": "WTX Lightning SC '13G-Fuqua"
-  },
-  {
    "club": "Medina Valley Soccer Club",
    "id": "40050145",
    "name": "MVSC 2013 Girls"
   },
   {
-   "club": "Dallas Surf",
-   "id": "50047555",
-   "name": "Dallas Surf U14G DPL"
+   "club": "WTX Lightning SC",
+   "id": "50047653",
+   "name": "WTX Lightning SC '13G-Fuqua"
   },
   {
    "club": "Greater Randolph Area YSA",
@@ -941,19 +941,24 @@
    "name": "Tyler SA Divas"
   },
   {
+   "club": "Dallas Surf",
+   "id": "50047555",
+   "name": "Dallas Surf U14G DPL"
+  },
+  {
    "club": "Ulete FC",
    "id": "50047616",
    "name": "ULETE FC U14G Chris"
   },
   {
-   "club": "SG1 Soccer",
-   "id": "50047661",
-   "name": "SG1 ECNL RL STXCL G2012/13"
-  },
-  {
    "club": "Alamo Heights Fort Sam Houston",
    "id": "50055764",
    "name": "AHFSH Fire 13G Red"
+  },
+  {
+   "club": "SG1 Soccer",
+   "id": "50047661",
+   "name": "SG1 ECNL RL STXCL G2012/13"
   },
   {
    "club": "Gregory Portland Futbol Club",
@@ -976,24 +981,14 @@
    "name": "ALBION SC Dallas N1 G2012/13 Academy (TX)"
   },
   {
-   "club": "FC Dallas Youth",
-   "id": "50029941",
-   "name": "White ECNL RL NTX G2012/13"
-  },
-  {
    "club": "City of Forney",
    "id": "40080806",
    "name": "Forney Purple Dragons 12/13"
   },
   {
-   "club": "Independent Teams - NTX",
-   "id": "50020017",
-   "name": "Angels FC 2012G"
-  },
-  {
-   "club": "Atletico Dallas Youth",
-   "id": "50047571",
-   "name": "ADY N1 G2012/13 Colon Blue (TX)"
+   "club": "FC Dallas Youth",
+   "id": "50029941",
+   "name": "White ECNL RL NTX G2012/13"
   },
   {
    "club": "Albion Hurricanes FC",
@@ -1001,14 +996,24 @@
    "name": "AHFC SW BLUE STXCL EC GU14"
   },
   {
+   "club": "Independent Teams - NTX",
+   "id": "50020017",
+   "name": "Angels FC 2012G"
+  },
+  {
    "club": "Coppell Youth SA",
    "id": "50047629",
    "name": "Coppell FC 2012/13G Oland White"
   },
   {
-   "club": "Lonestar SAT",
-   "id": "50018237",
-   "name": "ECNL RL STXCL G2012/13"
+   "club": "Atletico Dallas Youth",
+   "id": "50047571",
+   "name": "ADY N1 G2012/13 Colon Blue (TX)"
+  },
+  {
+   "club": "Greater Randolph Area YSA",
+   "id": "40049978",
+   "name": "Lady Arsenal 12/13 Red"
   },
   {
    "club": "Kernow Storm FC",
@@ -1021,24 +1026,24 @@
    "name": "TXP U14G Navy DPL"
   },
   {
-   "club": "Greater Randolph Area YSA",
-   "id": "40049978",
-   "name": "Lady Arsenal 12/13 Red"
-  },
-  {
    "club": "FC Dallas Youth",
    "id": "50029927",
    "name": "FC Dallas Youth N1 G2012/13 Marin (TX)"
   },
   {
-   "club": "Galaxy Soccer Club",
-   "id": "40044343",
-   "name": "GalaxySC STXCL WC GU14"
+   "club": "Lonestar SAT",
+   "id": "50018237",
+   "name": "ECNL RL STXCL G2012/13"
   },
   {
    "club": "Atletico Dallas Youth",
    "id": "50047570",
    "name": "Atletico Dallas Youth N1 G2012/13 Curiel (TX)"
+  },
+  {
+   "club": "Galaxy Soccer Club",
+   "id": "40044343",
+   "name": "GalaxySC STXCL WC GU14"
   },
   {
    "club": "Elgin Youth Soccer Association",
@@ -1081,14 +1086,14 @@
    "name": "Aspire 12/13"
   },
   {
-   "club": "Lonestar ATX",
-   "id": "50018231",
-   "name": "Lonestar ATX NTH ECNL RL STXCL G2012/13 Gold"
-  },
-  {
    "club": "San Angelo SA",
    "id": "40087456",
    "name": "Valkyrie FC 12/13G SA"
+  },
+  {
+   "club": "Pflugerville FC",
+   "id": "50060191",
+   "name": "Pflugerville FC GU14 White"
   },
   {
    "club": "Little Elm Youth SA",
@@ -1096,9 +1101,9 @@
    "name": "Strikerz"
   },
   {
-   "club": "Pflugerville FC",
-   "id": "50060191",
-   "name": "Pflugerville FC GU14 White"
+   "club": "Lonestar ATX",
+   "id": "50018231",
+   "name": "Lonestar ATX NTH ECNL RL STXCL G2012/13 Gold"
   },
   {
    "club": "Independent Teams - NTX",
@@ -1136,6 +1141,11 @@
    "name": "Fever United North GCL G2012/13 Evans"
   },
   {
+   "club": "Burleson",
+   "id": "40062666",
+   "name": "Burleson Fire Birds 13"
+  },
+  {
    "club": "Matias Almeyda Futbol Club",
    "id": "50060187",
    "name": "MAFC Red STXC EC G12/13"
@@ -1156,24 +1166,19 @@
    "name": "SG1 BLACK STXCL EC GU14"
   },
   {
-   "club": "Burleson",
-   "id": "40062666",
-   "name": "Burleson Fire Birds 13"
-  },
-  {
    "club": "Galveston County YS",
    "id": "50047581",
    "name": "GCYS Shooting Stars"
   },
   {
-   "club": "Evolution",
-   "id": "40172687",
-   "name": "Revolution FC 13/14 Girls"
-  },
-  {
    "club": "North Dallas Panthers",
    "id": "50018205",
    "name": "Panthers N1 G2012/13 (TX)"
+  },
+  {
+   "club": "Evolution",
+   "id": "40172687",
+   "name": "Revolution FC 13/14 Girls"
   },
   {
    "club": "SA United Soccer Club",
@@ -1191,14 +1196,14 @@
    "name": "HTX South Black STXCL EC GU14"
   },
   {
-   "club": "Pearland Soccer Club",
-   "id": "50047591",
-   "name": "PSC G12/13 Elite EDPL"
-  },
-  {
    "club": "Evolution",
    "id": "50047617",
    "name": "13G Surringer"
+  },
+  {
+   "club": "Pearland Soccer Club",
+   "id": "50047591",
+   "name": "PSC G12/13 Elite EDPL"
   },
   {
    "club": "East Texas United SC",
@@ -1211,14 +1216,14 @@
    "name": "AYSC CHAOS ELITE"
   },
   {
-   "club": "Paris Saint-Germain Academy DFW",
-   "id": "50061122",
-   "name": "PSG DFW U14G Mansfield"
-  },
-  {
    "club": "New Braunfels YSA",
    "id": "40053300",
    "name": "NB United 2013G"
+  },
+  {
+   "club": "Paris Saint-Germain Academy DFW",
+   "id": "50061122",
+   "name": "PSG DFW U14G Mansfield"
   },
   {
    "club": "Relentless Soccer Club",
@@ -1231,9 +1236,9 @@
    "name": "PSG DFW U14G Cleburne"
   },
   {
-   "club": "Legaci X",
-   "id": "40172593",
-   "name": "LegaciX 13/14G"
+   "club": "FC Dallas ETX",
+   "id": "40045781",
+   "name": "FCD-ETX '13G Premier"
   },
   {
    "club": "Barbers Hill Youth Soccer",
@@ -1241,9 +1246,9 @@
    "name": "BH CHRISTINA CRUZ G2013 HYSA"
   },
   {
-   "club": "FC Dallas ETX",
-   "id": "40045781",
-   "name": "FCD-ETX '13G Premier"
+   "club": "Solar SC",
+   "id": "50018206",
+   "name": "Solar N1 G2012/13 Megli (TX)"
   },
   {
    "club": "Frisco Fusion",
@@ -1251,9 +1256,9 @@
    "name": "Frisco Fusion N1 G2012/13 (TX)"
   },
   {
-   "club": "Solar SC",
-   "id": "50018206",
-   "name": "Solar N1 G2012/13 Megli (TX)"
+   "club": "Legaci X",
+   "id": "40172593",
+   "name": "LegaciX 13/14G"
   },
   {
    "club": "Greater Randolph Area YSA",
@@ -1266,14 +1271,14 @@
    "name": "Dallas Surf U14G South"
   },
   {
-   "club": "North Austin Soccer Alliance",
-   "id": "40053239",
-   "name": "NASA Panthers U14G"
-  },
-  {
    "club": "Keller Soccer Association",
    "id": "40086771",
    "name": "Keller Force"
+  },
+  {
+   "club": "North Austin Soccer Alliance",
+   "id": "40053239",
+   "name": "NASA Panthers U14G"
   },
   {
    "club": "El Paso Premier League",
@@ -1291,14 +1296,14 @@
    "name": "Red ECNL RL NTX G2012/13"
   },
   {
+   "club": "Weatherford SA",
+   "id": "40062577",
+   "name": "Bobcats 13"
+  },
+  {
    "club": "Valencia Academy Houston",
    "id": "40041128",
    "name": "Valencia Academy Houston - BLACK STXCL EC GU14"
-  },
-  {
-   "club": "Premier Futbol Academy of San Antonio",
-   "id": "40022547",
-   "name": "Premier FA N1 G2012/13"
   },
   {
    "club": "Houstonians FC",
@@ -1306,9 +1311,9 @@
    "name": "Houstonians FC N1 G2012/13"
   },
   {
-   "club": "Weatherford SA",
-   "id": "40062577",
-   "name": "Bobcats 13"
+   "club": "Premier Futbol Academy of San Antonio",
+   "id": "40022547",
+   "name": "Premier FA N1 G2012/13"
   },
   {
    "club": "Caddo Mills YSA",
@@ -1336,14 +1341,14 @@
    "name": "FWFC 12/13G Moss"
   },
   {
-   "club": "Lonestar ATX",
-   "id": "50020016",
-   "name": "Lonestar ATX White NTH STXCL-WC GU14"
-  },
-  {
    "club": "Flo Town Kicks",
    "id": "40049977",
    "name": "FTK 2012/13G"
+  },
+  {
+   "club": "Lonestar ATX",
+   "id": "50020016",
+   "name": "Lonestar ATX White NTH STXCL-WC GU14"
   },
   {
    "club": "City of Forney",
@@ -1376,9 +1381,9 @@
    "name": "13G Watson"
   },
   {
-   "club": "City SC El Paso",
-   "id": "40021131",
-   "name": "City SC El Paso N1 G2013"
+   "club": "Azle Soccer Association",
+   "id": "40062587",
+   "name": "Azle Rangers"
   },
   {
    "club": "Greater Randolph Area YSA",
@@ -1391,9 +1396,9 @@
    "name": "Fusion u14G Coach Haley"
   },
   {
-   "club": "Waxahachie SA",
-   "id": "40082531",
-   "name": "Angels FC 14UG"
+   "club": "Greater Randolph Area YSA",
+   "id": "40177819",
+   "name": "THUNDER CATS-(RODRIGUEZ) 12/13 14U"
   },
   {
    "club": "Boerne SC",
@@ -1401,24 +1406,24 @@
    "name": "BSL Girls Junior Team 2 Johnson"
   },
   {
-   "club": "Greater Randolph Area YSA",
-   "id": "40177819",
-   "name": "THUNDER CATS-(RODRIGUEZ) 12/13 14U"
-  },
-  {
    "club": "Surge Soccer Club",
    "id": "50029937",
    "name": "Surge 12/13G Elite Gold"
   },
   {
-   "club": "Azle Soccer Association",
-   "id": "40062587",
-   "name": "Azle Rangers"
-  },
-  {
    "club": "Lonestar ATX",
    "id": "50020019",
    "name": "Lonestar ATX Red STH STXCL-WC GU14"
+  },
+  {
+   "club": "City SC El Paso",
+   "id": "40021131",
+   "name": "City SC El Paso N1 G2013"
+  },
+  {
+   "club": "Waxahachie SA",
+   "id": "40082531",
+   "name": "Angels FC 14UG"
   },
   {
    "club": "Rosenberg FC",
@@ -1431,14 +1436,14 @@
    "name": "Force FC 13/12G Blue"
   },
   {
-   "club": "Sting Corpus Christi",
-   "id": "50047610",
-   "name": "Sting CC STXCL WC GU14 Martinez"
-  },
-  {
    "club": "HTX",
    "id": "40040747",
    "name": "HTX Kingwood Gold STXCL EC GU14"
+  },
+  {
+   "club": "Sting Corpus Christi",
+   "id": "50047610",
+   "name": "Sting CC STXCL WC GU14 Martinez"
   },
   {
    "club": "Dallas Cosmos Soccer Club",
@@ -1486,24 +1491,9 @@
    "name": "U14G STXFC Hammerheads"
   },
   {
-   "club": "Waxahachie SA",
-   "id": "40113190",
-   "name": "Lady Galaxy 14UG"
-  },
-  {
    "club": "HTX",
    "id": "50047597",
    "name": "HTX Woodlands Black STXCL EC GU14"
-  },
-  {
-   "club": "CF MTY",
-   "id": "40039878",
-   "name": "Rayaditas Waller SKY"
-  },
-  {
-   "club": "Red Oak Soccer Assoc.",
-   "id": "40082492",
-   "name": "Flores/United U14G"
   },
   {
    "club": "Paris Saint-Germain Academy DFW",
@@ -1511,14 +1501,24 @@
    "name": "PSG DFW Longview U14G"
   },
   {
+   "club": "CF MTY",
+   "id": "40039878",
+   "name": "Rayaditas Waller SKY"
+  },
+  {
+   "club": "Waxahachie SA",
+   "id": "40113190",
+   "name": "Lady Galaxy 14UG"
+  },
+  {
+   "club": "Mesquite SA",
+   "id": "50018229",
+   "name": "Mesquite SA 12/13 Lady Renegade"
+  },
+  {
    "club": "West Texas Mambas Academy",
    "id": "50054031",
    "name": "WTX MAMBAS 12/13G OLIVAS"
-  },
-  {
-   "club": "LTFC",
-   "id": "50047611",
-   "name": "LTFC Red STXCL WC GU14"
   },
   {
    "club": "Birdville Area Youth Futbol Alliance",
@@ -1526,9 +1526,14 @@
    "name": "BAYFA Northside United"
   },
   {
-   "club": "Mesquite SA",
-   "id": "50018229",
-   "name": "Mesquite SA 12/13 Lady Renegade"
+   "club": "LTFC",
+   "id": "50047611",
+   "name": "LTFC Red STXCL WC GU14"
+  },
+  {
+   "club": "Red Oak Soccer Assoc.",
+   "id": "40082492",
+   "name": "Flores/United U14G"
   },
   {
    "club": "Drifters FC",
@@ -1541,19 +1546,24 @@
    "name": "Imperial SC STXCL EC G2012/13 White"
   },
   {
-   "club": "FC Westlake",
-   "id": "40044353",
-   "name": "FC Westlake White STXCL WC GU14"
-  },
-  {
    "club": "HTX",
    "id": "50047600",
    "name": "HTX Woodforest Gold STXCL EC GU14"
   },
   {
+   "club": "FC Westlake",
+   "id": "40044353",
+   "name": "FC Westlake White STXCL WC GU14"
+  },
+  {
    "club": "Baytown Saints YSC",
    "id": "40039925",
    "name": "14U BSYSC LFC Chaos"
+  },
+  {
+   "club": "Glen Rose Soccer Association",
+   "id": "40062630",
+   "name": "Glen Rose Pink Panthers U14"
   },
   {
    "club": "Greater Wichita Falls Soccer Association",
@@ -1571,11 +1581,6 @@
    "name": "Aztecas SC 2013G"
   },
   {
-   "club": "Waxahachie SA",
-   "id": "40082534",
-   "name": "Estrellas FC 14UG"
-  },
-  {
    "club": "RISE Soccer Club",
    "id": "50047603",
    "name": "RISE SC Select STXCL EC GU14"
@@ -1586,24 +1591,19 @@
    "name": "New Generation FC U14 Girls Gold"
   },
   {
-   "club": "Deer Park Soccer FC",
-   "id": "40065914",
-   "name": "DPSFC U13/14G Wheeler Lady Spikes East"
-  },
-  {
    "club": "Dallas Premier Soccer Club",
    "id": "50055761",
    "name": "Dallas Premier Soccer Club 13/14G"
   },
   {
-   "club": "Glen Rose Soccer Association",
-   "id": "40062630",
-   "name": "Glen Rose Pink Panthers U14"
+   "club": "Deer Park Soccer FC",
+   "id": "40065914",
+   "name": "DPSFC U13/14G Wheeler Lady Spikes East"
   },
   {
-   "club": "Heir FC",
-   "id": "40071474",
-   "name": "Aspire 12/13"
+   "club": "Waxahachie SA",
+   "id": "40082534",
+   "name": "Estrellas FC 14UG"
   },
   {
    "club": "ISW Academy",
@@ -1611,19 +1611,24 @@
    "name": "ISW Academy 12/13G Ramirez"
   },
   {
+   "club": "Heir FC",
+   "id": "40071474",
+   "name": "Aspire 12/13"
+  },
+  {
    "club": "Challenge SC",
    "id": "40040807",
    "name": "Challenge Aggieland STXCL EC GU14"
   },
   {
-   "club": "Duncanville SA",
-   "id": "50054239",
-   "name": "DSA Las Toritas FC U14G Castillo"
-  },
-  {
    "club": "Black Lions FC",
    "id": "40068087",
    "name": "U14 CROSSFIRE"
+  },
+  {
+   "club": "Duncanville SA",
+   "id": "50054239",
+   "name": "DSA Las Toritas FC U14G Castillo"
   },
   {
    "club": "Orange County YSC",
@@ -1651,6 +1656,11 @@
    "name": "Kixie Chix -12/13"
   },
   {
+   "club": "City SC El Paso",
+   "id": "50053444",
+   "name": "U14G DPL"
+  },
+  {
    "club": "Invictus United",
    "id": "40045897",
    "name": "Invictus United 2013G Mcmenamy"
@@ -1664,11 +1674,6 @@
    "club": "FC Padre",
    "id": "40085865",
    "name": "GU14 | Meldrum/Rossel"
-  },
-  {
-   "club": "City SC El Paso",
-   "id": "50053444",
-   "name": "U14G DPL"
   },
   {
    "club": "Boerne SC",
@@ -1724,11 +1729,6 @@
    "club": "Wells Branch SA",
    "id": "40053309",
    "name": "WBSA UNITED 13/14G"
-  },
-  {
-   "club": "El Paso Surf Soccer Club",
-   "id": "50053445",
-   "name": "El Paso Surf U14G DPL"
   },
   {
    "club": "Brownsville Opportunity Youth Soccer Association (BOYSA)",
@@ -1909,11 +1909,6 @@
    "club": "Challenge SC",
    "id": "40089799",
    "name": "Challenge Aggieland STXCL EC G2012/13"
-  },
-  {
-   "club": "Dynamos Soccer Club",
-   "id": "40089804",
-   "name": "Dynamos N1 STXCL EC G2012/13"
   },
   {
    "club": "Lonestar ATX",

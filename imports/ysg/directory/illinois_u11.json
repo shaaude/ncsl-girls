@@ -1,7 +1,7 @@
 {
  "age": "GU11",
  "age_slug": "u11",
- "fetched_at": "2026-12-16T02:57:06.918940+00:00",
+ "fetched_at": "2026-12-22T14:51:43.426220+00:00",
  "state": "IL",
  "state_slug": "illinois",
  "teams": [
@@ -26,11 +26,6 @@
    "name": "Inspire 15/16"
   },
   {
-   "club": "St. Louis Scott Gallagher",
-   "id": "50027344",
-   "name": "SLSG IL G 2015/2016 Academy Red"
-  },
-  {
    "club": "Chicago Inter",
    "id": "50008178",
    "name": "Chicago Inter Pre-ECNL G2015/16 Red"
@@ -39,6 +34,11 @@
    "club": "Sockers FC",
    "id": "50038021",
    "name": "Sockers FC Girls U11 White"
+  },
+  {
+   "club": "St. Louis Scott Gallagher",
+   "id": "50027344",
+   "name": "SLSG IL G 2015/2016 Academy Red"
   },
   {
    "club": "Elmhurst City Surf",
@@ -101,9 +101,9 @@
    "name": "Gateway Rush 2015/16 Girls Premier"
   },
   {
-   "club": "Greater Libertyville Soccer Association",
-   "id": "50008177",
-   "name": "FC 1974 Libertyville Pre-ECNL G2015/16"
+   "club": "Chicago Rush Soccer Club",
+   "id": "50038014",
+   "name": "U11 (15/16) Chicago Rush Select Girls"
   },
   {
    "club": "7 United SC",
@@ -111,14 +111,14 @@
    "name": "U11 Boxx"
   },
   {
+   "club": "Greater Libertyville Soccer Association",
+   "id": "50008177",
+   "name": "FC 1974 Libertyville Pre-ECNL G2015/16"
+  },
+  {
    "club": "Ela Soccer Club",
    "id": "50038020",
    "name": "ELA U11 GIRLS ELITE"
-  },
-  {
-   "club": "Chicago Rush Soccer Club",
-   "id": "50038014",
-   "name": "U11 (15/16) Chicago Rush Select Girls"
   },
   {
    "club": "Chicago Soccer Academy (CSA)",
@@ -136,19 +136,14 @@
    "name": "Inspire 15/16"
   },
   {
-   "club": "Illinois FC",
-   "id": "50008171",
-   "name": "Illinois FC 2015/2016 Girls Orange"
-  },
-  {
-   "club": "Morton United FC",
-   "id": "50038040",
-   "name": "Morton United FC U11 Girls RED"
-  },
-  {
    "club": "Central Illinois United",
    "id": "50008170",
    "name": "SASA Spirits 2015/2016G"
+  },
+  {
+   "club": "Illinois FC",
+   "id": "50008171",
+   "name": "Illinois FC 2015/2016 Girls Orange"
   },
   {
    "club": "MidState Soccer Club",
@@ -166,14 +161,19 @@
    "name": "Pre ECNL G2015/16 II"
   },
   {
-   "club": "FC Lake County",
-   "id": "50038043",
-   "name": "U11G FC LAKE COUNTY 15/16 ELITE"
+   "club": "Morton United FC",
+   "id": "50038040",
+   "name": "Morton United FC U11 Girls RED"
   },
   {
    "club": "Orland Park Sting FC",
    "id": "50038031",
    "name": "Orland Park Sting FC U11G"
+  },
+  {
+   "club": "FC Lake County",
+   "id": "50038043",
+   "name": "U11G FC LAKE COUNTY 15/16 ELITE"
   },
   {
    "club": "Chicago Soccer Academy (CSA)",
@@ -186,14 +186,14 @@
    "name": "Palatine Celtic 2016G Black"
   },
   {
-   "club": "Metro Alliance Irish FC",
-   "id": "50027350",
-   "name": "Irish FC Girls 2015-2016"
-  },
-  {
    "club": "Quincy Rush Soccer Club",
    "id": "50038027",
    "name": "Quincy Rush 15/16 Girls Otten"
+  },
+  {
+   "club": "Metro Alliance Irish FC",
+   "id": "50027350",
+   "name": "Irish FC Girls 2015-2016"
   },
   {
    "club": "Wheaton United SC",
@@ -206,19 +206,24 @@
    "name": "Chicago Inferno U11 GIRLS ELITE"
   },
   {
-   "club": "Chicago Inter",
-   "id": "50008179",
-   "name": "Chicago Inter Pre-ECNL G2015/16 Blue"
-  },
-  {
    "club": "SCFC",
    "id": "50023613",
    "name": "Bulldogs SCFC 15/16G"
   },
   {
+   "club": "Chicago Inter",
+   "id": "50008179",
+   "name": "Chicago Inter Pre-ECNL G2015/16 Blue"
+  },
+  {
    "club": "Glen Ellyn Lakers",
    "id": "50008169",
    "name": "Lakers FC 15/16G Elite"
+  },
+  {
+   "club": "Bolingbrook SC",
+   "id": "50038038",
+   "name": "UESC-BSC Raiders 2015/16 Purple"
   },
   {
    "club": "Palatine Celtic SC",
@@ -231,19 +236,14 @@
    "name": "PRSC U11 G White"
   },
   {
-   "club": "Bolingbrook SC",
-   "id": "50038038",
-   "name": "UESC-BSC Raiders 2015/16 Purple"
+   "club": "Quincy Rush Soccer Club",
+   "id": "50038026",
+   "name": "Quincy Rush 15/16 Girls Bockius"
   },
   {
    "club": "Ignite FC",
    "id": "50038034",
    "name": "Ignite FC U11"
-  },
-  {
-   "club": "Park Ridge SC",
-   "id": "50038018",
-   "name": "PRSC U11 G Blue"
   },
   {
    "club": "Geneseo Soccer Club",
@@ -256,9 +256,9 @@
    "name": "Force (IL) Pre-ECNL G2015/16"
   },
   {
-   "club": "Quincy Rush Soccer Club",
-   "id": "50038026",
-   "name": "Quincy Rush 15/16 Girls Bockius"
+   "club": "Park Ridge SC",
+   "id": "50038018",
+   "name": "PRSC U11 G Blue"
   },
   {
    "club": "Forge SC",
@@ -321,9 +321,9 @@
    "name": "Glen-Ed SC 2015/16G Elite"
   },
   {
-   "club": "AYSO 300 United",
-   "id": "50038045",
-   "name": "AYSO 300 UNITED 15/16 G Blue"
+   "club": "Dixon Soccer Club",
+   "id": "50027352",
+   "name": "DSC Panthers U11 Girls"
   },
   {
    "club": "Morton United FC",
@@ -331,9 +331,9 @@
    "name": "Morton United FC U11 Girls GREY"
   },
   {
-   "club": "Dixon Soccer Club",
-   "id": "50027352",
-   "name": "DSC Panthers U11 Girls"
+   "club": "AYSO 300 United",
+   "id": "50038045",
+   "name": "AYSO 300 UNITED 15/16 G Blue"
   },
   {
    "club": "Metro Alliance FC",

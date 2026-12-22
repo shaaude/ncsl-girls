@@ -1,10 +1,15 @@
 {
  "age": "GU19",
  "age_slug": "u19",
- "fetched_at": "2026-12-16T03:27:47.014090+00:00",
+ "fetched_at": "2026-12-22T15:22:23.461019+00:00",
  "state": "NJ",
  "state_slug": "new-jersey",
  "teams": [
+  {
+   "club": "Match Fit Surf",
+   "id": "50059232",
+   "name": "ECNL G2008/09"
+  },
   {
    "club": "Mount Laurel United (MLU)",
    "id": "50013928",
@@ -14,11 +19,6 @@
    "club": "New Jersey Surf",
    "id": "50059814",
    "name": "NJ Surf South Shore 2008/09 Girls"
-  },
-  {
-   "club": "Match Fit Surf",
-   "id": "50059232",
-   "name": "ECNL G2008/09"
   },
   {
    "club": "SJEB FC",
@@ -31,24 +31,29 @@
    "name": "DSA Athena FC 09G Elite NL"
   },
   {
-   "club": "Princeton SA",
-   "id": "50055333",
-   "name": "PSA Monmouth ECNL RL G2008/09"
-  },
-  {
    "club": "SJEB FC",
    "id": "50021968",
    "name": "Aspire 08/09"
   },
   {
    "club": "PDA White (Shore)",
-   "id": "50055323",
-   "name": "PDA White ECNL G2008/09"
+   "id": "50055325",
+   "name": "PDA White ECNL RL G2008/09"
+  },
+  {
+   "club": "Princeton SA",
+   "id": "50055333",
+   "name": "PSA Monmouth ECNL RL G2008/09"
   },
   {
    "club": "Sporting AC New Jersey",
    "id": "50056438",
    "name": "Sporting NJ U19G NAL"
+  },
+  {
+   "club": "East Greenwich SA",
+   "id": "50061437",
+   "name": "EGSA N1 G2008/2009 Kingsway Premier (NJ)"
   },
   {
    "club": "Wall Soccer Club",
@@ -66,9 +71,9 @@
    "name": "Medford SC 08/10G Warriors"
   },
   {
-   "club": "East Greenwich SA",
-   "id": "50061437",
-   "name": "EGSA N1 G2008/2009 Kingsway Premier (NJ)"
+   "club": "PDA White (Shore)",
+   "id": "50055323",
+   "name": "PDA White ECNL G2008/09"
   },
   {
    "club": "Millville SA",
@@ -84,6 +89,11 @@
    "club": "Manalapan SC",
    "id": "40074500",
    "name": "Manalapan Strikers"
+  },
+  {
+   "club": "NJ Crush FC",
+   "id": "50055328",
+   "name": "ECNL RL G2008/09"
   },
   {
    "club": "East Greenwich SA",
@@ -246,11 +256,6 @@
    "name": "PDA Blue ECNL RL G2008/09"
   },
   {
-   "club": "PDA White (Shore)",
-   "id": "50055325",
-   "name": "PDA White ECNL RL G2008/09"
-  },
-  {
    "club": "PDA South",
    "id": "50055326",
    "name": "PDA SOUTH ECNL RL G2008/09 BLUE"
@@ -259,11 +264,6 @@
    "club": "PDA South",
    "id": "50055327",
    "name": "PDA SOUTH ECNL RL G2008/09 WHITE"
-  },
-  {
-   "club": "NJ Crush FC",
-   "id": "50055328",
-   "name": "ECNL RL G2008/09"
   },
   {
    "club": "Sporting Club Premier (NJ)",

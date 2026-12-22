@@ -1,7 +1,7 @@
 {
  "age": "GU19",
  "age_slug": "u18",
- "fetched_at": "2026-12-16T02:50:56.912785+00:00",
+ "fetched_at": "2026-12-22T14:45:33.608119+00:00",
  "state": "FL",
  "state_slug": "florida",
  "teams": [
@@ -28,7 +28,7 @@
   {
    "club": "Athletic Club Florida",
    "id": "50059029",
-   "name": "Athletic Club Florida ECNL G2008/09"
+   "name": "ECNL G2008/09"
   },
   {
    "club": "Seminole United",
@@ -43,7 +43,7 @@
   {
    "club": "Florida Premier FC",
    "id": "50059030",
-   "name": "FLORIDA PREMIER FC ECNL G2008/09"
+   "name": "ECNL G2008/09"
   },
   {
    "club": "W&H America",
@@ -81,19 +81,24 @@
    "name": "FLORIDA PREMIER FC ECNLRL G2008/09"
   },
   {
+   "club": "Tampa Bay United",
+   "id": "50059034",
+   "name": "ECNL G2008/09"
+  },
+  {
    "club": "Florida Kraze Krush",
    "id": "50059031",
-   "name": "Florida Kraze Krush ECNL G2008/09"
+   "name": "ECNL G2008/09"
+  },
+  {
+   "club": "Florida Kraze Krush",
+   "id": "50062952",
+   "name": "ECNL RL G2008/09"
   },
   {
    "club": "Weston Select Soccer Club",
    "id": "50020970",
    "name": "N1 G2008/09 (FL)"
-  },
-  {
-   "club": "Florida Kraze Krush",
-   "id": "40226503",
-   "name": "ECNL RL G2008/09"
   },
   {
    "club": "Plant City FC",
@@ -121,6 +126,11 @@
    "name": "N1 G2007/09 Elite Tropics (FL)"
   },
   {
+   "club": "Oldsmar SC",
+   "id": "40113888",
+   "name": "Oldsmar Soccer Club HS Girls"
+  },
+  {
    "club": "Orlando City Soccer School Lake Nona",
    "id": "50007702",
    "name": "Aspire 08/09"
@@ -132,12 +142,12 @@
   },
   {
    "club": "Sporting SA",
-   "id": "40205891",
+   "id": "50062951",
    "name": "JAX ECNL G2008/09"
   },
   {
    "club": "Team Boca",
-   "id": "40226512",
+   "id": "50062953",
    "name": "ECNL RL G2008/09"
   },
   {
@@ -162,13 +172,8 @@
   },
   {
    "club": "Jacksonville FC",
-   "id": "40205906",
+   "id": "50062101",
    "name": "ECNL G2008/09"
-  },
-  {
-   "club": "St Pete Raiders",
-   "id": "40113890",
-   "name": "CSNER Northeast Raiders NER-871"
   },
   {
    "club": "TLH Reckoning",
@@ -202,8 +207,8 @@
   },
   {
    "club": "Tampa Bay United",
-   "id": "50059034",
-   "name": "Tampa Bay United ECNL G2008/09"
+   "id": "40119423",
+   "name": "TBU North Girls HighSchool - Rexroad/Chase"
   },
   {
    "club": "Sporting SA",
@@ -251,11 +256,6 @@
    "name": "DME Daytona U19G"
   },
   {
-   "club": "Rural YSA",
-   "id": "40085961",
-   "name": "RYSA Wimauma Lady Warriors U16/U19"
-  },
-  {
    "club": "South Florida Football Academy",
    "id": "50060480",
    "name": "SFFA ECNL RL G2008/09"
@@ -264,11 +264,6 @@
    "club": "Indialantic Youth Soccer Association",
    "id": "50036596",
    "name": "N1 G2007/08 PREMIER (FL)"
-  },
-  {
-   "club": "Florida Hawks Futbol Club",
-   "id": "40085989",
-   "name": "FHPFC U19 Girls FA26"
   },
   {
    "club": "South Florida Football Academy",
@@ -302,8 +297,18 @@
   },
   {
    "club": "Seminole United",
-   "id": "40226527",
+   "id": "50062955",
    "name": "ECNL RL G2008/09"
+  },
+  {
+   "club": "Rural YSA",
+   "id": "40085961",
+   "name": "RYSA Wimauma Lady Warriors U16/U19"
+  },
+  {
+   "club": "St Pete Raiders",
+   "id": "40113890",
+   "name": "CSNER Northeast Raiders NER-871"
   },
   {
    "club": "Chargers SC CLW",
@@ -366,6 +371,11 @@
    "name": "Aspire 08/09"
   },
   {
+   "club": "Florida Hawks Futbol Club",
+   "id": "40085989",
+   "name": "FHPFC U19 Girls FA26"
+  },
+  {
    "club": "Tampa Knights",
    "id": "50036601",
    "name": "Tampa Knights U18 Girls Blue"
@@ -377,8 +387,8 @@
   },
   {
    "club": "St. Petersburg Football Club",
-   "id": "40226519",
-   "name": "St. Petersburg FC ECNL RL G2008/09"
+   "id": "50062954",
+   "name": "St. Petersburg FC ECNL RL G2007/09"
   },
   {
    "club": "Sporting SA",
@@ -456,11 +466,6 @@
    "name": "U19 USA DPL GIRLS"
   },
   {
-   "club": "Tampa Bay United",
-   "id": "40119422",
-   "name": "TBU North Girls HighSchool - Acar"
-  },
-  {
    "club": "Space Coast United",
    "id": "50036595",
    "name": "SCU N1 G2008/09 White (FL)"
@@ -479,6 +484,11 @@
    "club": "Palm Beach Kicks",
    "id": "40071467",
    "name": "ASPIRE 08/09"
+  },
+  {
+   "club": "Tampa Bay United",
+   "id": "40119422",
+   "name": "TBU North Girls HighSchool - Acar"
   },
   {
    "club": "SABR - Team Boca",
@@ -529,11 +539,6 @@
    "club": "Florida Premier FC",
    "id": "40107806",
    "name": "FLORIDA PREMIER FC ECNL G2008/09"
-  },
-  {
-   "club": "Oldsmar SC",
-   "id": "40113888",
-   "name": "Oldsmar Soccer Club HS Girls"
   },
   {
    "club": "Miramar DA",
@@ -614,11 +619,6 @@
    "club": "SABR - Team Boca",
    "id": "50061322",
    "name": "Team Boca ECNL G2008/09"
-  },
-  {
-   "club": "Tampa Bay United",
-   "id": "40119423",
-   "name": "TBU North Girls HighSchool - Rexroad/Chase"
   },
   {
    "club": "Good Lad Soccer",

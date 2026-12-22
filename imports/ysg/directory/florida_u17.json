@@ -1,14 +1,14 @@
 {
  "age": "GU17",
  "age_slug": "u17",
- "fetched_at": "2026-12-16T02:50:46.761279+00:00",
+ "fetched_at": "2026-12-22T14:45:23.408958+00:00",
  "state": "FL",
  "state_slug": "florida",
  "teams": [
   {
    "club": "Florida Premier FC",
    "id": "50020968",
-   "name": "FLORIDA PREMIER FC ECNL G2009/10"
+   "name": "ECNL G2009/10"
   },
   {
    "club": "IMG Academy",
@@ -18,7 +18,7 @@
   {
    "club": "Athletic Club Florida",
    "id": "50036534",
-   "name": "Athletic Club Florida ECNL G2009/10"
+   "name": "ECNL G2009/10"
   },
   {
    "club": "West Florida Flames",
@@ -28,7 +28,7 @@
   {
    "club": "Coastal Rush",
    "id": "50036537",
-   "name": "Coastal Rush ECNL RL G2009/10"
+   "name": "ECNL RL G2009/10"
   },
   {
    "club": "Pinecrest Premier Soccer",
@@ -43,7 +43,7 @@
   {
    "club": "Florida Kraze Krush",
    "id": "50036535",
-   "name": "Florida Kraze Krush ECNL G2009/10"
+   "name": "ECNL G2009/10"
   },
   {
    "club": "Seminole United",
@@ -103,7 +103,7 @@
   {
    "club": "Tampa Bay United",
    "id": "50062099",
-   "name": "Tampa Bay United ECNL G2009/10"
+   "name": "ECNL G2009/10"
   },
   {
    "club": "West Florida Flames",
@@ -121,14 +121,14 @@
    "name": "ECNL RL G2009/10"
   },
   {
-   "club": "Jacksonville FC",
-   "id": "50027060",
-   "name": "Jacksonville FC ECNL G2009/10"
-  },
-  {
    "club": "St Pete Raiders",
    "id": "40056103",
    "name": "SPR USA G2009/10 (U17) Salamanca"
+  },
+  {
+   "club": "Jacksonville FC",
+   "id": "50027060",
+   "name": "ECNL G2009/10"
   },
   {
    "club": "Florida Premier FC",
@@ -146,14 +146,14 @@
    "name": "FLORIDA PREMIER FC ECNLRL G2009/10"
   },
   {
-   "club": "Florida Tropics Academy",
-   "id": "50007609",
-   "name": "N1 G2009/10 Elite Tropics (FL)"
-  },
-  {
    "club": "Florida Kraze Krush",
    "id": "50050878",
    "name": "ECNL RL G2009/10"
+  },
+  {
+   "club": "Florida Tropics Academy",
+   "id": "50007609",
+   "name": "N1 G2009/10 Elite Tropics (FL)"
   },
   {
    "club": "FC Sarasota Inc",
@@ -181,19 +181,14 @@
    "name": "Jacksonville FC ECNL RL G2009/10"
   },
   {
+   "club": "Tampa Bay United",
+   "id": "50036539",
+   "name": "ECNL RL G2009/10"
+  },
+  {
    "club": "Athletic Club Florida",
    "id": "50060472",
    "name": "Miami ECNL RL G2009/10"
-  },
-  {
-   "club": "Tampa Bay United",
-   "id": "50036539",
-   "name": "Tampa Bay United ECNL RL G2009/10"
-  },
-  {
-   "club": "SWFL Surge",
-   "id": "50027058",
-   "name": "SWFL Surge U18"
   },
   {
    "club": "Sporting SA",
@@ -201,8 +196,13 @@
    "name": "Sporting SA JAX ECNL RL G2009/10"
   },
   {
+   "club": "SWFL Surge",
+   "id": "50027058",
+   "name": "SWFL Surge U18"
+  },
+  {
    "club": "ACF Sunrise",
-   "id": "40226496",
+   "id": "50062939",
    "name": "ECNL RL G2009/10"
   },
   {
@@ -216,11 +216,6 @@
    "name": "LPFC LAKELAND N1 G2009/10 (FL)"
   },
   {
-   "club": "IMG Academy",
-   "id": "50007616",
-   "name": "N1 G2009/10 (FL)"
-  },
-  {
    "club": "Sol SC Florida",
    "id": "50020962",
    "name": "U17G Navy 1"
@@ -229,6 +224,11 @@
    "club": "Orlando City Soccer School Lake Nona",
    "id": "50020965",
    "name": "Aspire 09/10"
+  },
+  {
+   "club": "IMG Academy",
+   "id": "50007616",
+   "name": "N1 G2009/10 (FL)"
   },
   {
    "club": "Miramar DA",
@@ -241,14 +241,14 @@
    "name": "GNV N1 G2009/10 (FL)"
   },
   {
-   "club": "AC Florida West",
-   "id": "50036533",
-   "name": "AC Florida West ECNL RL G2009/10"
-  },
-  {
    "club": "FC America",
    "id": "50036525",
    "name": "N1 G2009/10 Purple (FL) - U17G Purple"
+  },
+  {
+   "club": "AC Florida West",
+   "id": "50036533",
+   "name": "AC Florida West ECNL RL G2009/10"
   },
   {
    "club": "Rip City Surf Soccer Club",
@@ -261,14 +261,14 @@
    "name": "FPFC N1 G2009/10 WC (FL)"
   },
   {
-   "club": "Jacksonville FC",
-   "id": "40065506",
-   "name": "JFC 09/10G REC WHITAKER"
-  },
-  {
    "club": "Strikers Miami FC",
    "id": "50007615",
    "name": "Strikers Miami FC N1 G2009/10 (FL)"
+  },
+  {
+   "club": "Jacksonville FC",
+   "id": "40065506",
+   "name": "JFC 09/10G REC WHITAKER"
   },
   {
    "club": "APSC Elite",
